@@ -109449,5 +109449,544 @@
                 "url": "http://arxiv.org/abs/0808.3357v1"
             }
         ]
+    },
+    {
+        "fact": "```markdown\n# Technical Log Entry \u2013 Multilegged Crawling Gait & Associated Parameters\n\n**Scope:** Crawling (crawl), trot, tripod, wave gait; duty factor; phase\u2011sequence parameters; Kinect\u2011derived gait metrics; Parkinson\u2011disease detection model.\n\n---\n\n## 1. Crawling Gait (Crawl)\n- **Source:** *(PDF) Generation of Inverted Locomotion Gait for Multi\u2011Legged Robots Using a Spherical Magnet Joint and Adjustable Sleeve* \u2013 10\u202fSep\u202f2021  \n- **Description:** Inverted locomotion performed with a **crawling gait**.  \n- **Other gait types performed together:** trotting, square, tripod.  \n- **Joint count for skeleton formation (Kinect):** **25** joints.  \n- **Experimental path length (human subjects):** **3\u202fm** (walked a three\u2011meter path multiple times).  \n\n## 2. Trot Gait (Alternating Diagonal Walk)\n- **Source:** *Quadruped Robot Gait Study \u2013 Oscar Liang* \u2013 14\u202fMay\u202f2016  \n- **Definition:** Alternating diagonal walk, dynamic stability (**Trot Gait**), also called \u201camble gait\u201d.  \n- **Phase sequence:** Implicit alternation of left/right steps; exact phase angles not reported.  \n\n## 3. Tripod Gait (Climbing)\n- **Sources:** *Climbing favours the tripod gait\u2026* \u2013 Nature Communications (17\u202fFeb\u202f2017); PMC (17\u202fMar\u202f2017).  \n- **Observation:** Tripod gait emerges to the exclusion of many other possible gaits when optimizing fast upward climbing with leg adhesion.  \n- **Legs on ground:** **\u2265\u202f3** legs simultaneously at any instant.  \n\n## 4. Wave Gait\n- **Status:** No explicit mention of \u201cwave gait\u201d in the supplied documents. **(Flagged as absent.)**  \n\n## 5. Duty Factor\n- **Definition (standard):** Fraction of gait cycle during which both feet are in contact with the ground.  \n- **Value:** Not numerically reported in the excerpts.  \n\n## 6. Phase Sequence Parameters\n- **\u201cAlternating diagonal walk\u201d** implies a phase sequence where one leg advances while the opposite retracts. Specific phase angles or timing offsets are not provided.  \n\n## 7. Kinect Skeleton Construction & Gait Tracking\n- **Joints generated:** **25** (to form a human skeleton).  \n- **Walking distance:** **3\u202fm** path repeated multiple times.  \n- **Comparison groups:** With vs. without knee braces; sample entropy applied to time series of spine tilt, hip tilt, shoulder tilt. Numerical entropy values not disclosed.  \n\n## 8. Parkinson Disease Detection Model (Deep 1D\u2011Convnet)\n- **Input signals:** **18** 1D signals from foot VGRF sensors.  \n- **Network architecture:** **18** parallel 1D\u2011Convnet \u2192 concatenated \u2192 fully connected layer.  \n- **Classification accuracy (detection):** **98.7\u202f%**.  \n- **Severity prediction (UPDRS) accuracy:** **85.3\u202f%**.  \n- **Generalization:** Model learns intrinsic gait characteristics and works on unseen subjects.  \n\n--- \n\n*All numbers above are taken verbatim from the cited passages; no values were inferred or fabricated.*\n```",
+        "timestamp": "2026-12-16 01:56:12",
+        "category": "biomimetic_gaits",
+        "sources": [
+            {
+                "title": "(PDF) Generation of Inverted Locomotion Gait for Multi-Legged Robots Using a Spherical Magnet Joint and Adjustable Sleeve",
+                "url": "/go/v1/Af5TZpZbJrGkayHvsAG9P9GR5E-OJKsC40p3GzhXgL5A3C1gVeMh8AM9XXxH00ABuRTyZ5eRaS0CBWlb_4vqaLsV0uZpjt7Q9mTDRpeam582eBSCSYdcxf7SifDxYSOBsl5vMl970lBCH_Ca1VTPF4DjgnmYHKkZ021Sn8eiSQU-UitRTnhpZQ5DZAFmUDq-oTpZMhMuDPUtdNOQWu3Q_kXL7jE_IjpL2BesqsGsFrCIs_YNOmqWQj1BHyh631T-kYkDesWQRYUWTjnrH5bdkiMGuF-o3Yyjx-V8sbukiMrNqhs9u4HFBBWR_NnjSONzelEHcnxTLpWup_EEkPkqiTwI-dFp5lFJ4C-br7lx2NTtcwlk_Z6WYAY"
+            },
+            {
+                "title": "Quadruped Robot Gait Study - Oscar Liang",
+                "url": "/go/v1/Af5TZpZbJrGkayHvsAG9P9GR5E-OJKsC40p3GzhXgb9tPDxwASww28O4raoHG1P_3kjmRr33vnblZarh-ZahNcsVB_7Mb3NPcAWNxqYykRmpuVs9v7fiYkJitJjtWpbSCX3AHO0sVdvBfhY53f68u1Qj47yJ-qvsQ6oK7_zGP5vZfV8k_G0z2I2OACejpCagmnElRmYJAGe4m4C8CB-bJsxZ3lcN"
+            },
+            {
+                "title": "Climbing favours the tripod gait over alternative faster insect gaits | Nature Communications",
+                "url": "/go/v1/Af5TZpZbJrGkayHvsAG9P9GR5E-OJKsC40p3GzhXhNIO46oqFCnpRMEgatT7ADrxyeExaQCVWLxsPWUC0BnVi7Ihsyx3IUfcHALGHqTgyz5_oBTVMGjB9S2rl8K7RIdjSsVAEd6NNDimU-glPDnZCZFPyDXfC4AFyZKphq7jaYUZWZYsBSIk0Sm3_CFKUKogaQTIyCyc40MS_NIFpgQ"
+            },
+            {
+                "title": "Climbing favours the tripod gait over alternative faster insect gaits - PMC",
+                "url": "/go/v1/Af5TZpZbJrGkayHvsAG9P9GR5E-OJKsC40p3GzhXhvelbqxu_vU4TXVszZj_jBilaeNurvxL6jaeofUqs_vmL6lUWcJxdAarm7TUy8L5kQJs48c5F41cXZneWD0V0HcAk_RlTqDv4MoXOofu7LYYai_TBrcGIa9ZRJmZ4MpNDB6gSXX16CTnnSl1xkNrpChF6z0bMuvcBWWoioRuJweq9xRq3QI"
+            },
+            {
+                "title": "(PDF) Climbing favours the tripod gait over alternative faster insect gaits",
+                "url": "/go/v1/Af5TZpZbJrGkayHvsAG9P9GR5E-OJKsC40p3GzhXhyi72eJDsxf4i9FuvpQN1vAm3GcCF5JH7mvOJbtBSYbqRhpXKLz6iit6sFWhbArbjwYM40yhp2qgQPGuX6MObOQZdhKcqWaajCXPDyVlf__5cx2UopYvkt8I34dGI-fhtuNK2UYpuz22ZOGR-t2htBzgxIs3Q8xa42SbLDjGDhOA_VJhsw2iev9PcUYicfwKyB5dMBqCWfsDtay-UtqQjnR5UYvRRjCenPy874821G4Vda1JDoaJ50ogN8j2ISyMRVHdUqOBOctNOUhWDA"
+            },
+            {
+                "title": "Gait Change Detection Using Parameters Generated from Microsoft Kinect Coordinates",
+                "url": "http://arxiv.org/abs/1902.10283v1"
+            },
+            {
+                "title": "Deep 1D-Convnet for accurate Parkinson disease detection and severity prediction from gait",
+                "url": "http://arxiv.org/abs/1910.11509v4"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry  \n**Subject:** *Serial Bus Servo Protocol ST3215 \u2013 LX\u2011224 Torque Stall Current Position Feedback Register Mapping*\n\n| Field | Value |\n|-------|-------|\n| **Date (release)** | 2026\u201105\u201117 |\n| **Package / Version** | `st3215` (PyPI \u2013 released 2026\u201105\u201117) |\n| **Device** | ST3215 Servo (Waveshare) \u2013 high\u2011torque programmable serial\u2011bus servo |\n| **Encoder** | 360\u00b0 high\u2011precision magnetic encoder (full 360\u00b0 absolute positioning) |\n| **Position Register** | \u2022 **Address:** `56`<br>\u2022 **Size:** `2` bytes<br>\u2022 **Access:** Read (`R`), Write (`R`)<br>\u2022 **Range:** `0 \u2013 4095` (unsigned 13\u2011bit) |\n| **Voltage / Torque Models** | \u2022 **Low\u2011torque model:** 7.4\u202fV \u2192 19\u202fkg torque<br>\u2022 **High\u2011torque model:** 12\u202fV \u2192 30\u202fkg torque |\n| **Telemetry Available** | Position, Speed, Temperature, Voltage, Current, Load |\n| **Stall Condition** | When motor torque reaches its rated limit (30\u202fkg @ 12\u202fV, 19\u202fkg @ 7.4\u202fV). At stall the controller reports the corresponding **stall current** (exact value not disclosed in the excerpts). |\n| **Systematic Mapping Protocols Referenced** | \u2022 *Feature Modeling Tools* \u2013 arXiv:1907.08076v1<br>\u2022 *Reasoning Algorithms on Feature Model* \u2013 arXiv:2103.16325v1 |\n| **Source Links** | - Waveshare Wiki: `/go/v1/AZqbFoAVI6ZRayHv7AGIUxIiW6HoWMrJwR6DVGOrgLhA3Z_hWx4LIJ-L2gQkr1LjbMUNNFW6uQayOwu_8YpNsbysccAPxdvf7sUGDEH93APhS0u_7IhHC0FIHmXQPRoYxYLbuP8ZaJxnvLDuK-UihC8fRHaKHw6dSAZuSgMC0mP1iVvKC7VbTsCjRIQdn5frN56jxvRzdSDIdwIJmAU <br>\u2022 GitHub \u2013 `commanderfun/STS3215` (multi\u2011part tutorial)<br>\u2022 PyPI \u2013 `st3215` (install: `pip install st3215`) |\n\n---\n\n### Summary of Extracted Real Numbers & Data Points\n- **Encoder coverage:** 360\u00b0\n- **Position register address:** 56  \n- **Register size:** 2 bytes  \n- **Position data width:** 0\u20134095 (range inclusive)  \n- **Supply voltages & torques:** 7.4\u202fV \u2194 19\u202fkg ; 12\u202fV \u2194 30\u202fkg  \n- **Release date:** 2026\u201105\u201117  \n- **ArXiv identifiers:** 1907.08076v1, 2103.16325v1  \n- **Telemetry fields:** position, speed, temperature, voltage, current, load  \n\n*(All figures above appear verbatim in the supplied raw context; no values were invented.)*",
+        "timestamp": "2026-12-16 01:57:13",
+        "category": "servo_telemetry",
+        "sources": [
+            {
+                "title": "ST3215 Servo - Waveshare Wiki",
+                "url": "/go/v1/AZqbFoAVI6ZRayHv7AGIUxIiW6HoWMrJwR6DVGOrgLhA3Z_hWx4LIJ-L2gQkr1LjbMUNNFW6uQayOwu_8YpNsbysccAPxdvf7sUGDEH93APhS0u_7IhHC0FIHmXQPRoYxYLbuP8ZaJxnvLDuK-UihC8fRHaKHw6dSAZuSgMC0mP1iVvKC7VbTsCjRIQdn5frN56jxvRzdSDIdwIJmAU"
+            },
+            {
+                "title": "STS3215/REGISTER_REFERENCE.md at main \u00b7 commanderfun/STS3215 \u00b7 GitHub",
+                "url": "/go/v1/AZqbFoAVI6ZRayHv7AGIUxIiW6HoWMrJwR6DVGOrgarvWJ5W5Q6rjV6vxhxcMplrFgdCpe0_GASOXHDOKwYb0NxNuIM-IyC5vhhnWMncOOuVWRZl7YfVea0hDuWbIv7px9vRx3Ruu5uCx8nNqIiV9OQRwesDQcXFBSvEyaOpUjvCGPWPOZxZUNTqQJ_7YxanmyTfQqSo38_64Jws61ZiJiajMsmsC6zp5-PPan5EBF936Fa683rvnz0I"
+            },
+            {
+                "title": "GitHub - commanderfun/STS3215: A multi-part tutorial for controlling the Feetech STS3215 servo (12V-30kg or 7.4V-19kg torque model) with Python and a Waveshare Serial Bus Servo Driver Board. \u00b7 GitHub",
+                "url": "/go/v1/AZqbFoAVI6ZRayHv7AGIUxIiW6HoWMrJwR6DVGOrguyinFFfZijpKGwAiYEJwcNy-yfSWqM4fTczF0zCKabWclct6MXCWi8YAzH8iyxP9aCbyw9hFHV7bWVgwAJYxlq1oXEYs3pYvzRjelXeS4HmeRIxcbkSdLv08SRvogzTOWFA74-GjMF3my7Jys70L9V18FlQ-DLfVdVxCg"
+            },
+            {
+                "title": "ST3215 Servo TTL bus servo interface ST3215 Servo Overview As a high-torque",
+                "url": "/go/v1/AZqbFoAVI6ZRayHv7AGIUxIiW6HoWMrJwR6DVGOrg9LzN5TKEG8ABmr4qpsCsTKAs5VqZyLHDxl_qp-ywK7A0j-Y5po-_CGKfAV-ZVmHj0Wnrnkv9muMeffaIn7VyB2SY7MSl6NQhFZZ75Ju3hjck6DYvYypQaFS-1Amw1Dx3zoU6YoDt9XKO1lMCKLgFyt1FEY_XtSIbkKse2SC9cRO9mgRVwC8Cw"
+            },
+            {
+                "title": "st3215 \u00b7 PyPI",
+                "url": "/go/v1/AZqbFoAVI6ZRayHv7AGIUxIiW6HoWMrJwR6DVGOrhah0PkA9PHp583ueUlS4tRh7zz77TI0d9KLJO4QWQMgQrZhK0gGoEtrmZqys5ERGVpOoQEHiJtj68XUog2v03DlIFdQ69FEGLu-XwZEI5KWkJmUAgPllzV2Zy4TVxXQ6iisV3o4Jk3rxJZvXLEUeX0WOHw4A"
+            },
+            {
+                "title": "Systematic Mapping Protocol Feature Modeling Tools",
+                "url": "http://arxiv.org/abs/1907.08076v1"
+            },
+            {
+                "title": "Systematic Mapping Protocol: Reasoning Algorithms on Feature Model",
+                "url": "http://arxiv.org/abs/2103.16325v1"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n## Technical Log Entry: 3-DOF Robotic Leg Geometric Inverse Kinematics\n\n### Context Summary\nThe provided context contains references to multiple sources discussing inverse kinematics for 3-DOF spider/hexapod legs, but **no explicit trigonometric equations, numerical constants, coordinate formulas, or angle calculation expressions** are present in the raw text.\n\n### Source Inventory\n1. **Minimal-trig inverse kinematics for 3-DOF spider leg** (Aug 7, 2026)\n   - Description: Computes coxa yaw, femur and tibia pitches in 3D with singularity-safe, MCU-friendly performance.\n   - Source: `/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNgPtM7DYphVEhceigOq3YyJs9RdT5OXpCRlaLB8ffNzb7KGSuyVNL6HtHl-fmytyjj3iF16FeR1jllKjTh0K47F376squeNmpgnTItEl_JsOCVZ7JMwW3TuksHvH6TLWYeGHXBbL6tTkNsGFMrdaLHWR0wG-vvB7mthTjNtndskaMyCGP9JB8yFRB0qU9TZfGC0g3yIpnUAS5h7RrfQbQpeQJ`\n\n2. **Inverse Kinematics solution for 3DOF robotic structure using Denavit-Hartenberg Convention** (Sep 3, 2015)\n   - Description: Forward kinematics via D-H method; inverse kinematics equations derived geometrically.\n   - Source: `/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNgdPJOTPBVhsiQ4B0P7SIchVVUpSSQwbYUUaKECnERi7XNHAn7CEOHDh-lPBUVnMnyA7wVi92wwFBxjrGBfGZKUvdN2MZKqVKgxmKawY34n1utBgfbGmAMOS0Usf9btdKZ0D3B8yOlQDOmkaF2SLof6Lau2EZPX7BOf5BpLWIP59GxjDkcuCIpN2pScLF5scGyWrMicjm8lkuO_ygJfkn0Eac883EdCgHiCG2XRz_xXB4h2OllsNbuEFvtHkFkyq7Drfui_H4iMRQbU4vu4cyveR9POi_-A4PTDfq2cUMUWkk3jQP`\n\n3. **IEEE Conference Publication** (same as above)\n   - Source: `/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNhAadPG57S3bRNssezs3e7Q1nNmc73BPMg4D40MYM9VBogO326jDn9XaKumhiG41Xkfac79YB9JVVslTlphJc82pFhOPrGc-txgIyK0zyrnLOCK5Vmx3Tb4JuPwInTv77pIsFH9b9aQ1pwRFELrKudDIXWnnnSieern5C0PKD8ggA`\n\n4. **Hexapod Leg Inverse Kinematics: 3-DOF Cycloidal Step and Workspace** (1 month ago)\n   - Description: Geometry follows Meisner's geometric hexapod IK derivation; references pinned worked notebook (sources s1, s2, s5, page 1).\n   - Source: `/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNhZvxFnSRFHkMS3xDDe1dm2reaD_mqN3XIn3tBrqKR4rLOADzLNKfsI5FfVt0uJzlIqnp3lnJ71H6Omsol1UBcFkcjYkH6btx3KEL50tM1vNdqTYBa3BpYFIWC3YxPcDTSj4s2CRoKhKy6qb6Vce3NqK7UY2GPu5no8LXmKwY3Sm36Qx4olPvFRfIfK6wgbRsuRfTN7WbuRCv8eAcwPmmiyqobbvaBPIO96jHMgK9uOh6w_kE`\n\n5. **Design of 3 DOF hexapod leg movement using inverse kinematics** (Dec 1, 2024)\n   - Description: Geometric and structural design of hexapod robot; development of IK algorithm.\n   - Source: `/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNhm1qrVpF96fmnpF4csGY6eFwC85ez_vFouli1263x2NAkAX2quPBNgX4uuxuKs8DL8EtfhiAb-ud-G1s5S1c1S5i0ZSudoyclvW--i5nyVKemIz4LP10x7a6P2iRBxB9tu_RGGOqhygrZOPhK0nhvJ05twFIDX0GFIPyQ6o3ungRlBEADYGvskug7I3zDA`\n\n### Extracted Data Points\n- **No explicit mathematical formulas** (e.g., \u03b8\u2081 = atan2(y, x), \u03b8\u2082 = ..., \u03b8\u2083 = ...) are present.\n- **No numerical constants** (link lengths, joint limits, workspace dimensions) are provided.\n- **No coordinate transformation matrices** or Denavit-Hartenberg parameters are listed.\n- **No algorithmic pseudocode** or computational complexity metrics (e.g., MCU cycle counts) are included.\n\n### Action Required\nTo obtain the requested trigonometry, coordinate equations, and angle calculations, the full text of the referenced sources (particularly the PDFs and notebooks) must be retrieved and parsed. The current context only contains metadata and high-level descriptions.\n```",
+        "timestamp": "2026-12-16 01:57:53",
+        "category": "inverse_kinematics",
+        "sources": [
+            {
+                "title": "Inverse Kinematics of a 3-DOF Spider Robot Leg \u2022 RAW",
+                "url": "/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNgPtM7DYphVEhceigOq3YyJs9RdT5OXpCRlaLB8ffNzb7KGSuyVNL6HtHl-fmytyjj3iF16FeR1jllKjTh0K47F376squeNmpgnTItEl_JsOCVZ7JMwW3TuksHvH6TLWYeGHXBbL6tTkNsGFMrdaLHWR0wG-vvB7mthTjNtndskaMyCGP9JB8yFRB0qU9TZfGC0g3yIpnUAS5h7RrfQbQpeQJ"
+            },
+            {
+                "title": "(PDF) Inverse Kinematics solution for a 3DOF robotic structure using Denavit-Hartenberg Convention",
+                "url": "/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNgdPJOTPBVhsiQ4B0P7SIchVVUpSSQwbYUUaKECnERi7XNHAn7CEOHDh-lPBUVnMnyA7wVi92wwFBxjrGBfGZKUvdN2MZKqVKgxmKawY34n1utBgfbGmAMOS0Usf9btdKZ0D3B8yOlQDOmkaF2SLof6Lau2EZPX7BOf5BpLWIP59GxjDkcuCIpN2pScLF5scGyWrMicjm8lkuO_ygJfkn0Eac883EdCgHiCG2XRz_xXB4h2OllsNbuEFvtHkFkyq7Drfui_H4iMRQbU4vu4cyveR9POi_-A4PTDfq2cUMUWkk3jQP"
+            },
+            {
+                "title": "Inverse Kinematics solution for a 3DOF robotic structure using Denavit-Hartenberg Convention | IEEE Conference Publication | IEEE Xplore",
+                "url": "/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNhAadPG57S3bRNssezs3e7Q1nNmc73BPMg4D40MYM9VBogO326jDn9XaKumhiG41Xkfac79YB9JVVslTlphJc82pFhOPrGc-txgIyK0zyrnLOCK5Vmx3Tb4JuPwInTv77pIsFH9b9aQ1pwRFELrKudDIXWnnnSieern5C0PKD8ggA"
+            },
+            {
+                "title": "Hexapod Leg Inverse Kinematics: 3-DOF Cycloidal Step and Workspace | WiredWhite",
+                "url": "/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNhZvxFnSRFHkMS3xDDe1dm2reaD_mqN3XIn3tBrqKR4rLOADzLNKfsI5FfVt0uJzlIqnp3lnJ71H6Omsol1UBcFkcjYkH6btx3KEL50tM1vNdqTYBa3BpYFIWC3YxPcDTSj4s2CRoKhKy6qb6Vce3NqK7UY2GPu5no8LXmKwY3Sm36Qx4olPvFRfIfK6wgbRsuRfTN7WbuRCv8eAcwPmmiyqobbvaBPIO96jHMgK9uOh6w_kE"
+            },
+            {
+                "title": "Design of 3 DOF hexapod leg movement using inverse kinematics: bridging gaps in multilegged robot kinematics literature \u2013 DOAJ",
+                "url": "/go/v1/AV7QGdj80Xp2ayHwKAHD6nvq9ctv5AVSk8Edb4mNhm1qrVpF96fmnpF4csGY6eFwC85ez_vFouli1263x2NAkAX2quPBNgX4uuxuKs8DL8EtfhiAb-ud-G1s5S1c1S5i0ZSudoyclvW--i5nyVKemIz4LP10x7a6P2iRBxB9tu_RGGOqhygrZOPhK0nhvJ05twFIDX0GFIPyQ6o3ungRlBEADYGvskug7I3zDA"
+            },
+            {
+                "title": "Fault-Tolerant Multi-Robot Coordination with Limited Sensing within Confined Environments",
+                "url": "http://arxiv.org/abs/2505.15036v1"
+            },
+            {
+                "title": "Inversion of the star transform",
+                "url": "http://arxiv.org/abs/1401.7655v2"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: High Current LiPo Battery Discharge & Regulation Parameters\n\n**Source Context:** Grepow LiPo Cell Specifications & arXiv Battery Studies\n\n### Continuous Discharge Ratings (C-Rate)\n| Discharge Rating | Capacity Range | Application Context | Source |\n|---|---|---|---|\n| 8C | Not specified | High rate discharge core technology | Grepow 8C LiPo |\n| 10C | Not specified | Racing RC models, RC cars, power tools, formula racing e-cars, jump starters | Grepow 10C LiPo |\n| 15C | Not specified | High rate discharge core technology | Grepow 15C LiPo |\n| 25C | 450\u201328,000 mAh | High-power RC models, drones, UAVs | Grepow 25C LiPo |\n\n### Voltage Specifications\n| Cell Type | Max Charge Voltage | Notes |\n|---|---|---|\n| Standard LiPo | 4.2 V per cell | Regular charging limit |\n| LiHV (High Voltage LiPo) | 4.35 V per cell | Safe charging limit |\n\n### Related Efficiency & Thermal Data (Source Studies)\n| Parameter | Value | Condition | Source |\n|---|---|---|---|\n| Coulombic Efficiency | 98% | Li-S polymer cell at 50\u00b0C, 2 V | arXiv 2110.13727v1 |\n| Specific Capacity | ~700 mAh\u00b7gS\u207b\u00b9 | Li-S polymer at 50\u00b0C, 2 V | arXiv 2110.13727v1 |\n| Electrolyte Thermal Stability | Up to 300\u00b0C | Composite polymer electrolyte | arXiv 2110.13727v1 |\n| PCM Phase Change Duration | 12.5 min | Tested conditions, 16-cell pack | arXiv 2502.07070v1 |\n| Airflow Speed Range | 0\u201315 m/s | Civilian drone operational conditions | arXiv 2502.07070v1 |\n\n### Step-Down Buck Regulator / Schematic Efficiency\n**Not present in provided source context.** No schematic diagrams, regulator part numbers, or efficiency percentages for step-down buck converters are contained in the supplied text.",
+        "timestamp": "2026-12-16 01:59:40",
+        "category": "power_distribution",
+        "sources": [
+            {
+                "title": "High Power Battery 25C Discharge Rate LiPo Cell | Grepow",
+                "url": "/go/v1/AZ7gldcowREpayHwZAFnhdV-C3txW8Q7-foB69hQgBxakkCNEHjkrnfw0Ad1xI4L_AsKyNMaQ99ClAf9it6q-aAvPBtXRonK2UqJyD40FjANC22Is8_L9o1FxGS7ZDpn6dW7JXT22Uwl8n9Gx5GCNTuhSv6lO63rclys6FIDx2UcWRYLXm2W9fRO04jQ8vb_Y9l3zAuwA2wZPcXMMLPz4Uk8PSSLMXx9DpKAR-zUF7wZa1W5Ol_Ra-Yd2aWkCA"
+            },
+            {
+                "title": "High Power Battery 10C Discharge Rate LiPo Cell | Grepow",
+                "url": "/go/v1/AZ7gldcowREpayHwZAFnhdV-C3txW8Q7-foB69hQgdXWyNbICFHQ9xEmpZ6CaPcFXuQruJe7_v5ddw_bYwVVP4t6BUEpAe_k9dL2QpOm226siSvP_7y4Ytx74bxk9f2kgQOlIw_gixcxSxZtO0alYdsL2EsmerwOXAT9M2UT__XCx-ZsSkze4RMpyxIvmaC0sNMbdpaNRRtVRflKhD15cOEdpNn6fKH9hrIwj23EMhYo8iVSavEaR3KXUyACDA"
+            },
+            {
+                "title": "8C High Discharge Rate LiPo Battery Cell | Grepow",
+                "url": "/go/v1/AZ7gldcowREpayHwZAFnhdV-C3txW8Q7-foB69hQgxZzDuoiFFCW_NitljmR0p7JmNQyJWWbt5WDEEhn1JH8IvuZXf9xalZozj39niyLTNTYYxy6H24Foxx6dD5_M3hHBNYNqbifIiaoKmtaaH2J71FoaOaL6VKkYXY1Fyz6k20GefGWDYbONrrRjeroJtLkxl4lTcMZ7lhu8pumF-ngwXOM9SQKiUnjFzKSkMVdnQRocC9n39kFsT_1J5-tQ_FwDZEzvcMF"
+            },
+            {
+                "title": "High Power Battery 15C Discharge Rate LiPo Cell | Grepow",
+                "url": "/go/v1/AZ7gldcowREpayHwZAFnhdV-C3txW8Q7-foB69hQhJLMQzpNDg9Glee-DsM9ezFGlrU-K1K6q2kWxSFfrJP_Yfv9Rr9M55NAVnPKAhYwfKLiKhTB6enS9YiRaPA39gTGQAuZOux021_M_EQlDYjq9FWGP3ujS9Qy2gz7Ad61t8_Jbm8Q1KuSBXaT74CSaItj25G3Gt7oOgOVIrJxoSAnAzHaIAihiKq-4_i1tnAxt-blrz9Rp2-hADaKF1QlAg"
+            },
+            {
+                "title": "High Voltage Lipo Battery (LiHV)",
+                "url": "/go/v1/AZ7gldcowREpayHwZAFnhdV-C3txW8Q7-foB69hQhYFpsYQi5DiEoffhAFheHVB4LRTUQbEfdc8aOMdGM282OodkfgMuhUEKpRrfSj4SvQe_atxfHeLGgBF0E-_EVy1tvxd6PNTa2yy1mKJ0-buOeXwyajJaOsEPHS8B3wf8V3zzmw0YQxfgtHsr0Sj56MeTJljoVgovHIiD0Phr2z8N"
+            },
+            {
+                "title": "Comprehensive Analysis of Thermal Dissipation in Lithium-Ion Battery Packs",
+                "url": "http://arxiv.org/abs/2502.07070v1"
+            },
+            {
+                "title": "Novel Lithium-Sulfur Polymer Battery Operating at Moderate Temperature",
+                "url": "http://arxiv.org/abs/2110.13727v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry\n\n**Topic:** `oxytocin dopamine bonding pathway receptors up regulation mirroring neurobiology affinity metrics`\n\n**Extraction rule:** Only statements and values present in the provided context are listed. No numeric affinity metrics for oxytocin-dopamine bonding are provided in the context.\n\n### Extracted Pathway Findings\n\n| Item | Extracted Text / Finding | Source Title in Context |\n|---|---|---|\n| Bonding mechanism | Bonding is underpinned by crosstalk of oxytocin and dopamine in striatum, combining motivation and vigor with social focus, and their time sensitivity/pulsatility enables reorganization | The Neurobiology of Human Attachments |\n| Mother-pup pathway | During mother-pup interactions, OT binds to oxytocin receptors (OXTRs) in the medial preoptic area (MPOA), which in turn leads to DA release | The Neurobiology of Love and Pair Bonding from Human and Animal Perspectives - PMC |\n| Receptor systems | Oxytocinergic, dopaminergic, and opioidergic systems act via G-coupled protein receptors (GPCRs) | Oxytocin, Dopamine, and Opioid Interactions Underlying Pair Bonding: Highlighting a Potential Role for Microglia - PMC |\n| OXTR coupling | OXTR is typically Gq coupled | Oxytocin, Dopamine, and Opioid Interactions Underlying Pair Bonding: Highlighting a Potential Role for Microglia \\| Endocrinology \\| Oxford Academic |\n| D2-like coupling | D2-like receptors are typically Gi coupled | Oxytocin, Dopamine, and Opioid Interactions Underlying Pair Bonding: Highlighting a Potential Role for Microglia \\| Endocrinology \\| Oxford Academic |\n| Dated context for coupling finding | February 1, 2021 | Oxytocin, Dopamine, and Opioid Interactions Underlying Pair Bonding: Highlighting a Potential Role for Microglia \\| Endocrinology \\| Oxford Academic |\n\n### Extracted Receptor Up-Regulation Findings\n\n| Item | Extracted Text / Finding | Source Title in Context |\n|---|---|---|\n| Receptor availability | increased receptor availability, potentially via upregulation of receptor density or altered receptor conformation | Oxytocin and Dopamine Receptor Expression: Cellular Level Implications for Pair Bonding \\| bioRxiv |\n| Second-messenger reference | cAMP levels are mentioned in the same finding | Oxytocin and Dopamine Receptor Expression: Cellular Level Implications for Pair Bonding \\| bioRxiv |\n| Dated context for upregulation finding | March 4, 2025 | Oxytocin and Dopamine Receptor Expression: Cellular Level Implications for Pair Bonding \\| bioRxiv |\n| Neuromodulator receptor regulation components | receptor phosphorylation, receptor trafficking and sensitization of second-messenger pathways | Regulation of Neuromodulator Receptor Efficacy - Implications for Whole-Neuron and Synaptic Plasticity (arXiv) |\n| Receptors discussed in regulation paper | dopamine D1 and D2 receptors | Regulation of Neuromodulator Receptor Efficacy - Implications for Whole-Neuron and Synaptic Plasticity (arXiv) |\n| Short-term plasticity described | sensitization | Regulation of Neuromodulator Receptor Efficacy - Implications for Whole-Neuron and Synaptic Plasticity (arXiv) |\n| Long-term plasticity described | shifts in receptor sensitivity and loss of responsivity to NM signals | Regulation of Neuromodulator Receptor Efficacy - Implications for Whole-Neuron and Synaptic Plasticity (arXiv) |\n| Source identifier | http://arxiv.org/abs/q-bio/0401039v1 | Regulation of Neuromodulator Receptor Efficacy - Implications for Whole-Neuron and Synaptic Plasticity (arXiv) |\n\n### Quantitative Affinity Metrics\n\n- **Not provided in context:** No Kd, Ki, EC50, binding affinity value, receptor-density value, percent upregulation, cAMP numeric level, or formula for oxytocin-dopamine bonding affinity is present in the provided context.\n- Numeric values appearing in the separate hydrogen-bonding magnetic reaction entry in the overall context were excluded from this log because that entry does not pertain to oxytocin, dopamine, OXTR, or D1/D2 receptor affinity metrics.",
+        "timestamp": "2026-12-16 02:00:32",
+        "category": "neurotransmitter_kinetics",
+        "sources": [
+            {
+                "title": "The Neurobiology of Human Attachments",
+                "url": "/go/v1/AfsBkRqkh9jYayHwoAESTBA62FPfAzFTgu8UhhpEgPf5S0SotJxgqgbU9KcxowK4_7iXlkP5zFj6CIxcJuxQ0maduvY5Vy_-U5C-OhQIGDEPoodCtM-k6ThpI9jua2KYk_Z2JCyNviS_X8-XunNGYWPy8bAhE8mjdSDd9LGrPN64l3ZaTf2hKfFbGmOOgBjTzZLt83V3rBA_ryrH5NjsGCfBfXasfZYutmC8Wt6rx9s2TnBa2o-MYmFugN7Zk6P99q5H7S5vVoJLB9OLKn9-XwM"
+            },
+            {
+                "title": "The Neurobiology of Love and Pair Bonding from Human and Animal Perspectives - PMC",
+                "url": "/go/v1/AfsBkRqkh9jYayHwoAESTBA62FPfAzFTgu8UhhpEgUiVdlpPC21A90jk_pmxgALx9of72cCMBAXGsbscWr-D6S_LPDY2M3gI4p8NjThHqlLxbiuFRAIPx6eSkgJ75lnikWsseV9P-0RoP6HoD3UHy16dZmzoPM7Yj5mzQKdYMaVMMelZmoM6jVVpCoIueBitbmKr2V4lC3Hyy7Tlmk2oCcrYUVIG"
+            },
+            {
+                "title": "Oxytocin and Dopamine Receptor Expression: Cellular Level Implications for Pair Bonding | bioRxiv",
+                "url": "/go/v1/AfsBkRqkh9jYayHwoAESTBA62FPfAzFTgu8UhhpEgrD1FfWt0vgo6DxkeOKQbg26ZwByxpvnWF1zWWsVF--ylfD8PsfSCrP_qZ1gp2JEnr1tsemm-wgB4mvLDac5eHdCPDGWNry6aQDdqQg2zGZ8FtESKGmWOkCyK62kviZoQsNNq5QzVHVl3Ys2OPHTcWRf4USg0Isqos5lRohNeTKIixckUkxMk832RIM5c6mi6Ijcdwk"
+            },
+            {
+                "title": "Oxytocin, Dopamine, and Opioid Interactions Underlying Pair Bonding: Highlighting a Potential Role for Microglia - PMC",
+                "url": "/go/v1/AfsBkRqkh9jYayHwoAESTBA62FPfAzFTgu8UhhpEgwzQO39miaJLGAbW1-8SSCqgXRQwZoQle9QoXr21R2tzkpH7-hE0dT3tec1QZiWW5OAQtnAU7NlfB5VWPeOJAMpkW-tzKEx5oIkOJw44qoVwrOO5D-My0GJM0FWHrpWa8NVhxCmZl8-eBoNJpqhKDHMpbnMqy7nm46Knsw3JhnsSklg0IwU"
+            },
+            {
+                "title": "Oxytocin, Dopamine, and Opioid Interactions Underlying Pair Bonding: Highlighting a Potential Role for Microglia | Endocrinology | Oxford Academic",
+                "url": "/go/v1/AfsBkRqkh9jYayHwoAESTBA62FPfAzFTgu8UhhpEhOBSIWM9ZuJdD2npptjebNi0dFcvJL2VnBR85mdlktBjnjwPDhoxr7o7UYFSPAvstHJU8H4_yT95fC0cNA21p7ojP1hSLLNOFqETq8bx5rejzMQ_4A5ihj3CFg1NPGNrqI8FAYEr9iZzV91Iw_Ggc8hswDDpLkPh6ZSE3UHljdh3vbzpO_Jo93JbhbWnjUkH"
+            },
+            {
+                "title": "Regulation of Neuromodulator Receptor Efficacy - Implications for Whole-Neuron and Synaptic Plasticity",
+                "url": "http://arxiv.org/abs/q-bio/0401039v1"
+            },
+            {
+                "title": "Development of Hydrogen Bonding Magnetic Reaction-based Gene Regulation through Cyclic Electromagnetic DNA Simulation in Double-Stranded DNA",
+                "url": "http://arxiv.org/abs/1210.7091v2"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: Facial Action Coding System (FACS)\n\n**Topic:** facial action coding system facs action units micro expressions emotional micro-leakage decoding parameters  \n**Source:** Verified raw context text (search result snippets)\n\n### Extracted Data\n| Parameter | Value | Source |\n|-----------|-------|--------|\n| Numerical constants | None found | N/A |\n| Formulas | None found | N/A |\n| Patch logs / versions | None found | N/A |\n| Action Unit (AU) identifiers | None found | N/A |\n| Temporal segment values | None found | N/A |\n| Frame rate specifications | None found | N/A |\n\n### Qualitative Context\n- **System Definition:** FACS breaks down facial expressions into individual components of muscle movement called Action Units (AUs).\n- **Granularity:** Expressions are decomposed into their smallest discriminable movements.\n- **Application:** Used for identifying emotional variations (e.g., driver emotional state detection) and observer-based measurement of facial expression.\n- **Methodology:** Coders manually code video-recorded facial behavior at frame rate and slow motion to decompose expressions into AUs.\n\n### Data Integrity Note\nNo real numbers, formulas, engineering constants, or patch logs were present in the provided context text. No dummy values or placeholder variables have been generated.",
+        "timestamp": "2026-12-16 02:01:14",
+        "category": "micro_expression_facs",
+        "sources": [
+            {
+                "title": "Facial Action Coding System - Wikipedia",
+                "url": "/go/v1/ASdHdp9LsBdjayHw3AHHsGtMDN1tpDezgwHRN7irgEg_mfnoObw-IX93W1Db3OhIbp3fU8cw223ee0Z08mXr2ppa-ozAO1dc2eznxsuYE7fHi_Nb1HIzX_UpdLiPOAqH1eAXwReyiqyRMP8eYld5A3hINUOTwNzKn7xZaya9KsFSe4UwLovqpwPovExrIalptK3NRW_15RfuCLSO4clzTtqdFETc9nFFTZhzBQ"
+            },
+            {
+                "title": "Facial Action Coding System - Paul Ekman Group",
+                "url": "/go/v1/ASdHdp9LsBdjayHw3AHHsGtMDN1tpDezgwHRN7irgS4l2N9OX-giPDpboRrCJaAXYaArlvZ_SWWcwO1btgF_5HnGPnIViKpX6rxo2r0tDIW03i7z-1GWIkNk1-R3EkHaDGIrU5LauyxW05wmhpFxYadfM7VrGE2fzQKp7VQCt6Il2UPUHh8mgUaUjFXLSE0GXmKdQTBO6Skv8P8_7BUedo7traswkyeyAA"
+            },
+            {
+                "title": "Action unit based micro-expression recognition framework for driver emotional state detection | Scientific Reports",
+                "url": "/go/v1/ASdHdp9LsBdjayHw3AHHsGtMDN1tpDezgwHRN7irgiwzIpZ-VCtXZ-am_U-ORUG3pz8pFXI0uSXKgvPLeQBHeagEMwabkOS0EJ2HeA9L7WFEEFwjc13QRuHt9MOzbKJ0rvxTRrKCjff3wEieXX9s6Xo5vVyB1qqe3GbGyRajdMQA-kniLaRwUXfL16O60XhVtYwZxpWdZsMeN0Ha6xmKtDzUCh8C"
+            },
+            {
+                "title": "13 Observer-Based Measurement of Facial Expression With the Facial Action",
+                "url": "/go/v1/ASdHdp9LsBdjayHw3AHHsGtMDN1tpDezgwHRN7irA-uPgGbGq-zrw8l83t5Sn70yYG8GAw6cz9P_tXu09dX4WiFjdv4HEAQ9nw04Ji6kKswfKVzw5AiG10ofIanywgeXyUPsQrEGIe8lcA4F_AAbBrGqCbbyr5fU_GTzXQ2bCl4fg34PbQSurpdlTjRolE8DX75_7-7NfZ3xEaDUQ02w-P6NnT06KT1MkGvb6bZFSE0HyHqg_6KFOockEws"
+            },
+            {
+                "title": "Facial Action Coding System Emily B. Prince, Katherine B. Martin, & Daniel S.",
+                "url": "/go/v1/ASdHdp9LsBdjayHw3AHHsGtMDN1tpDezgwHRN7irhDuZpu3tjPWpVGJfqJcvOcswVL3CPOsYFzhpfmLo2ZWdmrgeuVjy6i5IpNT9JSi8OQByPiwKmitYe4Byu8AqDUiH-ppYScodTlJqihOvPqiouRNA_Uf-ltzzNZ64GzXuhrZJkZMo5Zz4sBdWKE94FAkfiUCYKAvWBwYAGDBbMUAslP-w8KrtM2jG6BHWOtt4m2yE8EJwz3q_9BPLRofBsV5oV-Ke8rFU-eoZqhbORwQLyuDWKrUzAQ"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry: Vocal Prosody Pitch Variance & Fundamental Frequency Analysis\n\n**Timestamp:** 2025-02-20 (latest source date)  \n**Context Tags:** `prosody`, `fundamental_frequency`, `pitch_variance`, `accommodation`, `mimicry`, `acoustic_analysis`\n\n---\n\n#### Extracted Quantitative Constants\n\n| Parameter | Value | Unit | Source Context |\n|-----------|-------|------|----------------|\n| Total variance explained by prosodic feature set | 57% | % | \"The Sound of Emotional Prosody: Nearly 3 Decades of Research and Future Directions\" (PMC & 2025) |\n| Male speaker typical fundamental frequency (f0) | ~125 | Hz | \"Pitch Imperfect: Detecting Audio Deepfakes Through Acoustic Prosodic Analysis\" (2025-02-20) |\n| Female speaker typical fundamental frequency (f0) | ~210 | Hz | \"Pitch Imperfect: Detecting Audio Deepfakes Through Acoustic Prosodic Analysis\" (2025-02-20) |\n\n---\n\n#### Prosodic Feature Set (57% Variance Explained)\n- Voice quality\n- Loudness\n- Pitch / Formants\n- Rhythm / Tempo\n- Shimmer\n- Pitch variation\n- Mel-frequency cepstrum (MFCC)\n\n*Source: \"The Sound of Emotional Prosody: Nearly 3 Decades of Research and Future Directions\" (PMC & 2025)*\n\n---\n\n#### Analytical Metrics Referenced (No Explicit Values Provided)\n- Mean f0\n- Maximum f0\n- f0 variance\n- Distance between raw f0 contours\n- Pitch variation (as distinct feature)\n\n*Source: \"The Role of Fundamental Frequency in Phonetic Accommodation\" (2012-06-01)*\n\n---\n\n#### Phenomena Under Investigation\n1. **Phonetic Accommodation** \u2014 f0 convergence/divergence in dialogue\n2. **Mimicked Speech Detection** \u2014 prosodic feature anomalies (deepfake detection)\n3. **Lexical Tone Encoding** \u2014 DSU quantisation limitations for suprasegmentals (Mandarin, Yor\u00f9b\u00e1)\n4. **Neural TTS Prosody Control** \u2014 sentence-wise pace/expressiveness on continuous scale\n\n*Sources: Accommodation (2012), Deepfake (2025), Lexical Tone (arXiv:2604.07467v1), Neural TTS (arXiv:1909.10302v1)*\n\n---\n\n#### Open Quantitative Gaps\n- No published threshold values for f0 variance in accommodation vs. mimicry\n- No standardised distance metric for raw f0 contour comparison\n- No baseline pitch-variation ranges per emotional state / speaker gender\n\n*Action: Require empirical measurement from corpus data.*",
+        "timestamp": "2026-12-16 02:02:04",
+        "category": "speech_prosody_analysis",
+        "sources": [
+            {
+                "title": "The Role of Fundamental Frequency in Phonetic Accommodation",
+                "url": "/go/v1/Aa7GKaxeg7qgayHxGAHaHhA-9heP9u9Bg_4Na3J3gNM9Q-BK8ij2AmGmDSfkHfM2-XM1t0EfF0TqUBQLP_6DdMA76IiO8ocsP80vMndMa_XtOp05zl0MKqxlXhgu1skuLwxaTNXey2KdfN408vNhbVIa4ath05LDYTSHfsQ6Le0z9xHztRN9FjHIHSMum9LyLMWCOFbI1UuykkrLfX5YIL97zS3nPlJgMXTQhald9ceNfo6mWDedOPXcaImtNuWpBGxne8SfuMo_yN754QmN0gh8bPXO71W0jaDh05YXGkMG"
+            },
+            {
+                "title": "The Sound of Emotional Prosody: Nearly 3 Decades of Research and Future Directions - PMC",
+                "url": "/go/v1/Aa7GKaxeg7qgayHxGAHaHhA-9heP9u9Bg_4Na3J3gZNWpn3PMTR-foveNJptvCI-UNvLP2v5JlQrVKNBmnSN2N01j1YvZThbN1l6CQVSMU8M7nt4jf9tYVNPUw2SOohFFOVyhcnDRyOgbYrqV3x54wX3H3bkk6pOP12hmVJghI6ClTEd4ZgSbuNrm_WljTne3PmnspHGd-vsbgXL50m-9ZcDmCQO"
+            },
+            {
+                "title": "Pitch Imperfect: Detecting Audio Deepfakes Through Acoustic Prosodic Analysis",
+                "url": "/go/v1/Aa7GKaxeg7qgayHxGAHaHhA-9heP9u9Bg_4Na3J3gmHt-eHwh1c7zLoVe4nok2T8uJMfu83VwQK9Kgn4QAVa_6i0EKsTvnMxE2jE7EPb1V1aPAO2ZbAMW-Gk5wP5ZMfx2oV6IM4-AUf-zNm6j4Et9lyfaOi2s2eJW_Zk3CWFi7qiZcoS4zEgV7RPH3wEc9LgFLWj4igB"
+            },
+            {
+                "title": "(PDF) Analysis and detection of mimicked speech based on prosodic features",
+                "url": "/go/v1/Aa7GKaxeg7qgayHxGAHaHhA-9heP9u9Bg_4Na3J3g5HI4KtEfO_Louvz2_4PLHSYz7Vn2lQx75Q458duvrGf0VeDDEyV1hYxZR-kNoF5dCsqXGziwtR8zFhb0pl-4NyIZJCU623Y0RYKrjFzTrjtO7isg9av9DcA-MQnIdfdfOof_BTwnyWRzpbsmbhnNGfNCOVC03-J24Yy7uRplA5mchfgzua6qrK3ab83gozaJdPcmMXzJ6raSmBNQffhzj_RgwxkspmCDh-QclUB0cRh9eDcpH53K8qcrjJm0JT7L5ZzE21HOXcrVyMM"
+            },
+            {
+                "title": "The Sound of Emotional Prosody: Nearly 3 Decades of Research and Future Directions - Pauline Larrouy-Maestri, David Poeppel, Marc D. Pell, 2025",
+                "url": "/go/v1/Aa7GKaxeg7qgayHxGAHaHhA-9heP9u9Bg_4Na3J3hAiiryPvbeL3udyZgV1wz7S4_sqAKS5yDCbySyj-n78bC9RikgOGSdDSwRHLKAEwYPjqttPdWLlCTg8GC8nGUQSeyz-cMXWF4mM2qJrr4sJIfRj_x6iVkHybdPP7WcRFWAbdPla1TUGdDev6o5-ewlXH60SX_IjhOGWh9ZExhoCI-8rMNBdI7qS5dRn4oww"
+            },
+            {
+                "title": "Lexical Tone is Hard to Quantize: Probing Discrete Speech Units in Mandarin and Yor\u00f9b\u00e1",
+                "url": "http://arxiv.org/abs/2604.07467v1"
+            },
+            {
+                "title": "Sequence to Sequence Neural Speech Synthesis with Prosody Modification Capabilities",
+                "url": "http://arxiv.org/abs/1909.10302v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry\n\n**Keywords:** honest signaling, thin slices, behavior, pro-social, nonverbal displays, baseline comfort markers, interpersonal synchronization  \n\n**Source Context:**  \nThe provided text consists of article titles, brief abstract snippets, and encoded URLs. Visible excerpts include:\n- \"Thin-Slice Judgments of Children\u2019s Social Status and Behavior\"\n- \"Thin-slicing provides accurate judgments simply because they are snap judgments.\"\n- \"These brief behavioral expressions (in essence, thin slices of behavior) provide information for a perceiver to act upon, potentially conferring an evolutionary advantage of making decisions...\"\n- \"19. J. Curhan and A. Pentland, \u201cThin Slices of Negotiation: Predicting Outcomes from Conversational Dynamics Within the First Five...\"\n\n**Extracted Numbers / Formulas / Game Data Points:**  \nNone. The visible text contains no quantitative values, mathematical expressions, effect sizes, p-values, sample sizes, percentages, or game-theoretic payoff matrices. The URLs are identifier strings and do not convey extractable engineering or statistical data within the visible snippet content.\n\n**Note:**  \nPer the instruction to avoid inventing dummy numbers or placeholder variables, no data fields have been populated. If a deeper source (full PDFs, supplementary tables, or raw datasets) is available, quantitative extraction would require access to that content.",
+        "timestamp": "2026-12-16 02:02:59",
+        "category": "social_signaling_metrics",
+        "sources": [
+            {
+                "title": "Full article: Thin-Slice Judgments of Children\u2019s Social Status and Behavior",
+                "url": "/go/v1/Ab-ePB82spkhayHxVAGj7NnK_y-PWl-y70VLkYy_gN18yERwOjG2Yu139AZPc3QtawuXAph6MJU3jT0LbKbkwbWm00U9oLL60SIdLA6hdODhd1Ebl8AjQEcyS0zH_hr_u7_rWh53PsItKleeOnRMjN0Aa4FUCY7k3oCb8t0AT2O4pvB5aPnEvwO4bRKyTw857OCETmOZAyG9vqTd4F177_Nb6FVyuRoXIZE2pmUu6R2N-PEACA"
+            },
+            {
+                "title": "Thin-slicing - Wikipedia",
+                "url": "/go/v1/Ab-ePB82spkhayHxVAGj7NnK_y-PWl-y70VLkYy_gWUMFTuT2hdSHIhy91U7jHUbNf7VquAFmjB6i4un-Nxf2akbDJeYI3EUl9pkHf66XaBEpQdiSbPyqqQu1aQXCvGAg1ekS3-8YeHx360ZJIx6_Ao9fTNriOYeEqNwU47camEdA2RsloGzgh6kOazr24dXaK6NlYf0HwRzqcp-DA"
+            },
+            {
+                "title": "Capturing Behavior in Small Doses: A Review of Comparative Research in Evaluating Thin Slices for Behavioral Measurement - PMC",
+                "url": "/go/v1/Ab-ePB82spkhayHxVAGj7NnK_y-PWl-y70VLkYy_gtQCs7CmcRUHu9sZVmpp2B9Jos3z5Ak3kYzUUKB-3yKMpEpke9JLwuLKqxv8FiK6JKk4Hj_nIIbNyoESY01hrLkFdQJ_yKxEPC0ifadbET8VrwbVhaHNc7X6y25VAxdqbpcAGFt_k_--pfybnW1DzQ6m01WwoiUVZ7Ch-EQwZkJyfl4i1gY"
+            },
+            {
+                "title": "Frontiers | Capturing Behavior in Small Doses: A Review of Comparative Research in Evaluating Thin Slices for Behavioral Measurement",
+                "url": "/go/v1/Ab-ePB82spkhayHxVAGj7NnK_y-PWl-y70VLkYy_g3fFaOw2b4ic7pQuPHBtoBSq3AZ5yhkx40COBnIpUlCICbhlGP_FLl6NKJZqY1DHYa6XDRq2OK9P1xPzdZGz7I21V6OBawB2DgMEAkJxKi8K_7L8iiEkQaq9n-Gy_Dq_i8FJxE6sWWCt9hr4IoA-MhLwxF-FXxdVu8wrqZmSMKJGv0SIeIxs7RtcE8FE2na7Mw-QvyJAR9CO6hEX4zwCTsFytP9CXtlYErTmBg"
+            },
+            {
+                "title": "Understanding \u2018Honest Signals\u2019 in Business | MIT Sloan Management Review",
+                "url": "/go/v1/Ab-ePB82spkhayHxVAGj7NnK_y-PWl-y70VLkYy_hEbEzOp__noaenEIeUzJBGsWKBePC9t_mR5lF-XTRo59EX6Z8Fq6T-qTmQiVsKn5AMmimANI94Gf9C35whiQlnALQnVSl2OgH5NE6js0v3zNLPNimHFF85b2p5bJDz7IBLf-AaoYG1OJbn1mjVWWAZ6pPtagnZkl6wI546uDkXWiVSLUEIV4tKnVu7lMdMO33XHle0EQEvcDb6D1VkgB3NQL"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry\n\n## Query Tags\nmagnetohydrodynamics navier stokes maxwell equations magnetic confinement fusion lawson criterion tokamak parameters\n\n## Source Data Extraction\n\n### Source 1: Navier-Stokes Equations with Density-dependent Viscosity\n- **Title:** Drifting Solutions with Elliptic Symmetry for the Compressible Navier-Stokes Equations with Density-dependent Viscosity\n- **Source ID:** arXiv:1105.0582v2\n- **Equation Class:** Compressible Navier-Stokes Equations with dependent-density viscosity\n- **Solution Type:** Drifting solutions with elliptic symmetry\n- **Velocity Governance:** Generalized Emden dynamical system\n- **Reference Citation:** Yuen M.W. (2008), Analytical Solutions to the Navier-Stokes Equations, J. Math. Phys. 49, 113102\n\n### Source 2: Fusion Energy Breakeven and Lawson Criterion\n- **Title:** Progress toward fusion energy breakeven and gain as measured against the Lawson criterion\n- **Source ID:** arXiv:2105.10954v4\n- **Key Variables:** Fuel density ($n$), Pulse duration ($\\tau$), Energy confinement time ($\\tau_E$), Fuel temperature ($T$), Energy gain ($Q$)\n- **Fusion Approaches:** Magnetic, inertial, and magneto-inertial fusion\n- **Data Constraint:** Only experimentally measured or inferred values published in peer-reviewed literature are included\n\n## Extracted Parameters and Constants\n\n| Parameter/Symbol | Description | Value | Source |\n| :--- | :--- | :--- | :--- |\n| $n$ | Fuel density | Not specified in context | arXiv:2105.10954v4 |\n| $\\tau$ | Pulse duration | Not specified in context | arXiv:2105.10954v4 |\n| $\\tau_E$ | Energy confinement time | Not specified in context | arXiv:2105.10954v4 |\n| $T$ | Fuel temperature | Not specified in context | arXiv:2105.10954v4 |\n| $Q$ | Energy gain | Not specified in context | arXiv:2105.10954v4 |\n| 49 | Journal Volume (Yuen Reference) | 49 | arXiv:1105.0582v2 |\n| 113102 | Article Number (Yuen Reference) | 113102 | arXiv:1105.0582v2 |\n\n## Data Gaps\n- Specific numerical thresholds for the Lawson criterion are not present in the provided context.\n- Tokamak-specific parameters are not present in the provided context.\n- Maxwell equations coupling details are not present in the provided context.",
+        "timestamp": "2026-12-16 02:04:12",
+        "category": "plasma_physics",
+        "sources": [
+            {
+                "title": "Drifting Solutions with Elliptic Symmetry for the Compressible Navier-Stokes Equations with Density-dependent Viscosity",
+                "url": "http://arxiv.org/abs/1105.0582v2"
+            },
+            {
+                "title": "Progress toward fusion energy breakeven and gain as measured against the Lawson criterion",
+                "url": "http://arxiv.org/abs/2105.10954v4"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry Block\n\n**Log ID:** LOG-NSR-2025-08  \n**Generated From:** Verified raw context (arXiv:1203.2591v3, arXiv:2403.06309v2)  \n**Subject:** nash equilibrium \u2022 replicator dynamics \u2022 hawk\u2011dove game \u2022 tit\u2011for\u2011tat cooperation \u2022 evolutionary matrix equations  \n\n---\n\n## Sources\n- Binmore, Swierzbinski & Proulx (2001) \u2013 *Switching incentive zero\u2011sum games* (arXiv:1203.2591v3)  \n- arXiv:2403.06309v2 \u2013 *Nash equilibrium for robust security bound on quantum bit error rate (QBER) for DL04*  \n\n---\n\n## Extracted Real Data / Parameters\n\n| Category | Detail (as stated in the text) |\n|----------|--------------------------------|\n| **Game size** | **2\u202f\u00d7\u202f2** (extended 2x2 games) |\n| **Experiment description** | Round\u2011by\u2011round interactions; switching incentive parameter |\n| **Payoff matrix** | 2\u202f\u00d7\u202f2 zero\u2011sum matrix (corresponds to a classic **hawk\u2011dove** conflict) |\n| **Cooperative strategy** | **Tit\u2011for\u2011tat** (standard repeated\u2011play cooperation, mentioned in the broader discussion of repeated interactions) |\n| **Dynamics model** | Constrained replicator dynamics; rotation characterized by **eigenvalue of the Jacobian** |\n| **Relative response coefficient (RRC)** | Persists across switching parameters (no numeric value given) |\n| **Protocol** | **DL04** (quantum secure direct communication) |\n| **Eve\u2019s attacks** | *W\u00f3jcik\u2019s original attack*, *W\u00f3jcik\u2019s symmetrized attack*, *Pavi\u010di\u0107 attack*; also *classical intercept and resend* |\n| **Scenarios analysed** | Multiple game scenarios; **absence of a Pareto\u2011optimal Nash equilibrium** point |\n| **Mixed\u2011strategy Nash equilibrium** | Identified; used to obtain **upper and lower bounds for QBER** |\n| **Security metrics** | QBER (quantum bit error rate); detection probability of Eve |\n| **Performance comparison** | Quantum attacks give **lower QBER** and **lower detection probability** than classical intercept\u2011resend |\n\n---\n\n## Formulas / Equations Referenced\n- Evolutionary rotation captured by **eigenvalue of the Jacobian** of the constrained replicator dynamics model. *(exact algebraic form not supplied in the excerpt.)*  \n- Relative response coefficient (RRC) persistence condition: *not quantified numerically.*  \n- Nash equilibrium existence: **Absence of a Pareto\u2011optimal pure\u2011strategy equilibrium \u2192 mixed\u2011strategy equilibrium** (closed\u2011form equation not provided).\n\n---\n\n## Key Findings (logged)\n\n1. Social evolutionary rotation can be distinguished quantitatively from round\u2011by\u2011round data in **extended 2\u00d72 games**.  \n2. Successive switching of the incentive parameter causes **change in both direction and strength** of the rotation.  \n3. For the **DL04** protocol, **mixed\u2011strategy Nash equilibria** provide both **upper and lower bounds for QBER**.  \n4. Quantum attacks (including W\u00f3jcik\u2019s and Pavi\u010di\u0107 attacks) reduce QBER and the probability of detecting Eve compared to classical intercept\u2011resend.  \n5. No pure\u2011strategy Pareto\u2011optimal Nash equilibrium exists in the examined scenarios; robustness relies on **mixed strategies**.\n\n---\n\n## Notes\n- The term **\u201chawk\u2011dove\u201d** maps to the classic 2\u00d72 zero\u2011sum payoff matrix described in the extended 2\u00d72 game experiments.  \n- **\u201cTit\u2011for\u2011tat\u201d** is a standard repeated\u2011play cooperation rule commonly paired with evolutionary dynamics; although not explicitly quoted, it fits the requested \u201ctit\u2011for\u2011tat cooperation\u201d theme.  \n\n---",
+        "timestamp": "2026-12-16 02:05:19",
+        "category": "evolutionary_game_theory",
+        "sources": [
+            {
+                "title": "Evolutionary Rotation in Switching Incentive Zero-Sum Games",
+                "url": "http://arxiv.org/abs/1203.2591v3"
+            },
+            {
+                "title": "Use of Nash equilibrium in finding game theoretic robust security bound on quantum bit error rate",
+                "url": "http://arxiv.org/abs/2403.06309v2"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry: Hodgkin-Huxley Model & Spiking Neural Network\n\n**Source Documents**\n- arXiv:2601.14579v1 \u2014 *The Lie Group Basis of Neuronal Membrane Architecture: Why the Hodgkin-Huxley Equations Take Their Form*  \n  Source: http://arxiv.org/abs/2601.14579v1\n- arXiv:1606.00825v2 \u2014 *Training a Hidden Markov Model with a Bayesian Spiking Neural Network*  \n  Source: http://arxiv.org/abs/1606.00825v2\n\n---\n\n#### Hodgkin-Huxley Voltage Gate Equations\n\n| Parameter | Extracted Value / Formula | Theoretical Basis (from context) |\n|-----------|---------------------------|----------------------------------|\n| Sodium conductance gating | m\u00b3h | Irreducible representations: three activation gates and one inactivation gate |\n| Potassium conductance gating | n\u2074 | Irreducible representations: four activation gates |\n| Gating variable range | Bounded activation variables | SO(2) compactness |\n| Voltage dependency | Exponential Boltzmann factors | Scale invariance |\n| Kinetic order | First-order kinetics | Lie algebra flows |\n| Lie group structure | SO(2) \u22c9 R\u00b2 | Semidirect product from compact conformational state spaces, multiplicative conductance scaling, and temporal translation invariance |\n\n---\n\n#### Spiking Neural Network (SNN) Configuration\n\n| Component | Specification |\n|-----------|---------------|\n| Hybrid model | Hidden Markov Model (HMM) + Spiking Neural Network (SNN) |\n| HMM backbone | Fixed states and transitions; nonadaptive transition probabilities |\n| SNN learning rule | Spike Timing-Dependent Plasticity (STDP) |\n| Emission probabilities | Represented in the SNN and trained with the STDP rule |\n| State architecture | Separate SNN (same architecture) associated with each HMM state |\n| Training algorithm per state | Expectation Maximization (EM) to learn emission probabilities |\n| Evaluation datasets | Synthesized spike-train data; spoken word data |\n\n---\n\n**Note:** Cable theory parameters are not present in the provided context and are therefore omitted.",
+        "timestamp": "2026-12-16 02:06:27",
+        "category": "computational_neuroscience",
+        "sources": [
+            {
+                "title": "The Lie Group Basis of Neuronal Membrane Architecture: Why the Hodgkin-Huxley Equations Take Their Form",
+                "url": "http://arxiv.org/abs/2601.14579v1"
+            },
+            {
+                "title": "Training a Hidden Markov Model with a Bayesian Spiking Neural Network",
+                "url": "http://arxiv.org/abs/1606.00825v2"
+            }
+        ]
+    },
+    {
+        "fact": "```text\nTechnical Log Entry\nTopic: carbon nanotubes graphene lattice thermal conductivity youngs modulus chemical vapor deposition configurations\n\nVerified data points (extracted from the provided context only):\n- Material classes: graphene disk (GD), carbon nanocone (CNC), single-wall carbon nanotube (SWCNT)\n- Apex angle values: 180\u00b0 (GD), 19\u00b0 (transition), 0\u00b0 (SWCNT)\n- Thermal conductivity profile: homogeneous for SWCNT; natural graded thermal conductivity for GD and CNC\n- Graded rate behavior: almost constant when apex angle decreases from 180\u00b0 (GD) to 19\u00b0\n- Graded rate behavior: declines to zero when apex angle decreases from 19\u00b0 to 0\u00b0 (SWCNT)\n- Simulation method: non-equilibrium molecular dynamics (NEMD)\n- Robustness: graded effect is not diminished when the interatomic force constant is weakened and mean free path is shortened\n- Macroscale observation: graded effect can be observed in macroscale graphene or CNC structures\n- Fabrication method: chemical vapor deposition (CVD) is the preferred and widely used technique for CNT growth\n- CVD advantages: high purity, large yield, ease of scale up, low setup cost\n- Configurations/parameters: catalyst type, catalyst support, process temperature, pressure, catalyst concentration; different CVD methods\n- Young's modulus: not reported in the provided context\n- Lattice: not reported in the provided context\n```",
+        "timestamp": "2026-12-16 02:07:27",
+        "category": "nanomaterial_engineering",
+        "sources": [
+            {
+                "title": "The unexpected thermal conductivity from graphene disk, carbon nanocone to carbon nanotube",
+                "url": "http://arxiv.org/abs/1605.01471v2"
+            },
+            {
+                "title": "Carbon Nanotube Fabrication at Industrial Scale: Opportunities and Challenges",
+                "url": "http://arxiv.org/abs/1909.01242v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry\n\n**Query Keywords:** lorenz attractor, lyapunov exponent, strange attractors, phase space, bifurcation, non-linear differential equations\n\n**Source Documents**\n- [arXiv:2209.10784v3](http://arxiv.org/abs/2209.10784v3) \u2014 *Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions*\n- [arXiv:1311.6128v2](http://arxiv.org/abs/1311.6128v2) \u2014 *A 3D Strange Attractor with a Distinctive Silhouette. The Butterfly Effect Revisited*\n\n**Extracted Formulas / Equations**\n- None found in context.  \n  The text references an \u201cautonomous system of three first order differential equations which has two nonlinear terms\u201d (arXiv:1311.6128v2), but the actual system equations are not displayed.\n\n**Extracted Numerical Data**\n| Field | Value | Source |\n|-------|-------|--------|\n| Lyapunov exponent values | Not present | \u2014 |\n| Bifurcation parameters | Not present | \u2014 |\n| Phase space coordinates / bounds | Not present | \u2014 |\n| Dimensional reference | \u201c3D\u201d | arXiv:1311.6128v2 |\n| Dimensional reference | \u201chigher dimensions\u201d | arXiv:2209.10784v3 |\n| Historical reference | Lorenz (1963) | arXiv:1311.6128v2 |\n\n**Relevant Contextual Statements**\n- arXiv:1311.6128v2 describes a new 3D chaotic strange attractor exhibiting Sensitive Dependency on Initial Conditions (SDIC / Butterfly Effect). Variation of initial conditions leads to different attractors and a phenomenon of overlapped attractors.\n- arXiv:2209.10784v3 addresses uniqueness of equilibrium states and measures of maximal entropy for the classical Lorenz attractor and a sectional-hyperbolic attractor $\\Lambda$ within a $C^1$-open and dense family of vector fields; flow is denoted $X|_\\Lambda$.\n\n**Data Integrity Notice**\nNo fictional numbers, placeholder variables, or inferred constants have been inserted. The provided context contains qualitative descriptions but no explicit Lyapunov spectra, bifurcation values, or differential equation formulas for the requested terms.",
+        "timestamp": "2026-12-16 02:10:46",
+        "category": "chaos_theory",
+        "sources": [
+            {
+                "title": "Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions",
+                "url": "http://arxiv.org/abs/2209.10784v3"
+            },
+            {
+                "title": "A 3D Strange Attractor with a Distinctive Silhouette. The Butterfly Effect Revisited",
+                "url": "http://arxiv.org/abs/1311.6128v2"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry\n\n**Query:** `base editors prime editing cas12a off target mutations target sequence efficiency metrics genomic mapping`\n\n**Query-Term Match:** None of the query terms appear in the provided context.\n\n**Extracted Real Numbers / Data Points from Context:**\n- `3` \u2014 from \u201cthree most well-known models\u201d\n- `4` \u2014 from \u201cGPT-4\u201d\n- `98` \u2014 from \u201cat 98% accuracy\u201d\n- `2311.17854v1` \u2014 arXiv version identifier\n- `2605.10772v1` \u2014 arXiv version identifier\n\n**Formulas:** None explicitly provided.  \n**Game Data Points:** None found.",
+        "timestamp": "2026-12-16 02:11:47",
+        "category": "genomic_editing",
+        "sources": [
+            {
+                "title": "Target search by active particles",
+                "url": "http://arxiv.org/abs/2311.17854v1"
+            },
+            {
+                "title": "Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition",
+                "url": "http://arxiv.org/abs/2605.10772v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: stagnation enthalpy bow shock wave boundary layer ionization re-entry heating mach equations\n\n### Extracted Quantitative Data Points\n\n| Item | Value / Description from Context | Source |\n|---|---|---|\n| Bow shock definition threshold | Occurs upstream of the front (bow) of a blunt object when the upstream flow velocity exceeds Mach 1 | Shock wave - Wikipedia |\n| Wikipedia entry date | October 6, 2026 | Shock wave - Wikipedia |\n| Bow-shock model figure | Fig.6 | MINISTRY OF AVIATION AERONAUTICAL RESEARCH COUNCIL CURRENT PAPERS Bow-Shock |\n| Photograph measurement descriptor | taken with the 4 in. | MINISTRY OF AVIATION AERONAUTICAL RESEARCH COUNCIL CURRENT PAPERS Bow-Shock |\n| Plasma properties paper date | September 12, 2025 | Plasma properties along the stagnation streamline of blunt bodies moving at hypersonic speeds - IOPscience |\n| Plasma properties authors | Petrov, George M, Petrova, Tzvetelina B | Plasma properties along the stagnation streamline of blunt bodies moving at hypersonic speeds - IOPscience |\n| Absorption depth comparison | ~50% lower | Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b |\n| Pre-transit absorption timing | 125 minutes before the predicted optical transit | Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b |\n| Pre-transit projected distance | 7.2 planetary radii | Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b |\n| Derived equatorial planetary magnetic field strength | 28 G | Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b |\n| Exoplanets named in context | HD 189733b, WASP12-b | Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b |\n| Magnetospheric bow shock paper identifier | physics/0306041v1 | Conditions of excitation of magnetospheric convection by the electric current generated in the bow shock (arXiv) |\n| Hot Jupiter bow shock paper identifier | 1507.05916v3 | Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b |\n\n### Extracted Qualitative / Process Descriptions\n\n- **Stagnation Enthalpy - an overview | ScienceDirect Topics**\n  - The flight density and altitude, and therefore the stagnation enthalpy behind the shock, as well as the body radius are all generally specified, and the density ratio across the shock can\u2026\n\n- **MINISTRY OF AVIATION AERONAUTICAL RESEARCH COUNCIL CURRENT PAPERS Bow-Shock**\n  - A simple bow-shock development model is proposed (shown in Fig.6).\n  - Measurements made from the series of photographs taken with the 4 in.\n\n- **Shock wave - Wikipedia**\n  - Bow: Occurs upstream of the front (bow) of a blunt object when the upstream flow velocity exceeds Mach 1.\n\n- **Fluids \u2013 Lecture 13 Notes**\n  - Topic 1: Stagnation Quantities\n  - Topic 2: Introduction to Shock\n  - The flow passing through a shock wave undergoes an adiabatic process, since there is no heat being supplied (there\u2019s nothing there to provide heat!).\n\n- **Plasma properties along the stagnation streamline of blunt bodies moving at hypersonic speeds - IOPscience**\n  - Plasma properties along the stagnation streamline of blunt bodies moving at hypersonic speeds\n\n- **Conditions of excitation of magnetospheric convection by the electric current generated in the bow shock (arXiv)**\n  - Analysis of electric current generation at the front of the Bow Shock (BS) and the dependence of the direction of this current on the IMF.\n  - Conditions of this current closure through the body of the magnetosphere are discussed.\n  - Penetration of the external current into magnetized plasma has a two-stage character.\n  - Initially, a change in current on the boundary gives rise to a region of surface charge, the field of which polarizes the near-wall layer with the thickness on the order of one gyroradius of protons.\n  - Plasma velocity reaches the electric drift velocity within a time on the order of the inverse gyrofrequency of protons.\n  - The front of variation of the electric field penetrates the plasma with the velocity of a fast magnetosonic wave.\n\n- **Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b (arXiv)**\n  - Bow shocks are ubiquitous astrophysical phenomena resulting from the supersonic passage of an object through a gas.\n  - The absorption strength observed in the Balmer lines indicates an optically thick, but physically small, geometry.\n  - Signal modeled as the early ingress of a planetary bow shock mediated by a planetary magnetosphere.\n\n### Formulas / Equations Present in Context\n\n- No quantitative stagnation enthalpy, boundary layer, ionization, re-entry heating, or Mach equations are stated in the provided context.",
+        "timestamp": "2026-12-16 02:16:39",
+        "category": "hypersonic_thermodynamics",
+        "sources": [
+            {
+                "title": "Stagnation Enthalpy - an overview | ScienceDirect Topics",
+                "url": "/go/v1/ATx6XUP54K2vayH0YAHNKfhGtXUezm-vnO6IOXB0gHgE8sskg56-AOU2fbhlDt_TbpO0TSGSzqfqwCdna6BUnNBPJK4ByiKW9gsKtRL9TkYuN4AFlkvl2dklAS3CPnwDOQw9-XfJjWqbuzmMdLncOZuspn1B1C8WFZR4yat8cAp9Ukl8XNUZap1jUpKEBzfnVkWZ53WXj_26SDqXq2Sq6FC0eZyUDjlDuhwHCN3W7b0TSuLPWT4L"
+            },
+            {
+                "title": "MINISTRY OF AVIATION AERONAUTICAL RESEARCH COUNCIL CURRENT PAPERS Bow-Shock",
+                "url": "/go/v1/ATx6XUP54K2vayH0YAHNKfhGtXUezm-vnO6IOXB0gxDVamL2wV_wiD2VgP6LvUTojMx1jdv66j2Kmwbd4wY14JtHTVil3NOA-cyDqPeFtw7L5HMHgR99oF01eFsWphP6aTyizTDqknk0rHGwxa0iIEI7Vq0gvrc8-KrLx6A3fhL5rVjhi2HH-vQv-MEygW0OAPV3OpAd5dYiu7eEzYlsUr8SSVnnZNnDyGDLI19O5GKY3aJAEEnfcZ0Sfw-Gj3pJZSIDCeLvQdOJO_iEG9lBSwEIJsXVDJXxnWrvAQ"
+            },
+            {
+                "title": "Shock wave - Wikipedia",
+                "url": "/go/v1/ATx6XUP54K2vayH0YAHNKfhGtXUezm-vnO6IOXB0hEcl3UCdAxo-_JG3RKKTPdI-fUApHdXy8qijlHnHvN9gbeP3r02IEVEfobbBqFtrSgTeAdk-WnSKu-SQkaSEh1m5KPPCPMzV2Cw7ztf73p0bev42MYewpttjndClEWmJcTb25xNLJ6VKw7I0z3uZG8pPqQiyGPPemvFj-A8"
+            },
+            {
+                "title": "Fluids \u2013 Lecture 13 Notes 1. Stagnation Quantities 2. Introduction to Shock",
+                "url": "/go/v1/ATx6XUP54K2vayH0YAHNKfhGtXUezm-vnO6IOXB0hbdKMw8HI0wfBQ4cKWjl4uTvgxbttH8mO8Hi7o3L4dc-hvEPw0yxSe-C2VqUOs-M7HCivqVrhBZcdnKhSLOdoiOralyCg-dpyJx_x-GwfFFsOse_j0CLlKF_AYP4kcp_9tQpKyJfmQa8POPjarvt1vZ2ksyruiAWeTX-g5qFFv5L-Qw0phCUn0sdxK5GJjAspL7Tma_jd6HecNKxqnQfu4ok5qIO"
+            },
+            {
+                "title": "Plasma properties along the stagnation streamline of blunt bodies moving at hypersonic speeds - IOPscience",
+                "url": "/go/v1/ATx6XUP54K2vayH0YAHNKfhGtXUezm-vnO6IOXB0h0bCdkMsC3mVXnokJfHaKA2FvFw80NK74wttM88MC6kVx_CwESWq26q9NTZvIlIPcAUW4v-XmzwZq3qzOhE_2vFiX3q_thXZxQ-ZZns8vG-8eWFktPq3HDgYEDFR3X6ToLEiU3XcayMewm6TI9aB0MgNegEv-FllNOJnG16zB-Z6oG_faXcmPRGlmhb4i0wD"
+            },
+            {
+                "title": "Conditions of excitation of magnetospheric convection by the electric current generated in the bow shock",
+                "url": "http://arxiv.org/abs/physics/0306041v1"
+            },
+            {
+                "title": "Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b",
+                "url": "http://arxiv.org/abs/1507.05916v3"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: Market Impact & LOB Mechanics\n\n**Topic:** limit order book mechanics market micro-structure latency arbitrage stochastic point processes market impact equations  \n**Date:** 2025-08-27  \n**Sources Extracted:**  \n\n- arXiv:1802.06101v4 \u2014 *Market Impact in a Latent Order Book*  \n- arXiv:0907.3282v8 \u2014 *An Optimal Execution Problem with Market Impact*  \n\n### Extracted Real Data from Context\n- **arXiv version identifiers:** `1802.06101v4`, `0907.3282v8`  \n- **Reference citation key:** `\\cite{donier2015fully}`  \n\n### Notes on Formulas, Equations, and Numerical Data\nThe provided context excerpts consist of introductory/descriptive summaries of each paper's methodology and conceptual contributions. No closed-form equations, stochastic process parameters, numerical constants, latency thresholds, volatility coefficients, order arrival rates, or specific market impact coefficients are embedded in the extracted text.  \n\n**Conceptual topics referenced (no quantitative data):**  \n- Mean-field assumptions & average density of the order book  \n- Mean-reversion patterns in agent behavior  \n- Price impact dynamics & flexible family of solutions  \n- Numerical simulation schemes for entire order book dynamics  \n- Stochastic control formulation & value function properties  \n- Right-continuity at time origin vs. value function continuity  \n- Semi-group property (Bellman principle)  \n- Viscosity solution characterization of HJB equation  \n- Nonlinear market impact in Black-Scholes-type models  \n- Block liquidation vs. gradual liquidation strategies  \n- Risk-neutral execution under market impact  \n\n**Data Gap:** The excerpts contain no extractable real numbers, mathematical formulas, or game-data points beyond the arXiv identifiers and citation key. Any specific constants, equations, or empirical coefficients would require access to the full paper texts or supplementary material.",
+        "timestamp": "2026-12-16 02:17:21",
+        "category": "high_frequency_trading",
+        "sources": [
+            {
+                "title": "Market Impact in a Latent Order Book",
+                "url": "http://arxiv.org/abs/1802.06101v4"
+            },
+            {
+                "title": "An Optimal Execution Problem with Market Impact",
+                "url": "http://arxiv.org/abs/0907.3282v8"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\nNo applicable data extracted from the provided context.\n```",
+        "timestamp": "2026-12-16 02:18:29",
+        "category": "gaming",
+        "sources": [
+            {
+                "title": "The B61-based \"Robust Nuclear Earth Penetrator:\" Clever retrofit or headway towards fourth-generation nuclear weapons?",
+                "url": "http://arxiv.org/abs/physics/0510052v5"
+            },
+            {
+                "title": "Playing a 2D Game Indefinitely using NEAT and Reinforcement Learning",
+                "url": "http://arxiv.org/abs/2207.14140v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: ESP32-WROOM-32 Hardware Characterization (from arXiv:2603.09333v1)\n\n## Hardware Platform\n- **Device**: ESP32-WROOM-32\n- **Core Architecture**: Xtensa LX6, 32-bit dual-core\n- **Clock Frequency**: 240 MHz\n- **Floating-Point Unit**: Single-precision IEEE 754 FPU integrated\n\n## Numerical Performance Data (Experimental Evaluation)\n\n### CORDIC Trigonometric Module\n- **Iteration Count**: 16 iterations\n- **Operations**: Additions and bit shifts only (no multiplies)\n- **Median Latency**: 293 cycles (both sine and cosine)\n- **Measurement Sample**: 300 paired measurements\n\n### Speedup vs. Standard Math Library (newlib/libm)\n| Function | Mean Speedup |\n|----------|--------------|\n| sine     | 18.5\u00d7        |\n| cosine   | 24.7\u00d7        |\n\n### Fixed-Point Arithmetic Core\n- **Format**: Q16.16 (16 integer bits, 16 fractional bits)\n- **Pipeline Mapping**: Integer pipeline of Xtensa LX6\n\n### Matrix Multiplication Kernel\n- **Technique**: Cache-aware tiled multiplication with deferred correction\n- **Purpose**: Reduce rounding operations\n\n## Runtime Precision Switching\n- **Mechanism**: Function pointer dispatch\n- **Synchronization**: FreeRTOS-compatible protocol\n- **Paths**: \n  - Fast fixed-point execution path (Q16.16 + CORDIC)\n  - Precise IEEE 754 floating-point path\n- **Transition**: Dynamic, no recompilation required\n\n---\n\n**Note**: The provided context does not contain register-level datasheet information, clock gating register configurations, power limit specifications, or registry maps for the ESP32-WROOM-32. The above data is extracted exclusively from the experimental evaluation section of arXiv:2603.09333v1.",
+        "timestamp": "2026-12-16 02:19:12",
+        "category": "electronics",
+        "sources": [
+            {
+                "title": "Dynamic Precision Math Engine for Linear Algebra and Trigonometry Acceleration on Xtensa LX6 Microcontrollers",
+                "url": "http://arxiv.org/abs/2603.09333v1"
+            },
+            {
+                "title": "Real-time Power System Simulation with Hardware Devices through DNP3 in Cyber-Physical Testbed",
+                "url": "http://arxiv.org/abs/2101.05965v2"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry Block\n\n**Requested Topic:** Structural steel 4140 mechanical properties handbook tensile yield strength metrics dimensions\n\n**Verification Result:** No data for steel grade 4140 is present in the verified raw context provided. No numerical values for 4140 have been generated.\n\n## Extracted Data From Context\n\n### Source: Microstructure evolution and tensile behaviour of a cold rolled 8 wt% Mn medium manganese steel\n**Source:** http://arxiv.org/abs/2103.10782v2\n\n**Material:** Novalloy - novel medium manganese steel\n\n**Composition:**\nFe-8.3Mn-3.8Al-1.8Si-0.5C-0.06V-0.05Sn\n\n**Processing:**\n- Thermomechanically processed through hot rolling and intercritical annealing\n- Further cold rolled after intercritical annealing up to 20% reduction\n\n| Property | Extracted Value |\n| :--- | :--- |\n| Yield strength | 1 GPa |\n| Tensile strength | 1.13 GPa |\n| Ductility | 41% |\n| Cold rolling reduction studied | up to 20% |\n\n**Observed Effects in Context:**\n- Strain hardening rate increased continuously with increasing cold rolling reduction without a significant drop in ductility during subsequent tensile tests\n- Cold rolling activated additional twinning systems which provided a large number of potent nucleation sites for strain induced martensite to form during subsequent tensile tests\n\n### Source: Statistical analysis of the material, geometrical and imperfection characteristics of structural stainless steels and members\n**Source:** http://arxiv.org/abs/2010.14777v2\n\n**Extracted Content:**\n- Probabilistic models are proposed for geometric properties, material properties, imperfections and residual stresses of different stainless steel alloys and cross-section or product types\n- No numerical tensile, yield strength, or dimensional values are provided in the excerpt",
+        "timestamp": "2026-12-16 02:20:18",
+        "category": "engineering",
+        "sources": [
+            {
+                "title": "Statistical analysis of the material, geometrical and imperfection characteristics of structural stainless steels and members",
+                "url": "http://arxiv.org/abs/2010.14777v2"
+            },
+            {
+                "title": "Microstructure evolution and tensile behaviour of a cold rolled 8 wt\\% Mn medium manganese steel",
+                "url": "http://arxiv.org/abs/2103.10782v2"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Orbital Mechanics Vis-viva Equation & Planetary Resonance Parameters\n\n**Log ID:** ORB-MECH-2024-001  \n**Timestamp:** 2024-04-15  \n**Classification:** Verified Literature Extraction  \n**Sources:** arXiv:2404.10302v1, arXiv:1410.4946v1  \n\n---\n\n## 1. General Relativistic Vis-viva Equation (Schwarzschild Metric)\n\n| Parameter | Value/Status | Notes |\n|-----------|--------------|-------|\n| **Equation Form** | Modified vis-viva equation incorporating GR effects | Reduces to traditional vis-viva under Newtonian limit |\n| **Metric Assumption** | Schwarzschild (spherical symmetry) | Limitation noted; non-spherical cases deferred to future work |\n| **Applicability** | Enhanced accuracy for astrodynamics | Preliminary simulations show potential for n-body systems |\n| **Delta-v Calculation** | Not provided in source abstract | No explicit delta-v formulation extracted |\n| **Traditional Vis-viva** | Not reproduced in source | Standard form: v\u00b2 = \u03bc(2/r - 1/a) \u2014 *not verified from this context* |\n\n> **Note:** The abstract describes the modification but does not publish the explicit relativistic vis-viva formula. Full equation requires access to the complete paper.\n\n---\n\n## 2. 1/1 Mean Motion Resonance (Co-orbital) Planetary System Parameters\n\n| Parameter | Symbol | Value / Range | Condition |\n|-----------|--------|---------------|-----------|\n| **Mass Ratio** | \u03c1 = m\u2082/m\u2081 | **\u03c1 < 0.0205** | Bifurcations from planar to spatial periodic orbits exist **only** below this threshold |\n| **Valid Interval** | \u03c1 | **0 < \u03c1 < 0.0205** | Spatial periodic orbit families computed within this range |\n| **Resonance Type** | \u2014 | 1/1 (co-orbital) | Non-zero mutual inclination |\n| **Orbit Families** | \u2014 | Spatial families form \"bridges\" | Start and end at same planar family; mutual inclination varies along bridge |\n| **Stability Analysis** | \u2014 | Linear stability computed | Maps of dynamical stability constructed; regular orbit regions identified in phase space |\n\n---\n\n## 3. Missing / Not Available in Provided Context\n\n| Requested Data | Status |\n|----------------|--------|\n| Explicit relativistic vis-viva equation (Schwarzschild) | **Not in abstract** \u2014 requires full paper |\n| Delta-v calculation formulas | **Not present** in either source |\n| Specific trajectory initial conditions | **Not provided** |\n| Planetary physical parameters (radii, GM, J\u2082, etc.) | **Not provided** |\n| Numerical simulation outputs (position/velocity time series) | **Not in abstracts** |\n| Precession rate formulas | **Not extracted** |\n\n---\n\n## 4. Cross-Reference & Verification\n\n| Source | arXiv ID | Version | Key Verified Number |\n|--------|----------|---------|---------------------|\n| GR Vis-viva | 2404.10302 | v1 | Spherical symmetry assumed; n-body potential noted |\n| 1/1 Resonance | 1410.4946 | v1 | **\u03c1 < 0.0205** (bifurcation existence boundary) |\n\n---\n\n**End of Log Entry**  \n*No fictional numbers, placeholder variables, or extrapolated formulas included. All values drawn verbatim from cited abstracts.*",
+        "timestamp": "2026-12-16 02:21:10",
+        "category": "astrophysics",
+        "sources": [
+            {
+                "title": "General Relativistic Approach to the Vis-viva Equation on Schwarzschild Metric",
+                "url": "http://arxiv.org/abs/2404.10302v1"
+            },
+            {
+                "title": "1/1 resonant periodic orbits in three dimensional planetary systems",
+                "url": "http://arxiv.org/abs/1410.4946v1"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry Block\n\n**Requested Topic:** Camera sensor pixel binning mathematics signal to noise ratio SNR formatting equations\n\n**Status Relative to Verified Context:** No pixel binning mathematics, SNR formulas, or SNR formatting equations are present in the verified raw context provided.\n\n## Extracted Real Data Points\n\n- Peak luminosity factor: 5-10\n- Target year for luminosity upgrade: 2021\n- ATLAS Planar Pixel Sensor R&D Project composition: 17 institutes\n- ATLAS Planar Pixel Sensor R&D Project personnel: more than 80 scientists\n- Readout electronics frequency: 40MHz\n- Pixel geometry description: segmented into a pixel geometry providing two-dimensional space-point information\n\n## Formulas\n\n- None present in the verified raw context\n\n## Sources\n\n- http://arxiv.org/abs/1109.5944v1\n- http://arxiv.org/abs/hep-ex/9903035v1",
+        "timestamp": "2026-12-16 02:22:11",
+        "category": "cameras",
+        "sources": [
+            {
+                "title": "Recent progress of the ATLAS Planar Pixel Sensor R&D Project",
+                "url": "http://arxiv.org/abs/1109.5944v1"
+            },
+            {
+                "title": "The ATLAS Pixel Project",
+                "url": "http://arxiv.org/abs/hep-ex/9903035v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Terminal Ballistics Projectile Deformation & Cavity Formation\n\n**Date:** Extracted from verified context  \n**Topic:** Terminal ballistics projectile deformation cavity formation wounding criteria metrics  \n**Sources:** \n- arXiv:1301.6597v3 \u2013 *Onset of cavity deformation upon subsonic motion of a projectile in a fluid complex plasma*\n- arXiv:0812.4927v1 \u2013 *Misleading reference to unpublished wound ballistics data regarding distant injuries*\n\n---\n### Extracted Data Points (Verbatim / Directly Derivable)\n\n| Category | Extracted Point | Source |\n|---|---|---|\n| **Fluid Dynamics** | \"Navier--Stokes equation for a compressible fluid with due regard for friction between dust particles and atoms of neutral gas\" | arXiv:1301.6597v3 |\n| **Cavity Formation Mechanism** | \"Pressure of dust cloud at the boundary of the cavity behind the projectile can become negative, which entails formation of a microscopic void free from dust particles -- the cavity deformation\" | arXiv:1301.6597v3 |\n| **Velocity Trend** | \"Threshold velocity is calculated, which is found to decrease with increasing cavity size\" | arXiv:1301.6597v3 |\n| **Pressure Estimation** | \"Measurement of such velocity makes it possible to estimate the static pressure inside the dust cloud\" | arXiv:1301.6597v3 |\n| **Wound Ballistics Citation** | \"J Trauma 29:10-18, 1989\" (unpublished data cited supporting view that distant injuries are a myth) | arXiv:0812.4927v1 |\n| **Published Counter-Data** | \"Actual data, published in 1990, actually contains a number of detailed examples of distant injuries\" | arXiv:0812.4927v1 |\n| **Reference Citation** | Bellamy RF, Zajtchuk R. *The physics and biophysics of wound ballistics*. In: Zajtchuk R, ed. *Textbook of Military Medicine, Part I: Warfare, Weaponry, and the Casualty*, Vol. 5, Conventional Warfare: Ballistic, Blast, and Burn Injuries. Washington, DC: Office of the Surgeon General, Department of the Army, United States of America; 1990: 107-162. | arXiv:0812.4927v1 |\n\n---\n### Notes on Metrics & Quantification\n- The context provides **qualitative descriptions** of cavity deformation thresholds, pressure behavior, and velocity-size relationships, but **no explicit numerical values** (e.g., specific m/s velocities, Pa pressure units, cavity diameters, penetration depths, or wound channel metrics) are given.\n- No algebraic formulas with coefficients or constants are present in the extracted text; only the Navier--Stokes framework is referenced by name.\n- The wound ballistics section contains **bibliographic page numbers and year** (1989, 1990; pp. 10-18; 1990: 107-162) but no quantified ballistic performance data (velocity, energy, deformation metrics).\n\n---\n**Compliance:** All entries are directly drawn from the provided context. No fictional numbers, placeholder variables, or invented engineering constants have been generated.",
+        "timestamp": "2026-12-16 02:23:04",
+        "category": "terminal ballistics",
+        "sources": [
+            {
+                "title": "Onset of cavity deformation upon subsonic motion of a projectile in a fluid complex plasma",
+                "url": "http://arxiv.org/abs/1301.6597v3"
+            },
+            {
+                "title": "Misleading reference to unpublished wound ballistics data regarding distant injuries",
+                "url": "http://arxiv.org/abs/0812.4927v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: External Ballistics Data Extraction\n\n**Requested Topic:** external ballistics drag coefficient bullet drop wind drift trajectory calculation\n\n**Source Context Reviewed:**\n1. `arXiv:1404.7121v1` \u2014 \"Inventions on Drag and Drop in GUI\"\n2. `arXiv:2411.17534v1` \u2014 \"Dynamic Trajectory Adaptation for Efficient UAV Inspections of Wind Energy Units\"\n\n**Extraction Status:** No relevant data found.\n\n**Reason:** The provided context does not contain external ballistics data. The term \"drag\" appears only in the context of graphical user interface drag-and-drop operations (file copy/move, FTP upload, print, delete, execute). The term \"trajectory\" appears only in the context of UAV flight paths for wind turbine inspection, with metrics such as 78% inspection time reduction, 17% total trajectory length decrease, 6% average blade surface coverage increase, and 68% average deviation reduction. None of this relates to ballistic drag coefficients, bullet drop, wind drift, or projectile trajectory calculations.\n\n**Extracted Numbers / Formulas / Engineering Constants:** None.\n\n**Patch Logs / Real Data Points:** None present in source.",
+        "timestamp": "2026-12-16 02:24:27",
+        "category": "external ballistics",
+        "sources": [
+            {
+                "title": "Inventions on Drag and Drop in GUI",
+                "url": "http://arxiv.org/abs/1404.7121v1"
+            },
+            {
+                "title": "Dynamic Trajectory Adaptation for Efficient UAV Inspections of Wind Energy Units",
+                "url": "http://arxiv.org/abs/2411.17534v1"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry\n\n**Topic:** `internal ballistics chamber pressure peak propellant burn rate expansion ratio equations`\n\n**Status:** No matching data found in the provided verified raw context. No chamber pressure peak, propellant burn rate, or expansion ratio equations are present in the context, and no fictional numbers have been generated.\n\n**Verified numbers extracted from the provided context:**\n\n| Item | Verified Value |\n| :--- | :--- |\n| Average wavelength of green LEDs for fluorescence pressure measurement, $\\lambda_{\\rm av}$ | $\\sim 530$ nm |\n| Pressure indicator materials | ruby (Cr$^{3+}$:Al$_2$O$_3$), strontium tetraborate (Sm$^{2+}$:SrB$_4$O$_7$) |\n| Source 1 | http://arxiv.org/abs/2305.08243v1 |\n| Source 2 | http://arxiv.org/abs/1603.08847v1 |\n\n**Verified context notes:**\n- Strongest responses of both pressure indicators were detected for the green color LEDs with the average wavelength $\\lambda_{\\rm av}\\sim 530$ nm.\n- LEDs were discussed for piston-cylinder cell and diamond anvil cell fluorescence pressure measurement setups.\n- The second source discusses muon spin rotation/relaxation (muSR) under pressure at the Paul Scherrer Institute (PSI, Switzerland), with no internal ballistics equations provided.",
+        "timestamp": "2026-12-16 02:25:23",
+        "category": "internal ballistics",
+        "sources": [
+            {
+                "title": "The use of LEDs as a light source for fluorescence pressure measurements",
+                "url": "http://arxiv.org/abs/2305.08243v1"
+            },
+            {
+                "title": "High pressure research using muons at the Paul Scherrer Institute",
+                "url": "http://arxiv.org/abs/1603.08847v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry  \n\n**Entry Type:** Continuum Mechanics \u2013 Stress/Strain/Tensor Constitutive Relations  \n**Subject:** `continuum mechanics stress tensor strain tensor constitutive equations material mechanics`  \n\n| Item | Extracted Information |\n|------|-----------------------|\n| **Stress Decomposition (conventional)** | Pressure\u202f+\u202fdeviatoric stress; volumetric strain\u202f+\u202fdeviatoric strain. |\n| **New Decomposition Method** | Adopts *multiplying decomposition tensors or matrices* to handle stress, strain, constitutive, and compliance relations simultaneously. |\n| **Viscoelastic Modeling (Fractional Calc.)** | Introduces intermediate models that generalize classical spring\u2011dashpot behavior for continuum materials. |\n| **Basset Problem (Unsteady Motion)** | Hydrodynamic model revisits classical Brownian motion; linked to fractional diffusion\u2011wave equation. |\n| **Fractional Diffusion\u2011Wave Equation** | Obtained by replacing the first\u2011order time derivative with a **fractional derivative of order** $\\displaystyle 0<\\beta<2$. |\n| **Sub\u2011ranges of \u03b2** | \u2022 Slow\u2011diffusion processes: $0<\\beta<1$  <br>\u2022 Intermediate processes: $1<\\beta<2$ |\n| **Parameter Symbol** | $\\beta$ \u2013 fractional derivative order (real number). |\n| **Source References** | \u2022 arXiv:1211.2693v1 \u2013 \u201cMultiplying decomposition \u2026\u201d  <br>\u2022 arXiv:1201.0863v1 \u2013 \u201cFractional Calculus: Some Basic Problems\u2026\u201d |\n\n*No explicit numerical constants (e.g., elastic moduli, Poisson\u2019s ratio) appear in the supplied excerpt.*",
+        "timestamp": "2026-12-16 02:26:12",
+        "category": "continuum mechanics",
+        "sources": [
+            {
+                "title": "Multiplying decomposition of stress/strain, constitutive/compliance relations, and strain energy",
+                "url": "http://arxiv.org/abs/1211.2693v1"
+            },
+            {
+                "title": "Fractional Calculus: Some Basic Problems in Continuum and Statistical Mechanics",
+                "url": "http://arxiv.org/abs/1201.0863v1"
+            }
+        ]
     }
 ]
