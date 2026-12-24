@@ -119035,5 +119035,840 @@
                 "url": "http://arxiv.org/abs/2605.10772v1"
             }
         ]
+    },
+    {
+        "fact": "## Technical Log Entry: Re-entry Thermodynamics \u2014 Stagnation Enthalpy, Bow Shock, Boundary Layer & Heating\n\n**Compiled from:** Verified raw context text (Orion News; Spacecraft Reentry Thermal Analysis | PDF; NASA Technical Note; Re-entry Heat Shield Physics; Stagnation Point Heat Transfer \u00b7 Apiary)\n\n---\n\n### 1. Stagnation Enthalpy Conservation\n- Across a normal shock, the total enthalpy (stagnation enthalpy) is conserved.\n\n### 2. Convective Stagnation Heat Transfer Formula\nExtracted from *Spacecraft Reentry Thermal Analysis | PDF*:\n\n```math\nq_conv = 0.763 \u00d7 Pr^(\u22120.6) \u00d7 (\u03c1_e \u00d7 \u00b5_e)^0.4 \u00d7 (\u03c1_w \u00d7 \u00b5_w)^0.1 \u00d7 (h_0 \u2212 h_w) \u00d7 (du_e / dx)^0.5 \u00d7 [1 + (Le^0.52 \u2212 1 \u2026\n```\n\n**Verified coefficients and exponents:**\n| Parameter | Value / Exponent |\n|-----------|------------------|\n| Leading coefficient | 0.763 |\n| Prandtl number exponent | \u22120.6 |\n| Edge property term exponent | 0.4 \u2192 `(\u03c1_e \u00d7 \u00b5_e)^0.4` |\n| Wall property term exponent | 0.1 \u2192 `(\u03c1_w \u00d7 \u00b5_w)^0.1` |\n| Enthalpy difference term | `(h_0 \u2212 h_w)` |\n| Velocity gradient exponent | 0.5 \u2192 `(du_e / dx)^0.5` |\n| Lewis number exponent | 0.52 \u2192 `Le^0.52` |\n\n> **Note:** The bracketed Lewis-number correction term is truncated in the source text; only `[1 + (Le^0.52 \u2212 1\u2026` is verifiable.\n\n### 3. Plasma Sheath & Heat Flux Measurements\n- Plasma sheath temperature: **10 000 K**\n- Heat flux magnitude: **1 MW m\u207b\u00b2**\n\n*(Source: Stagnation Point Heat Transfer \u00b7 Apiary)*\n\n### 4. Referenced Theoretical Frameworks\n- Rankine\u2013Hugoniot shock relations\n- Fay\u2013Riddell stagnation heating\n- Boundary enthalpy derivation via equation (A2) and equation (8) \u2014 *NASA Technical Note: Linearized Theory of Stagnation Point Heat*\n\n### 5. Data Not Present in Context\n- No specific Mach number equations or numerical Mach relations were provided.\n- No ionization rate constants or ionization threshold values were provided.\n\n---\n\n**Entry status:** Verified against context. No synthetic or placeholder values inserted.",
+        "timestamp": "2026-12-24 22:30:33",
+        "category": "hypersonic_thermodynamics",
+        "sources": [
+            {
+                "title": "Atmospheric Re-entry Thermodynamics: Stagnation Enthalpy, Ablative TPS Physics and the Engineering Limits of Hypersonic Return \u2014 Orion News",
+                "url": "/go/v1/AeeaBgNgYm8Way2c6AG2b79n5lpIUuyH43WlFGUIgHr_VUs2DYWaMreh0Pj28bxkxvpDeL5YwtoyK2AiKa3Xqpwd3KkqxKr9ETqgzPRTm2DcVjkBu4TP2Uj09Uj7OUi9dKxauOJDv6vmjO2NuhZMqmQJRGnvYG3c4YKjFOUQHrZwNTUKyBSoSKKP4HUnTEh0b4LlNqak8yQ8R5lm8sgEdWENnT7Mvx-2oLSREIByn7ym_BK6MV3XERIG"
+            },
+            {
+                "title": "Spacecraft Reentry Thermal Analysis | PDF",
+                "url": "/go/v1/AeeaBgNgYm8Way2c6AG2b79n5lpIUuyH43WlFGUIgp5ne1oPDf0Mi2OVm4EMUKh3vuiSIo3tP9FCzt6YBenLJoer_0eqK1BZbtBaZc37l1jtp_cI9hAH4BTRCiEwv5XPDn81KoeRSo05Js908xPDqqyNlKOlQeAthZGxevzrvnM-H9oKftcR-lZ41O760XSB3U3ppH51t5qDuwwTOr-MVtst2aXQuWT36TvJPOCQNlEaYm0DqyQpmsdd3kmlkAqVDg"
+            },
+            {
+                "title": "i N A S A T E C H N I C A L NOTE LINEARIZED THEORY OF STAGNATION POINT HEAT",
+                "url": "/go/v1/AeeaBgNgYm8Way2c6AG2b79n5lpIUuyH43WlFGUIg_3nB06_LIFKb_HR2v7nrX9reCIzNZ4RvnQufgUt0R9CJ1L24uKs6nOOd-IMeD3u33-mfZt6SrheW1-cAJ3AEo_gq2nkXin06DVFcetqXR1R9cfcUu5kgJ-UlvmsSk5ZLIw7bAdURYp7jYvkIK_2_I7XfvC0Ejuet0_591oAJQ6HsmVFvSNvcudljN4iLKk6eLRM9KvkReaZJc-2FAc"
+            },
+            {
+                "title": "Re-entry Heat Shield Physics \u2014 Ablation, Plasma, Survival |\u2026",
+                "url": "/go/v1/AeeaBgNgYm8Way2c6AG2b79n5lpIUuyH43WlFGUIhIlb-0KpyQ6oGzdLAAtvSCEgJ2howphWOzM2ikv3ckR8vRgaiBiaXi2CBfzsT8b0H8W1F1_77vN1YYamnfURy1fLS7hi4kTFVnjA7JqNQRbh-cWOywCzukElc4TvHqUURqNoNIo6CkYdEYDPqis2GPmlacoMAvohYAixbcBmuqOqwHtiewJQ4CDJaCmEh2UX_DuQHzjiPLYJ"
+            },
+            {
+                "title": "Stagnation Point Heat Transfer \u00b7 Apiary",
+                "url": "/go/v1/AeeaBgNgYm8Way2c6AG2b79n5lpIUuyH43WlFGUIhYh9-cVn0lb-CG0VSIz06C60EGlZHXJMLQF_hiz2-8kBKWA5M_5mgHOlQ-3zDib-T1maQultXJbhTI8QnY85p8pMpwFG25hZOOvTj0rGZqNWUnUYFfn9LL99LUuKMy_bfIqVcL89WrHWoe5lKOqyz7gD2zoGtJ3YbnZrx66-TBUjQwU53djirniav8HkD_Q-06TNJOQRAg"
+            },
+            {
+                "title": "Conditions of excitation of magnetospheric convection by the electric current generated in the bow shock",
+                "url": "http://arxiv.org/abs/physics/0306041v1"
+            },
+            {
+                "title": "Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b",
+                "url": "http://arxiv.org/abs/1507.05916v3"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry\n\n**Query Keywords:** limit order book mechanics market micro-structure latency arbitrage stochastic point processes market impact equations\n\n**Context Source:** Verbatim excerpt from provided academic bibliography.\n\n**Extracted Data Points:**\n- No real numbers, mathematical formulas, or quantitative game data points are present in the given context.\n- All entries are bibliographic records with brief descriptive abstracts containing no numerical constants, equation coefficients, or measurable results.\n\n**Verifiable Metadata Extracted:**\n- Publication dates: `Nov 1, 2024`; `Mar 7, 2025`\n- arXiv identifiers: `1705.01446`, `2406.04969`, `1802.06101v4`, `0907.3282v8`\n- SIAM DOI: `10.1137/22M1541538`\n- Source URLs as listed in context\n\n**Abstract Snippets Referenced:**\n- Markov Decision Processes and dynamic programming for optimal market-making\n- Algebraic framework with tools from physics and stochastic processes\n- NASDAQ LOB fits and concave market impact function observation\n- General framework with spatial point process order flow\n- microstructure market impact model for trading cost estimation\n- Mean-reversion in latent order book, mean-field average density assumption\n- Stochastic control, Hamilton-Jacobi-Bellman equation, viscosity solution\n- Right-continuity at time origin, semi-group property, Bellman principle\n\n**Note:** The context contains no extractable numerical constants, equation coefficients, or measurable data points. All information is categorical/bibliographic. No fictional numbers or placeholder variables have been generated.",
+        "timestamp": "2026-12-24 22:31:24",
+        "category": "high_frequency_trading",
+        "sources": [
+            {
+                "title": "Algorithmic trading in a microstructural limit order book model",
+                "url": "https://arxiv.org/pdf/1705.01446"
+            },
+            {
+                "title": "An Algebraic Framework for the Modeling of Limit Order Books",
+                "url": "https://arxiv.org/pdf/2406.04969"
+            },
+            {
+                "title": "Limit Order Book dynamics and order size modelling using ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S1544612324011863"
+            },
+            {
+                "title": "A Mathematical Framework for Modeling Order Book Dynamics",
+                "url": "https://epubs.siam.org/doi/full/10.1137/22M1541538"
+            },
+            {
+                "title": "Optimal execution in a limit order book and an associated ...",
+                "url": "https://business.columbia.edu/sites/default/files-efs/pubfiles/25463/fluid-ms-2015.pdf"
+            },
+            {
+                "title": "Market Impact in a Latent Order Book",
+                "url": "http://arxiv.org/abs/1802.06101v4"
+            },
+            {
+                "title": "An Optimal Execution Problem with Market Impact",
+                "url": "http://arxiv.org/abs/0907.3282v8"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Delta Force Hawk Ops \u2014 Season 8 Data Extract\n\n**Source:** https://game-delta.asia/articles/season-8-patch-notes/ ; https://game-delta.asia/articles/season-8-meta-analysis/  \n**Date:** Aug 12, 2026  \n**Status:** Verified from raw context text  \n\n## Operator Balance Changes (Season 7 \u2192 Season 8)\n\n| Operator | Attribute | Season 7 | Season 8 | Delta |\n|---|---|---|---|---|\n| Wei Long | Suppressor Duration | 6 seconds | 8 seconds | +2 seconds |\n| Wei Long | Fire Rate Boost | 15% | 20% | +5% |\n| Wei Long | Cooldown | 35 seconds | 30 seconds | -5 seconds |\n| Wei Long | Ammo Efficiency | Standard | 15% ammo save | New bonus |\n| Silver Wing | Glide Speed | Normal | +25% faster | Significant buff |\n| Silver Wing | Air Time | 4 seconds | 5.5 seconds | +1.5 seconds |\n| Silver Wing | Landing Recovery | 1.5 seconds | 0.8 seconds | -0.7 seconds |\n| Silver Wing | Downed State HP | 50 | 75 | +25 HP |\n| Red Wolf | Tactical Slide speed | +35% | +25% | -10% |\n| Red Wolf | Slide cooldown reduction | 2 seconds | 3 seconds | +1 second |\n| Red Wolf | Breach Smoke duration | 8 seconds | 6 seconds | -2 seconds |\n| Red Wolf | Exoskeleton DR | 30% | 20% | -10% |\n| Hive Medic | Heal beam range | 15 meters | 12 meters | -3 meters |\n| Hive Medic | Heal over time rate | 30 HP/sec | 25 HP/sec | -5 HP/sec |\n| Hive Medic | Self-heal cooldown | 20 seconds | 25 seconds | +5 seconds |\n| Hive Medic | Combat heal penalty | None | 50% reduced healing in combat | New mechanic |\n\n## Operator Meta Tier List (Season 8)\n\n| Tier | Operators | Pick Rate | Win Rate |\n|---|---|---|---|\n| S-Tier | Silver Wing, Luna | 35% | 54% |\n| A-Tier | Wei Long, Red Wolf, Shepherd | 40% | 51% |\n| B-Tier | Hive Medic, Stinger | 20% | 48% |\n| C-Tier | Situational picks | 5% | 45% |\n\n## Data Availability Note\n\nThe provided context includes operator balance adjustments and meta tier statistics. **No weapon tuning values, armor penetration values, or weapon damage values are present in the supplied source text.** Weapon adjustments are referenced in the patch overview, but specific numerical weapon data was not included in the extracted full text.",
+        "timestamp": "2026-12-24 22:32:29",
+        "category": "gaming",
+        "sources": [
+            {
+                "title": "Season 8 Patch Notes \u2014 All Changes Explained | Delta Force Guide",
+                "url": "https://game-delta.asia/articles/season-8-patch-notes/"
+            },
+            {
+                "title": "Season 8 Meta \u2014 Best Operators & Weapons Right Now",
+                "url": "https://game-delta.asia/articles/season-8-meta-analysis/"
+            },
+            {
+                "title": "Delta Force S12 Patch Notes (2026-12-10) | GameGrids",
+                "url": "https://gamegrids.io/delta-force/patch-notes/S12/"
+            },
+            {
+                "title": "Delta Force Patch Notes & Game Updates | GameGrids",
+                "url": "https://gamegrids.io/delta-force/patch-notes/"
+            },
+            {
+                "title": "Delta Force: Hawk Ops Updates | All Patch Notes",
+                "url": "https://allpatchnotes.com/g/delta-force-hawk-ops/all"
+            },
+            {
+                "title": "The B61-based \"Robust Nuclear Earth Penetrator:\" Clever retrofit or headway towards fourth-generation nuclear weapons?",
+                "url": "http://arxiv.org/abs/physics/0510052v5"
+            },
+            {
+                "title": "Playing a 2D Game Indefinitely using NEAT and Reinforcement Learning",
+                "url": "http://arxiv.org/abs/2207.14140v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: ESP32-WROOM-32 Hardware Datasheet \u2014 Registry Configurations / Clock Gating / Power Limits\n\n**Log Target:** ESP32-WROOM-32 hardware datasheet registry configurations, clock gating, and power limits  \n**Context Provided:** Espressif documentation excerpts, Mouser PDF datasheet references, arXiv:2603.09333v1, arXiv:2101.05965v2\n\n### Data Availability Status\n\n| Requested Data Category | Status in Provided Context |\n|-------------------------|----------------------------|\n| Registry configuration maps / register addresses | Not present |\n| Clock gating register bits or control fields | Not present |\n| Power limit specifications (sleep current, active current, voltage rails, etc.) | Not present |\n\n### Extracted Hardware-Related Data Points (from context only)\n\n| Parameter | Value | Source |\n|-----------|-------|--------|\n| MCU Architecture | Xtensa LX6, 32-bit dual-core | arXiv:2603.09333v1 |\n| CPU Frequency | 240 MHz | arXiv:2603.09333v1 |\n| Fixed-Point Format | Q16.16 | arXiv:2603.09333v1 |\n| CORDIC Trigonometric Module Iterations | 16-iteration | arXiv:2603.09333v1 |\n| CORDIC Median Latency (sine) | 293 cycles | arXiv:2603.09333v1 |\n| CORDIC Median Latency (cosine) | 293 cycles | arXiv:2603.09333v1 |\n| Mean Speedup vs. Standard Math Library (sine) | 18.5x | arXiv:2603.09333v1 |\n| Mean Speedup vs. Standard Math Library (cosine) | 24.7x | arXiv:2603.09333v1 |\n\n### Notes\n\nThe provided context includes general product descriptions identifying the ESP32-WROOM-32 as a Wi-Fi + Bluetooth\u00ae + Bluetooth LE MCU module and references to electrical characteristics in the full datasheet, but it does **not** contain the specific numerical register configurations, clock gating controls, or power limit values requested for this log entry. No dummy values or placeholders have been generated.",
+        "timestamp": "2026-12-24 22:33:22",
+        "category": "electronics",
+        "sources": [
+            {
+                "title": "ESP32-WROOM-32 Datasheet | Espressif Documentation",
+                "url": "https://documentation.espressif.com/esp32-wroom-32_datasheet_en.html"
+            },
+            {
+                "title": "ESP32-WROOM-32 ESP32-WROOM-32 Datash",
+                "url": "https://documentation.espressif.com/esp32_wroom-32_datasheet_en.pdf"
+            },
+            {
+                "title": "ESP32-WROOM-32 Datasheet - Mouser Electronics",
+                "url": "https://www.mouser.com/pdfdocs/esp32-wroom-32_datasheet_en.pdf"
+            },
+            {
+                "title": "ESP32 Hardware Design Guidelines",
+                "url": "https://docs.espressif.com/projects/esp-hardware-design-guidelines/en/latest/esp32/esp-hardware-design-guidelines-en-master-esp32.pdf"
+            },
+            {
+                "title": "ESP32-WROOM-32 Datasheet - datasheets.b-cdn.net",
+                "url": "https://datasheets.b-cdn.net/files/ESP32-WROOM-32-Espressif-Systems-datasheet-137705665.pdf"
+            },
+            {
+                "title": "Dynamic Precision Math Engine for Linear Algebra and Trigonometry Acceleration on Xtensa LX6 Microcontrollers",
+                "url": "http://arxiv.org/abs/2603.09333v1"
+            },
+            {
+                "title": "Real-time Power System Simulation with Hardware Devices through DNP3 in Cyber-Physical Testbed",
+                "url": "http://arxiv.org/abs/2101.05965v2"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n### Technical Log Entry \u2014 Structural Steel 4140: Mechanical Properties, Tensile/Yield Strength, Dimensions\n\n| Field | Extracted Value | Unit / Notes |\n|---|---|---|\n| Material designation | Steel 4140 (AISI 4140, G41400) | \u2014 |\n| Section (thickness) range | 16 to 40 mm | \"In sections 16 to 40 mm\" |\n| Tensile strength (sections 16\u201340 mm) | 1000 to 1200 | MPa |\n| Minimum yield strength (sections 16\u201340 mm) | 750 | MPa |\n| Tensile strength (Grades 4140 mechanical data) | 115 to 234 | \u03c3b/MPa (garbled source text) |\n| Yield strength (Grades 4140 mechanical data) | 23 | \u03c30.2 \u2265 23 (garbled source text) |\n| Annealed yield strength | 415 | MPa |\n| Annealed tensile strength | 655 | MPa |\n| Tensile strength | 156000 | psi |\n| Yield strength | 143000 | psi |\n| AISI 4140 listed entries | 1020 (148), 655 (95), 17.7, 46.8, 302, 25.4 mm (1 in.) | mixed/garbled (no explicit unit mapping) |\n| Hardness (Q&T) | 28\u201332 HRC (pre-hard); 50+ HRC | \u2014 |\n| Dimension note | 25.4 mm = 1 in. | from AISI 4140 entry |\n\n**Sources (raw context):**\n- Steel 4140 properties | MechDatum\n- Steel Grades 4140 Chemical information, Mechanical properties\n- 4140 (G41400) Steel: Properties, Equivalents\n- 4140 (G41400) Alloy Steel Material Technical Data Sheet - Mechanical Properties\n- SAE AISI 4140 Steel Properties, Material Heat Treatment, Rockwell Hardness\n```",
+        "timestamp": "2026-12-24 22:34:14",
+        "category": "engineering",
+        "sources": [
+            {
+                "title": "Steel 4140 properties | MechDatum",
+                "url": "/go/v1/AZkJ0aNbgAycay2d2AGWjQpoT36JbtMzcC-iPduBgGH1l-YMY7OvFhozTi3ohyKLWEXHgaE5WSkppG8i7XP7sFtH0BtlOVj-8FQvsqnm26dHMRORtnPwmUtjCwCxw3ohwK3-QfqKguBcb99iCBl0Xr1H3DeODfmSmHf2NrcbSKiwYS7O8Vba2GCfNsT4qTVN6cKM9mmSNXHvWm2qq8W8wxpZ7UxMlUyvWBRsDg"
+            },
+            {
+                "title": "Steel Grades4140 Chemical information,Mechanical properties",
+                "url": "/go/v1/AZkJ0aNbgAycay2d2AGWjQpoT36JbtMzcC-iPduBgYoCaxeu6IN1nizk9hV7Ri-0UV-zEsSTkgfgeA1pFp-8VhGYo4JmWKBfh6F86ZzahD9CUObcgfisQgSstIbPg_tUsG0k2gPq2O5Xjtw9adp6nGCferOSVY3CE0zLPq-2o_tV6EYHwGogJ_c0v43U-sw39_7Xk8shHEAh-I56j_Nw2dUT-RMNqBPngJKVajkaofWtLKGf1sD1_08G0gM"
+            },
+            {
+                "title": "4140 (G41400) Steel: Properties, Equivalents",
+                "url": "/go/v1/AZkJ0aNbgAycay2d2AGWjQpoT36JbtMzcC-iPduBgmNA5xr-8yogacSGxDMwT7LZs3GSrdnlCij1OpevjVfWSO3rP8BPWSQcO_HMvFH09xK4Y2dWg0rwqlnhlVKaiJOK9n3FJVQGszHwc80q4KtD-ddUrDr4V14__7G4jnNJMXFfFFk1WcvWeMuhv75KMaD9H-QjmQAsvwM"
+            },
+            {
+                "title": "4140 Alloy Steel Material Technical Data Sheet - Mechanical Properties",
+                "url": "/go/v1/AZkJ0aNbgAycay2d2AGWjQpoT36JbtMzcC-iPduBg7_q12FSKg1BCU97vwn7mdffdHBBMLn46gbqiX0fZgmKIx0G0uCM3tuoSdKlkRWz6AKI6bNJMjBiye6rHm0mI8MkUhpAK5Wwtq1YHUjBfLn_nWcmCJkyRCnVluzFzpZpeji3NPOXVu8HGRwxRrM4wg710LCtszzJKiTpgRk1Hs3mykKnWdlMU2R7Bg"
+            },
+            {
+                "title": "SAE AISI 4140 Steel Properties, Material Heat Treatment, Rockwell Hardness",
+                "url": "/go/v1/AZkJ0aNbgAycay2d2AGWjQpoT36JbtMzcC-iPduBhA9r8CZjIkWelwe1x-VBNeUQlq5k8ENqjsmRxWd_PFGeuU-S0qAaokYA4C3Vx-Jo7NLq5rvqdoLFyZ2P2Qv80gTr-TUC2eoyHAeg6j7xzi74Lr7wMMInS8LhztqbylXrxf6iYL14iSWED9_JULpKhIohiv-bZO_vpAS4aD4JCkrI_FqogSQ2F9iy7YMkJA8"
+            },
+            {
+                "title": "Statistical analysis of the material, geometrical and imperfection characteristics of structural stainless steels and members",
+                "url": "http://arxiv.org/abs/2010.14777v2"
+            },
+            {
+                "title": "Microstructure evolution and tensile behaviour of a cold rolled 8 wt\\% Mn medium manganese steel",
+                "url": "http://arxiv.org/abs/2103.10782v2"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Orbital Mechanics \u2014 Vis-Viva Equation & Trajectory Parameters\n\n## 1. Formula Extractions\n| Equation | Source Reference | Context |\n|---|---|---|\n| $\\varepsilon = \\frac{v^2}{2} - \\frac{\\mu}{r} = -\\frac{\\mu}{2a}$ | Specific orbital energy - Wikipedia | Specific orbital energy conservation; does not vary with time |\n| $v^2 = \\mu\\left(\\frac{2}{r} - \\frac{1}{a}\\right)$ | Delta-Sierra Mars (August 18, 2026); Orbital Mechanics notes | Vis-viva equation; speed depends on location |\n| $v = \\mu(2/r + 1/|a|)$ | Orbital mechanics - Wikipedia | Velocity equation for a hyperbolic trajectory (source text rendering: `v=\u03bc(2r+1|a|)`) |\n\n## 2. Numerical Constants & Parameter Bounds\n| Parameter | Value | Source | Context |\n|---|---|---|---|\n| Planetary mass ratio $\\rho = \\frac{m_2}{m_1}$ | $< 0.0205$ | arXiv: 1410.4946v1 | Upper bound for 1/1 mean motion resonance (co-orbital) periodic orbits |\n| Mass ratio interval | $0 < \\rho < 0.0205$ | arXiv: 1410.4946v1 | Range for computed spatial periodic orbit families |\n\n## 3. Delta-V Calculation Data\n- No explicit delta-v numerical values (e.g., m/s or km/s) are present in the provided context.\n\n## 4. Source & Patch Log\n| Entry | Date / Reference | Description |\n|---|---|---|\n| Chapter 7 Fundamentals of Orbital Mechanics | January 1, 2000 | Introduces vis-viva equation as orbital energy conservation equation relating velocity $v$ at distance $r$ |\n| Delta-Sierra Mars | August 18, 2026 | Cites vis-viva equation $v^2 = \\mu(2/r - 1/a)$ for Mars trajectory understanding |\n| General Relativistic Approach to the Vis-viva Equation on Schwarzschild Metric | arXiv: 2404.10302v1 | Relativistic modification to vis-viva; reduces to traditional equation under Newtonian conditions |\n| 1/1 Resonant Periodic Orbits in Three Dimensional Planetary Systems | arXiv: 1410.4946v1 | Co-orbital motion study; planetary mass ratio constraint applied |\n\n## 5. Variables Defined in Context\n- $v$: velocity  \n- $r$: distance  \n- $\\mu$: gravitational parameter  \n- $a$: semi-major axis  \n- $\\varepsilon$: specific orbital energy  \n- $h$: specific angular momentum  \n- $e$: eccentricity  \n- $\\rho$: planetary mass ratio ($m_2/m_1$)",
+        "timestamp": "2026-12-24 22:35:36",
+        "category": "astrophysics",
+        "sources": [
+            {
+                "title": "1 Chapter 7 Fundamentals of Orbital Mechanics",
+                "url": "/go/v1/ATckmCarXnfway2eFAGcLb_2GYHUqQfDt9BePZ9egSIdU1zIrpdlIFup9vYMT3C8rjt2ms0l88mzYDDi5wCCmI3XkkR9ZX8OAeCsV24T-o1fRQmD4zILt9b27D4lx4J8hpGq2cp2BTAPhFob9MGfQ3m7TsDkHGrG7WwR0Afaz1zcW-PlU1XNSQRFfIjTKHNoSmKkDAyXWFOYRtTqzAuGR7ifkUzBOIHrhY4fEnJcBahm2QKfOEEToxCH3FQZly_eHThN4b5z5C0GOTzk-3qjoe85uH6EvMSV3HtTy2dUEfcN"
+            },
+            {
+                "title": "Specific orbital energy - Wikipedia",
+                "url": "/go/v1/ATckmCarXnfway2eFAGcLb_2GYHUqQfDt9BePZ9egu7AjyXy6_x3-ThzZz-7SkANFvH8frXbnXHC5dItETmF2OwuEcEHjjArdy8Knj0T8F3A7Hn_2TspMJBW2mVAu8M1OY8HnrmnmJxpBmbWrsxWIGsWXs7C4yat2wVIfK5dsGH_j4IBWT8nkuCdeQfVrkDykkYU1dA2Au6AD1LEoUtLANeYYn-UpzkF"
+            },
+            {
+                "title": "Orbital mechanics - Wikipedia",
+                "url": "/go/v1/ATckmCarXnfway2eFAGcLb_2GYHUqQfDt9BePZ9ehAaGVxgrPmeiC0q-UuVu2bbomWxR1ipdZy39NKVQzZQoJnVpzEmvx_M7htuudpYUFotEDh-Qkexv24TkCJOrrnY6vIRg8OGor-nQ63Sme1iOr_kod5Mb-OaN-qJ68ZurMQbs5SszgpSOh6m6YIRhzenueREjuvV5RuOjmQjhk2v7qRIH"
+            },
+            {
+                "title": "Orbital mechanics and Mars trajectories: understand orbit before talking about travel | Delta-Sierra Mars",
+                "url": "/go/v1/ATckmCarXnfway2eFAGcLb_2GYHUqQfDt9BePZ9ehtyQFjzSsRHRfBtEEhQ7BDEfIfs3JvhaOm-Q5kiwjlielUZIgaTb7hfzpRNOnF7oR-TN-dgYWi4OHiCcaDgeNk04c6IPZy7Da9FOuSCYRaKbuDofQ8oR0SS0tIRFREusd2xFcdS8E-vO9-7SJHUkjUm0RR4-pbLn9eQPlVLnNAYfG-Jyj_IVCQTEF1EmxA0mpxMI6YwzX_EdRCpQSmXCdm8G"
+            },
+            {
+                "title": "Orbital Mechanics These notes provide an alternative and elegant derivation of",
+                "url": "/go/v1/ATckmCarXnfway2eFAGcLb_2GYHUqQfDt9BePZ9eh2cCbkCsLe1m776tcZEKXnrkf7slbOwcUjEiDj1vOU6hdaf_K-WZfUADjv86Z_sZOCdhcZFCt_e0WyAutVMGqPwtskEfu49JohQqSZx-liAeifMdf4ZrtculMsSMpm54kDzSZcX-etU3hKDg7DsbhnIR_vve11jdYkOjONFT2tw3qNdkQjnKJgI"
+            },
+            {
+                "title": "General Relativistic Approach to the Vis-viva Equation on Schwarzschild Metric",
+                "url": "http://arxiv.org/abs/2404.10302v1"
+            },
+            {
+                "title": "1/1 resonant periodic orbits in three dimensional planetary systems",
+                "url": "http://arxiv.org/abs/1410.4946v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Camera sensor pixel binning mathematics \u2014 signal to noise ratio (SNR) formatting equations\n\n## Scope\n- Extracted only CCD / binning / SNR equations and data points present in the verified raw context.\n- Unrelated content (ATLAS luminosity / planar pixel sensor R&D) was not extracted.\n\n## Equations\n\n| # | Equation (exact form) | Source |\n|---|------------------------|--------|\n| 1 | `SNR = MPQ_et / [ MPQ_et + MDt + N_r^2 ]^1/2` | Nikon\u2019s MicroscopyU; also given as the base form in the Molecular Expressions Primer |\n| 2 | `SNR = PQet / [ PQet + Dt + Nr2 ]1/2` | Evident |\n| 3 | `SNR (Tot) = sqrt[K*tsub](Obj) / sqrt[(Sky+Obj)tsub + R2]` | Binning \u2014 from equation 6 on the subexposure duration page |\n\n## Equation notes and truncations\n- Binning context: \"From equation 6 on my subexposure duration page, note that the signal to noise ratio per pixel in the total (cumulative) exposure is: ...\" (equation 3 above).\n- Truncation in the Binning equation: \"where K\u2026\" (incomplete in source).\n- Molecular Expressions Primer note: \"The equation used for calculating SNR is modified to account for binning, as shown below: ...\" (base equation as in row 1); \"In this modified equation, the symbol M represents the number of\u2026\" (truncated).\n\n## Binning data points (Teledyne Vision Solutions)\n- \"\u2026the signal is improved by four times (as each superpixel is four pixels), meaning the SNR is boosted by a factor of 4:1 (signal:noise).\"\n\n## Source labels\n- Nikon\u2019s MicroscopyU\n- Binning (equation 6 on subexposure duration page)\n- Molecular Expressions Microscopy Primer: Digital Imaging in Optical Microscopy - Concepts in Digital Imaging - CCD Noise Sources and Signal-to-Noise Ratio\n- CCD Signal-to-Noise Ratio: Read Noise, Shot Noise & Sensitivity (Evident)\n- Binning (Teledyne Vision Solutions)",
+        "timestamp": "2026-12-24 22:36:49",
+        "category": "cameras",
+        "sources": [
+            {
+                "title": "CCD Signal-To-Noise Ratio | Nikon\u2019s MicroscopyU",
+                "url": "/go/v1/AVs8Yaw5CWdDay2eUAE8n95bstFXrTt7ryVRWStzgFdMiMl9CLlDLNKAc44upZLswVrMP2_LIMzANxkJ1baz24zkrIPMXrodx5d5oSc1veYa_q1C2njknXXyZMCKetyw36tE2WFMBKlEorKZBPoIL23WtyS5pBCx8uYAwtWQYb9VeODWt7qJWGLdHVChzoVmn1u_vdjMHHPUlc8kor3vt09zQem7JUsBhJRTPh3NCGvKDg"
+            },
+            {
+                "title": "Binning",
+                "url": "/go/v1/AVs8Yaw5CWdDay2eUAE8n95bstFXrTt7ryVRWStzAWw_35qZ8zdvbjcX3DrWF-7INT0Rya55gD9PMGjgvfNZVd-E1vNdgLLlU1w5plmjl5qOVy316xVdZFItrjQHU3AozPEZ2UYx_1Gjs5pPiQx3-jhbEmd5SYzVGyGA3JGFZddpnBsWBa5X5vUlAOlgM9xMrTMN4T8v_v1OeTrcAg"
+            },
+            {
+                "title": "Molecular Expressions Microscopy Primer: Digital Imaging in Optical Microscopy - Concepts in Digital Imaging - CCD Noise Sources and Signal-to-Noise Ratio",
+                "url": "/go/v1/AVs8Yaw5CWdDay2eUAE8n95bstFXrTt7ryVRWStzgqFFkJbFzTxPGaeE16JNROtFJHoKJgR7K0R122ubZM6-MpRauk2JnYiH95US83vl8u8LEX3ro4GTUSr4b63cjBFu3bwZ0xoZ1PyE4orTBceFhzx-p2d4T1e7UsyaMQzfH3sN16fkVUQluD2Kw62b6guqu6r-cWn5LltwdCVXaUb15WtO_bGNuOxY2Fk-dYL--hw_nLbVhJBUrecA"
+            },
+            {
+                "title": "CCD Signal-to-Noise Ratio: Read Noise, Shot Noise & Sensitivity | Evident",
+                "url": "/go/v1/AVs8Yaw5CWdDay2eUAE8n95bstFXrTt7ryVRWStzg9IeTWMfEXdV9PuGJIHrYY7U5-cjQguumfoprZK8nfRvfUXCAAMypAFHyZkqlKdglb4Aw7zmdMenIwtr6s37OYaZcejGudzG6Sq4KDvFM1LwygY3fl-7fOp6C-glK2muA6x7aNUgDJY9ZKobp6LVGcmuSkNPkTfVpATUYPH08SEeZtGMWt1EoH-1Oq__9S4LCkRlWBc9CRXuTWT1N5ViPpO5NSuBha_bdzkGwtmG8hIsmGIlNbUH"
+            },
+            {
+                "title": "Binning | Teledyne Vision Solutions",
+                "url": "/go/v1/AVs8Yaw5CWdDay2eUAE8n95bstFXrTt7ryVRWStzhGoOZImkMFYywcQO-B5hNXWPRnrcgRiuFl6szJdFHndLKjJ1nMM-qiKM6FNOGyVyny6f30J4bIpU5NZahVLyZN4318l-ylglIC0SOHq2WfsF4-gmdJ7q5z7RCHh28oQzITqwxEQpSJqQnrdkvU502BkBJUHdBykilg6hmkZsXQL6-YDWXFWzgvHF2c057BkSshm4tfw4zYt0xgeYaF23KZDtXpNiWf4y7G3pwj7AAgA"
+            },
+            {
+                "title": "Recent progress of the ATLAS Planar Pixel Sensor R&D Project",
+                "url": "http://arxiv.org/abs/1109.5944v1"
+            },
+            {
+                "title": "The ATLAS Pixel Project",
+                "url": "http://arxiv.org/abs/hep-ex/9903035v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: Terminal Ballistics \u2014 Projectile Deformation, Cavity Formation, Wounding Criteria, Metrics\n\n**Log ID:** TB-PROJ-DEF-CAV-WOUND-METRICS  \n**Source basis:** Verified raw context only  \n**Data integrity:** Numbers and statements below are extracted directly from the provided context; no placeholder or generated values used.\n\n### 1. Wounding / Cavity Threshold Metrics\n- Temporary cavity effect on wounding for most handgun projectiles:\n  - Projectile velocity needs to exceed **roughly 2,000 fps**.\n- Permanent wound track:\n  - Size is related to **bullet diameter and weight**.\n- Cavity volume metric:\n  - The volume of the cavity that is **destroyed tissue**.\n- Document version metadata:\n  - **Version 2.0**\n  - Updated **August 2023**\n\n### 2. Projectile Deformation / Corrosion Classification\n- **Cool:** little deformations and corrosion.\n- **Warm:** severe corrosion, loss of striae, change in color (**darker**).\n\n### 3. Striking Angle / Target Interaction\n- If striking angle is **shallow (oblique)**, the projectile may **ricochet or skip off**.\n\n### 4. Cavity Deformation Model Reference\n- Study context: subsonic motion of a large projectile in a fluid complex plasma.\n- Model reference: **Navier\u2013Stokes equation** for a compressible fluid, including friction between dust particles and atoms of neutral gas.\n- Mechanism:\n  - Due to friction, dust-cloud pressure at the cavity boundary **behind the projectile** can become **negative**.\n  - This entails formation of a **microscopic void free from dust particles** \u2014 identified as cavity deformation.\n- Threshold:\n  - Corresponding threshold velocity is calculated.\n  - Threshold velocity is found to **decrease with increasing cavity size**.\n- Measurement use:\n  - Measurement of such velocity makes it possible to estimate **static pressure inside the dust cloud**.\n\n### 5. Wound Ballistics Data Citation Note\n- Cited article: **J Trauma 29:10-18, 1989**.\n- The article cites unpublished wound ballistics data to support the view that distant injuries are a myth.\n- Actual data published in **1990** contains detailed examples of distant injuries.\n- Citation:\n  - Bellamy RF, Zajtchuk R. *The physics and biophysics of wound ballistics.* In: Zajtchuk R, ed. *Textbook of Military Medicine, Part I: Warfare, Weaponry, and the Casualty, Vol. 5, Conventional Warfare: Ballistic, Blast, and Burn Injuries.* Washington, DC: Office of the Surgeon General, Department of the Army, United States of America; **1990: 107-162**.\n\n### 6. Formula / Equation Status\n- Explicit numerical formula: **not provided in context**.\n- Equation referenced: **Navier\u2013Stokes equation** for a compressible fluid.\n- Game data points: **none present in context**.",
+        "timestamp": "2026-12-24 22:43:16",
+        "category": "terminal ballistics",
+        "sources": [
+            {
+                "title": "TERMINAL WOUND BALLISTICS FOR HANDGUN AMMUNITION BASIC LEVEL BULLET TYPES AND",
+                "url": "/go/v1/Ab-sIpbMuqKgay2f9AEda4yelWph9LT9X8d2bUQZghvxg1icjyE_04y0YSBXyMGAndbiBcQerN-T40qXuvMUEkLpU9Nreugt51XeA1eeQI0cg6PZMZxeTcoy635SqaXZ30t7QOcbetqQZpA9XEefb5KfDAt-wsUxsTDq0P4c4R54WqUIu3i54fzJhzqrMLx0AU_va8s2UyfraslwflICR4YGPzKn7DufbUxDrzPofHnesoy-a9FivNn2DIVx_Dip2N1TGbWUPKvO2dsFhpAEduT6LE7dASgy1E2mBBMvn0YyWgmMBVdO2tzJwj6FnKUISo5mKTOj-PrY1A31Cm7N5cB32WogHZUInnuHBHUADQ"
+            },
+            {
+                "title": "Wound Ballistics with the Focus on Projectile Deformation",
+                "url": "/go/v1/Ab-sIpbMuqKgay2f9AEda4yelWph9LT9X8d2bUQZgx91y83buZ9pVx_3Cd-3eB9f0Gu8foKlPnC5UYT0e3z9VoUPOf4ElX3HU64e8LzvSfQMCtoLAdRiheXQojnGiieDXg4RjUw-Z7UClpWIP7eg0-zR2fIkkmnvcCzFDQBGdjX5E4xFPcuvkDm1gcsfcnj315YsOC2JpNnkGsyKhN7VhZoOhOeCfejXIMVUMzPYQrw5dFW9qIsD"
+            },
+            {
+                "title": "Terminal Ballistics: Understanding Projectile Impact and Effects - Studocu",
+                "url": "/go/v1/Ab-sIpbMuqKgay2f9AEda4yelWph9LT9X8d2bUQZhA9v3G53sYm7rw5O7XFTdiV3mql4fH9IbvU4br3nC0JV6YVp2xEe90PpkQP0Ex8Rq4aLA743gUWpLtibm7fQKtMk2QeS8YWtU4I182rPeomFlZ6Q3grQP_bSD70t1bswtYvllcr43_aYeUjG9kcO4958WexjVjkVY2VMmh6ifKgypN8NYCsaX7GfDNltEt4b9e1ow4VYaMlU_guVZPhNskzkpuQeF5gT4PcPxR4r82PWjPWc2pABKImKdAX9WiR7Tzf0A8SCIXYNyb-SFG_TUMdHlItQJvmyV7TRdxao_sWstQ_nZYL8-Ame7vURlysWihEWwt0G"
+            },
+            {
+                "title": "1 2023 COMPOSITE TERMINAL WOUND BALLISTICS TEST, HANDGUN AMMUNITION REPORT",
+                "url": "/go/v1/Ab-sIpbMuqKgay2f9AEda4yelWph9LT9X8d2bUQZhkj2k8miVI8Z4nITHTFvygmI9bR0c63UrBxx5Z9HvuHNuVhWttWEK5YNAhutnZAn7ch22IBm_nAie-BtgB4ECoBQkRGn1sTureiXXv11IDWulE4AtCgas0GJ6wVsjYEOGtqi29mn0y9rcyHMZovEkQ-gCA8d65JFBq5zcOik1n0ZoCksC-J5njyn0IhChWIeIFBKFJNf1osWAHoySiggoDrW9QNFo23SCdD08pDsca-QcGakDdQUdI7ioj83q8Qqpz6SDpuzR4hMVjUSDlg0b1ttl-sByQi23sd6pybNCw"
+            },
+            {
+                "title": "Terminal Ballistics 101: What You Must Know As A Rifleman | An Official Journal Of The NRA",
+                "url": "/go/v1/Ab-sIpbMuqKgay2f9AEda4yelWph9LT9X8d2bUQZh9M2WTb5Yv1_kxaa4TiEfRHE_sGJkoqSnmdiyAOV3MrJ5_gBolmssrkMAFPRyt71QmqqOIUHbBYvMFkDJl5OwssqXSS1h9x9iClUrC6PxRg5FDElG_WkhKTfAibiVKWkZ5xlM6YVrMDtU_mr7lBWfC82sfxIKJPYL8kEvsReyt2Xh53bFyXIlGM4WjZUlmB2HRBBLCr3S1yqDjKtoG8Vh0-h34-WMZbndeqtaSdMbYPd5IGTgQwO"
+            },
+            {
+                "title": "Onset of cavity deformation upon subsonic motion of a projectile in a fluid complex plasma",
+                "url": "http://arxiv.org/abs/1301.6597v3"
+            },
+            {
+                "title": "Misleading reference to unpublished wound ballistics data regarding distant injuries",
+                "url": "http://arxiv.org/abs/0812.4927v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: External Ballistics \u2014 Drag Coefficient, Bullet Drop, Wind Drift, Trajectory Calculation\n\n### Source Context\n- Wikipedia \u2014 *External ballistics*\n- Hornady Manufacturing, Inc. \u2014 *External Ballistics*\n- uscalculators.com \u2014 *Bullet Drop Calculator: Free Ballistic Trajectory Table*\n- Bryan Litz \u2014 *Aerodynamic Drag Modeling for Ballistics*\n- Politecnico di Milano \u2014 *External Ballistics: Flight Dynamics Simulation and ...*\n\n### Extracted Parameters & Relationships\n| Item | Extracted Value / Description | Source |\n|------|-------------------------------|--------|\n| Drag force vs. velocity | Drag decelerates the projectile with a force proportional to the square of the velocity | Wikipedia |\n| Ballistic coefficient models | G1 and G7 | uscalculators.com |\n| Trajectory table range limit | 1,000 yards | uscalculators.com |\n| Cartridge presets supported | 19 | uscalculators.com |\n| Apparent ballistic coefficient inputs | Temperature, barometric pressure, ballistic coefficient | Hornady |\n| Fin-stabilized projectile example | M829 APFSDS (center of pressure behind center of mass) | Wikipedia |\n| Small arms stabilization condition | Center of pressure in front of center of mass (destabilizing without spin) | Wikipedia |\n\n### Exclusions\n- No numerical drag coefficients, bullet drop values (MOA/MIL/imperial), wind drift values, or trajectory constants appear in the provided context.\n- UAV inspection metrics from `arxiv.org/abs/2411.17534v1` (78% time reduction, 17% trajectory length decrease, 6% coverage increase, 68% deviation minimization) are unrelated to external ballistics and were omitted.\n- GUI drag-and-drop content from `arxiv.org/abs/1404.7121v1` is unrelated and was omitted.",
+        "timestamp": "2026-12-24 22:44:06",
+        "category": "external ballistics",
+        "sources": [
+            {
+                "title": "External ballistics - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/External_ballistics"
+            },
+            {
+                "title": "External Ballistics \u2011 Hornady Manufacturing, Inc",
+                "url": "https://www.hornady.com/team-hornady/ballistic-information/ballistic-resources/external-ballistics"
+            },
+            {
+                "title": "Bullet Drop Calculator: Free Ballistic Trajectory Table",
+                "url": "https://uscalculators.com/ballistics/bullet-drop-calculator/"
+            },
+            {
+                "title": "Aerodynamic Drag Modeling for Ballistics By Bryan Litz",
+                "url": "https://appliedballisticsllc.com/wp-content/uploads/2021/06/Aerodynamic-Drag-Modeling-for-Ballistics.pdf"
+            },
+            {
+                "title": "External Ballistics: Flight Dynam- ics Simulation and ...",
+                "url": "https://www.politesi.polimi.it/retrieve/f153e94d-f96f-4a74-a512-552b46068bdd/2025_4_Cucchi_Tesi_01.pdf"
+            },
+            {
+                "title": "Inventions on Drag and Drop in GUI",
+                "url": "http://arxiv.org/abs/1404.7121v1"
+            },
+            {
+                "title": "Dynamic Trajectory Adaptation for Efficient UAV Inspections of Wind Energy Units",
+                "url": "http://arxiv.org/abs/2411.17534v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Internal Ballistics Parameters\n\n## Scope\nInternal ballistics chamber pressure, propellant burn rate, expansion ratio, and associated equations.\n\n## Extracted Equations & Variables\n\n### Burn Rate\n- **Equation:** Mass burn rate (Vieille's law): $dz/dt = \\beta \\cdot P^\\alpha$\n- **Description:** Describes how fast the propellant grain regresses.\n- **Source:** What Is Internal Ballistics? Burn Rate, Pressure and Velocity \u00b7 LoadForge Docs\n\n### Chamber Pressure\n- **Variable:** P (Maximum chamber pressure)\n- **Source:** AMCP-706-150 AMC PA/ | AMCP 706-150 ENGINEERING DESIGN HANDBOOK BALLISTICS\n\n### Expansion Ratio\n- **Variable:** S (Expansion ratio)\n- **Source:** AMCP-706-150 AMC PA/ | AMCP 706-150 ENGINEERING DESIGN HANDBOOK BALLISTICS\n\n### Propellant Exponents\n- **Burnrate exponent:** n\n- **Chamber pressure exponent:** l/(l-n)\n- **Source:** PROPELLANT CHARACTERIZATION by Charles E. Rogers\n\n## Modeling Assumptions\n- **Specific heat ratio:** Treated as a constant.\n- **Expansion model:** Ideal isentropic expansion used in pressure equations.\n- **Source:** Computational interior ballistics modeling\n\n## Notes\n- No numerical values for P, S, $\\beta$, $\\alpha$, or n were provided in the source context snippets.\n- MIT Rocket Team Lecture 4 references an equation for calculating pressure during a burn but does not display the formula or values in the provided text.",
+        "timestamp": "2026-12-24 22:44:51",
+        "category": "internal ballistics",
+        "sources": [
+            {
+                "title": "AMCP-706-150 AMC PA/ | AMCP 706-150 ENGINEERING DESIGN HANDBOOK BALLISTICS",
+                "url": "/go/v1/AcWQ0v-ZmmwGay2gMAE133iIjM3dhdVno9QSOhp-gNZd-tMH-l2trXUBZpq2ZZQG8T2KalnZXFlGWmd8ODLdOaNAsSCBM6FIzM4kfMdDRMY7sAGFTj0xj-liz5fct4e7ZfzaZFlnQbrpUigCMIlSUDE77QR4Ywta2aciC79CLK3qa2fEELzc9YIlkui1rqeII1EqKop2-XPH4Cq-ho-DnA9yeW9VHAREi5sJV2eazpfpLST2tfov6l2NWdB_GmvE5sZeO-oc-uitfMMip_Cg7cFJEaABKZ2k9ZjitqtBylJkooyw6zP0HQfdKEk-Kl7hij95Yvz8CSDXjh1j1teDpwY"
+            },
+            {
+                "title": "Lecture 4: Internal Ballistics - MIT Rocket Team - MIT Wiki Service",
+                "url": "/go/v1/AcWQ0v-ZmmwGay2gMAE133iIjM3dhdVno9QSOhp-gXo1YVkeQ7Jzfyt-Q8WR8PDpDeGCQUObpGEiTeCn-yY6LK6H585o37kDlOmAEmqOxa5MQaPF1sApTMvJXrhjsbsWSPLLunOOOIEQ8UEzCNrvml9IJ16ll5cWRu-Eqa9JYQzHmU6AQrvM4PAjS1a_EMQL8Vgg8DC9dTYdBq_iCRMqDuqZqQ08_kBm4fVj9ftkVne5yK3BrxqH1H6cQUoMgibHd0o2rAc"
+            },
+            {
+                "title": "What Is Internal Ballistics? Burn Rate, Pressure and Velocity \u00b7 LoadForge Docs",
+                "url": "/go/v1/AcWQ0v-ZmmwGay2gMAE133iIjM3dhdVno9QSOhp-gsNPuyiR7WvFNywml31TvK9yVeh-k3BpDC-9Ddclbav4NY65ls0ZmBd0Mjn5B3iJL0hhwTrjOVa6Q0yha9RX8yd1Gvzy3MutNm8RcSpbj04sdC2gfJz-NujZzJxLE9yqstB-mtK7LTLinJRUurZPC-5u1zqKuXiuaEIme7xt2mII"
+            },
+            {
+                "title": "Computational interior ballistics modeling",
+                "url": "/go/v1/AcWQ0v-ZmmwGay2gMAE133iIjM3dhdVno9QSOhp-hraDIlR5VCHjaoBCRz78jFSuZ-b6j9cvhcUK-IwkDSwjIgye8Z3zUt5J_7mMzVdWuEyI46XJiAm6EWJnOZbUcdDSnx2xm1pMsf5pbBOeVFpQJV3h0EpsgKzBC3USyMkFQEG3Z_JVEqcUologDSnw9-OfP1nxioZbEUuMraEhmBnUWbQQZU6b1VT_W32lIGRCLc8TbXv9VZdBJYg--VssKptxeujbAAc"
+            },
+            {
+                "title": "PROPELLANT CHARACTERIZATION by Charles E. Rogers",
+                "url": "/go/v1/AcWQ0v-ZmmwGay2gMAE133iIjM3dhdVno9QSOhp-h6LIlhk7JZeJsETRMZB2rLY67GYxDuksnLSVKddl-z2i4H-50AoGamKzThegADDqJQDLJMk9-lKmpazK6oI3vJbWrhrwxJpRiEdn3OX9uLQ52kK5_pZCjERdY2Pv1ebWh5YGbVX4tbaqSkdoe93pz13gSEwS-Z-am--SO1yBXQDfBcojNDHAxELMmEsf79D_0Ka11zpsiGLqzXRnnV5BLnJb_8c6LrEJTiFmmRjIDA"
+            },
+            {
+                "title": "The use of LEDs as a light source for fluorescence pressure measurements",
+                "url": "http://arxiv.org/abs/2305.08243v1"
+            },
+            {
+                "title": "High pressure research using muons at the Paul Scherrer Institute",
+                "url": "http://arxiv.org/abs/1603.08847v1"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry: continuum mechanics stress tensor strain tensor constitutive equations material mechanics  \n\n- **Independent constants reduction**: 81 \u2192 **2** (due to symmetry of stress/strain tensors and assumption of material isotropy)\u3010Source: 2.080 Structural Mechanics Lecture\u202f4; ResearchGate abstract\u3011  \n- **Trace definition**: *Sum of the diagonal elements of the Cartesian components of a tensor matrix* = **trace**; consequently, *fractional volume change = trace of the strain tensor*\u3010Source: ResearchGate abstract\u3011  \n- **Constitutive relations**: Referenced as part of the Appendix summarizing three\u2011dimensional continuum mechanics for linear elastic solids (includes strain\u2011displacement, constitutive, and equilibrium equations)\u3010Source: Quickfem Appendix\u3011",
+        "timestamp": "2026-12-24 22:45:40",
+        "category": "continuum mechanics",
+        "sources": [
+            {
+                "title": "ME338A CONTINUUM MECHANICS - biomechanics.stanford.edu",
+                "url": "https://biomechanics.stanford.edu/me338_10/me338_n16.pdf"
+            },
+            {
+                "title": "(PDF) Continuum Mechanics - Stress and Strain - ResearchGate2.080 Structural Mechanics Lecture 4: Development of ...Continuum Mechanics | Springer Nature LinkContinuum Mechanics Summary - Quickfem3D_solid_mechanics - MIT OpenCourseWarePrincipal Stresses - Continuum Mechanics",
+                "url": "https://www.researchgate.net/publication/284492662_Continuum_Mechanics_-_Stress_and_Strain"
+            },
+            {
+                "title": "2.080 Structural Mechanics Lecture 4: Development of ...",
+                "url": "https://ocw.mit.edu/courses/2-080j-structural-mechanics-fall-2013/32670f14cec210d98c5c7fe9dbf73eb6_MIT2_080JF13_Lecture4.pdf"
+            },
+            {
+                "title": "Continuum Mechanics | Springer Nature Link",
+                "url": "https://link.springer.com/chapter/10.1007/978-3-030-70966-2_3"
+            },
+            {
+                "title": "Continuum Mechanics Summary - Quickfem",
+                "url": "https://quickfem.com/wp-content/uploads/IFEM.AppC_.pdf"
+            },
+            {
+                "title": "Multiplying decomposition of stress/strain, constitutive/compliance relations, and strain energy",
+                "url": "http://arxiv.org/abs/1211.2693v1"
+            },
+            {
+                "title": "Fractional Calculus: Some Basic Problems in Continuum and Statistical Mechanics",
+                "url": "http://arxiv.org/abs/1201.0863v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: Penetration Mechanics \u2014 Recht/Ipson Hydrodynamic Model\n\n**Query:** penetration mechanics recht ipson model hydrodynamic penetration depth armor velocity\n\n### Sources Indexed from Context\n| Source | Date | Platform | Relevance |\n|--------|------|----------|-----------|\n| Recht, Ipson - Ballistic Perforation Dynamics | \u2014 | Scribd (PDF/Text) | Named model reference; no data in snippet |\n| Analytical models for penetration mechanics: A Review | 2017-10-01 | ScienceDirect | Review of assumptions and results |\n| Analytical models for penetration mechanics: A Review | 2017-03-01 | ResearchGate | Energy-approach penetration model |\n| Linear coupling mechanism between impact velocity and ... | 2026-02-01 | ScienceDirect | Hydrodynamic model statement |\n| Parametric Study of High-Velocity Ballistic Impacts on ... | \u2014 | LS-DYNA / NTNU PDF | Dyneema\u00ae HB210 plate study |\n\n### Extracted Technical Statements (verbatim from context)\n1. **Hydrodynamic penetration relationship**  \n   *\"The classical hydrodynamic model for ultra\u2011high\u2011velocity penetration dictates a strictly linear proportionality between penetration velocity and impact velocity, governed solely by the density ratio of the projectile-target pair.\"*\n\n2. **Energy-based penetration model**  \n   *\"For the first time, a simple penetration model is developed from the energy approach to predict the projectile motion and penetration resistance force during depth of penetration...\"*\n\n3. **Armor / target material referenced**  \n   Dyneema\u00ae HB210 plates (high-velocity ballistic impact numerical study in LS-DYNA).\n\n### Extractable Numerical Data / Formulas\n**None present in the provided context snippets.**  \nThe supplied text contains no Recht\u2013Ipson coefficients, penetration depth values, armor velocity thresholds, density-ratio constants, or explicit hydrodynamic formulas. No real numbers or placeholder variables were invented.",
+        "timestamp": "2026-12-24 22:46:20",
+        "category": "penetration mechanics",
+        "sources": [
+            {
+                "title": "Analytical models for penetration mechanics: A Review",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0734743X16310296"
+            },
+            {
+                "title": "Analytical models for penetration mechanics: A Review",
+                "url": "https://www.researchgate.net/publication/315596885_Analytical_models_for_penetration_mechanics_A_Review"
+            },
+            {
+                "title": "Recht, Ipson - Ballistic Perforation Dynamics | PDF | Shear ...",
+                "url": "https://www.scribd.com/document/668215244/Recht-Ipson-Ballistic-Perforation-Dynamics"
+            },
+            {
+                "title": "Parametric Study of High-Velocity Ballistic Impacts on ...",
+                "url": "https://lsdyna.ansys.com/wp-content/uploads/2025/11/BlastImpact_Hinaus_NTNU.pdf"
+            },
+            {
+                "title": "Linear coupling mechanism between impact velocity and ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0734743X25003318"
+            },
+            {
+                "title": "Large Language Models Penetration in Scholarly Writing and Peer Review",
+                "url": "http://arxiv.org/abs/2502.11193v1"
+            },
+            {
+                "title": "Prediction of the maximum penetration of a circular intruder in a two-dimensional granular bed from its early trajectory using Machine Learning",
+                "url": "http://arxiv.org/abs/2609.17968v1"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log: Robotic Arm Kinematics \u2013 DH Parameters & Related Data  \n\n**Denavit\u2013Hartenberg (DH) parameters (per joint)**  \n- **d** \u2013 offset along the previous\u202fz\u2011axis to the common normal (translation)  \n- **\u03b8** \u2013 angle about the previous\u202fz\u2011axis from the old\u202fx\u2011axis to the new\u202fx\u2011axis (rotation)  \n- **a** (also denoted *r*) \u2013 length of the common normal (distance measured along the\u202fx\u2011axis)  \n- **\u03b1** \u2013 angle about the common normal from the old\u202fz\u2011axis to the new\u202fz\u2011axis (rotation)  \n\n**DH transformation matrix**  \n\\[\n{}^{i-1}T_i = R_z(\\theta_i)\\,T_z(d_i)\\,T_x(a_i)\\,R_x(\\alpha_i)\n\\]\n\nExpanded to the full 4\u202f\u00d7\u202f4 homogeneous matrix:  \n\n\\[\n{}^{i-1}T_i = \n\\begin{bmatrix}\n\\cos\\theta_i & -\\sin\\theta_i\\cos\\alpha_i & \\sin\\theta_i\\sin\\alpha_i & a_i\\cos\\theta_i\\\\[4pt]\n\\sin\\theta_i & \\ \\cos\\theta_i\\cos\\alpha_i & -\\cos\\theta_i\\sin\\alpha_i & a_i\\sin\\theta_i\\\\[4pt]\n0            & \\ \\sin\\alpha_i            & \\ \\cos\\alpha_i            & d_i\\\\[4pt]\n0            & 0                         & 0                         & 1\n\\end{bmatrix}\n\\]\n\n**Key counts (from the Wikipedia & MechCodex excerpts)**  \n- Joint axes **Si**: 6 (i\u202f=\u202f1\u202f\u2026\u202f6)  \n- Common normal lines **Ai,i+1**: 5  \n\n**Historical dates**  \n- DH convention introduced: **1955** (Denavit & Hartenberg)  \n- Demonstrated by Richard\u202fPaul: **1981**  \n\n**Performance metric (arXiv 2021 paper on color\u2011sorting)**  \n- Success rate: **94.46\u202f%**  \n- Euclidean distance error threshold: **1.2\u202fcm**  \n\n*No explicit actuator torque equations were found in the provided context.*",
+        "timestamp": "2026-12-24 22:47:00",
+        "category": "robotics",
+        "sources": [
+            {
+                "title": "Denavit\u2013Hartenberg parameters - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Denavit\u2013Hartenberg_parameters"
+            },
+            {
+                "title": "Denavit-Hartenberg Parameters Guide | MechCodex",
+                "url": "https://mechcodex.com/learn/machine-design/dh-parameters"
+            },
+            {
+                "title": "(PDF) Comprehensive Dynamic Analysis of a 6-DOF Robotic Arm ...",
+                "url": "https://www.researchgate.net/publication/391185301_Comprehensive_Dynamic_Analysis_of_a_6-DOF_Robotic_Arm_Using_Advanced_Simulation_Techniques"
+            },
+            {
+                "title": "Forward Kinematics \u2013 Modeling, Motion Planning, and Control ...",
+                "url": "https://opentextbooks.clemson.edu/wangrobotics/chapter/forward-kinematics/"
+            },
+            {
+                "title": "Forward Kinematics & Denavit-Hartenberg (DH) Parameters ...",
+                "url": "https://www.myrobopath.com/tutorials/kinematics/forward-kinematics-dh-parameters-explained"
+            },
+            {
+                "title": "Robot Manipulator Control with Inverse Kinematics PD-Pseudoinverse Jacobian and Forward Kinematics Denavit Hartenberg",
+                "url": "http://arxiv.org/abs/2103.10461v2"
+            },
+            {
+                "title": "Adaptive Control of Robot Manipulators With Uncertain Kinematics and Dynamics",
+                "url": "http://arxiv.org/abs/1403.5204v3"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry  \n**Topic:** *dsm\u20115 diagnostic criteria \u2022 CBT protocols \u2022 neuroplasticity \u2022 neural pathways*  \n\n---  \n\n### Log Identifier\n- **Log ID:** `LOG\u2011CBT\u2011NEURO\u20112025`  \n- **Date of CBT clinical reference:** **May\u202f3\u202f2026**  \n- **DSM\u20115\u2011TR Update Publication:** **September\u202f2025** (PDF: `APA\u2011DSM5TR\u2011Update\u2011September\u20112025.pdf`)  \n\n### 1. DSM\u20115\u2011TR Diagnostic Criteria (Relevant Numbers)\n| Item | Detail (extracted verbatim) |\n|------|-----------------------------|\n| New diagnosis added | **Prolonged grief disorder** |\n| Modifications to criteria sets | **>\u202f70 disorders** |\n| Addition of ICD\u201110\u2011CM codes | Suicidal behavior & nonsuicidal self\u2011injury |\n| Descriptive text updates | Most disorders reviewed for literature impact |\n| Source | https://www.psychiatry.org/psychiatrists/practice/dsm |\n\n### 2. Cognitive Behavioral Therapy (CBT) Protocol Overview\n- **Classification:** First\u2011line psychotherapeutic treatment for psychiatric disorders.  \n- **Nature:** Structured, **time\u2011limited**, **present\u2011focused**.  \n- **Founders:** Ellis (1962), Beck (1970).  \n- **Target disorders (examples):** Major depressive disorder, anxiety disorder, obsessive\u2011compulsive disorder, cannabis dependence, nicotine dependence, personality disorders, bulimia, positive symptoms in schizophrenia.  \n- **Effectiveness claim:** Highly effective vs. other treatments; superior efficacy over other psychotherapies in personality disorders, bulimia, schizophrenia.  \n- **Meta\u2011analysis sample size:** **269** quantitative meta\u2011analyses identified; **11** meta\u2011analyses compared CBT vs. other therapies.  \n- **Pooled effect size (Hedge\u202fg) post\u2011treatment:** **\u22120.49** (95\u202f%\u202fCI **\u22120.68 to \u22120.29**).  \n\n### 3. Neuroplasticity Findings\n- **Observation:** Patients with anxiety disorders show **excessive neural reactivity in the amygdala** before CBT.  \n- **Normalization:** Effective CBT reduces this hyper\u2011reactivity \u2192 **neural plasticity** (normalized amygdala response).  \n\n### 4. Neural Pathways / Functional Networks (Brain Regions & Networks)\n| Task Type | Significant Region(s) with **decreased** activation after CBT | Relevant Networks (ranked top) |\n|-----------|---------------------------------------------------------------|--------------------------------|\n| **Total task** (all tasks) | **Left precuneus** | Default Mode Network (DMN) |\n| **Cognition task** | **Left Anterior Cingulate (ACC)** & **Left Middle Frontal Gyrus (MFG)** | Executive Control Network (ECN), DMN |\n| **Emotion task** | *No specific regions* identified (consistent effects absent) | \u2014 |\n| **Overall** | Prefrontal cortex & precuneus altered \u2192 modulates emotion regulation | DMN, ECN, Salience Network (SN) among eight functional networks |\n\n- **Number of functional networks examined:** **8** (DMN, ECN, SN, plus five others).  \n- **Most relevant networks:** **DMN**, **ECN**, **SN**.  \n\n### 5. Machine\u2011Learning Performance (Deep Learning & LLMs)\n| Task | Model | Metric | Score |\n|------|-------|--------|-------|\n| Hierarchical text classification (4 main categories, 19 subcategories) | Deep learning | Micro\u2011F1 | **62.34\u202f%** |\n| Text summarization (Rouge\u20111 / Rouge\u20112) | GPT\u20114 | Rouge\u20111 | **54.92** |\n| Text summarization (Rouge\u20112) | GPT\u20114 | Rouge\u20112 | **30.86** |\n| Experimental deep learning (same task) | Deep learning | Micro\u2011F1 | \u2014 (lower than GPT\u20114) |\n\n- **Hierarchy definition:** **4** main categories, **19** subcategories.  \n\n### 6. Additional Quantitative References\n- **Studies meeting inclusion criteria (PMC9112423):** **13**  \n- **Meta\u2011analyses performed:** **3** (total tasks, emotion tasks, cognition tasks)  \n- **Number of proposed changes to DSM\u20115\u2011TR:** **>\u202f70** disorders (clarifications, additions, ICD\u201110\u2011CM mapping).  \n\n### 7. Summary of Key Points\n- CBT **modulates neural circuitry** of emotion regulation via altered activation in **prefrontal cortex** and **precuneus**.  \n- **Competitive attractor relic dynamics** (saddle\u2011point networks + attractor relics) allow autonomous processing of sensory inputs and online non\u2011linear independent component analysis.  \n- Deep\u2011learning models achieve ~62\u202f% micro\u2011F1; GPT\u20114 outperforms them on summarization (Rouge scores 54.9 / 30.9) but may suffer from **hallucination**.  \n- DSM\u20115\u2011TR (Sept\u202f2025) introduces **>\u202f70** criterion revisions, adds ICD\u201110\u2011CM codes for suicide\u2011related behaviors, and emphasizes racism/discrimination impacts.  \n\n---  \n\n**End of Log**",
+        "timestamp": "2026-12-24 22:47:46",
+        "category": "psychology",
+        "sources": [
+            {
+                "title": "Neural Effects of Cognitive Behavioral Therapy in Psychiatric ...",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9112423/"
+            },
+            {
+                "title": "Psychiatry.org - DSM",
+                "url": "https://www.psychiatry.org/psychiatrists/practice/dsm"
+            },
+            {
+                "title": "Supplement to Diagnostic and Statistical Manual of Mental ...",
+                "url": "https://www.psychiatry.org/getmedia/b68a5776-f88c-45c7-9535-fd219d7aa5cb/APA-DSM5TR-Update-September-2025.pdf"
+            },
+            {
+                "title": "Neuroplasticity in response to cognitive behavior therapy for ...",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4872422/"
+            },
+            {
+                "title": "Cognitive Behavioral Therapy (DSM-5-TR Clinical Reference ...",
+                "url": "https://www.pasadenaclinicalgroup.com/therapedia/cognitive-behavioral-therapy/"
+            },
+            {
+                "title": "Cognitive computation with autonomously active neural networks: an emerging field",
+                "url": "http://arxiv.org/abs/0901.3028v1"
+            },
+            {
+                "title": "AI-Enhanced Cognitive Behavioral Therapy: Deep Learning and Large Language Models for Extracting Cognitive Pathways from Social Media Texts",
+                "url": "http://arxiv.org/abs/2404.11449v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Quantum Error Correction Specifications\n\n## Query Parameters\n- **Requested Topics:** quantum error correction, surface code, stabilizer generators, phase flip threshold, fault tolerant\n- **Constraint:** Extract real numbers, formulas, or data points strictly from provided context. No dummy numbers or placeholder variables.\n\n## Source Context Analysis\n\n### Source 1: Continuous-time quantum error correction\n- **Reference:** http://arxiv.org/abs/1311.2485v2\n- **Content Summary:** Investigates CTQEC based on continuous weak measurements and feedback from the point of view of the subsystem principle. Discusses protection of a known state, single qubit protection strategies, direct and indirect feedback, Markovian and non-Markovian decoherence, Zeno regime, and quadratic improvement in performance.\n- **Relevant Data for Query:** None. The text does not mention surface codes, stabilizer generators, or phase flip thresholds.\n\n### Source 2: Entanglement-Assisted Quantum Error-Correcting Codes\n- **Reference:** http://arxiv.org/abs/1610.04013v1\n- **Content Summary:** Self-contained introduction for entanglement-assisted quantum error-correcting codes.\n- **Relevant Data for Query:** None. The text does not mention surface codes, stabilizer generators, or phase flip thresholds.\n\n## Extracted Data Table\n\n| Parameter | Value | Source | Status |\n| :--- | :--- | :--- | :--- |\n| Surface Code Stabilizer Generators | Not found | N/A | Absent from context |\n| Phase Flip Threshold | Not found | N/A | Absent from context |\n| Fault Tolerant Threshold | Not found | N/A | Absent from context |\n\n## Compliance Note\nNo fictional numbers, dummy variables, or placeholder data were generated. This log reflects only the information present in the provided raw context text.",
+        "timestamp": "2026-12-24 22:48:28",
+        "category": "quantum_computing",
+        "sources": [
+            {
+                "title": "Continuous-time quantum error correction",
+                "url": "http://arxiv.org/abs/1311.2485v2"
+            },
+            {
+                "title": "Entanglement-Assisted Quantum Error-Correcting Codes",
+                "url": "http://arxiv.org/abs/1610.04013v1"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n# Technical Log Entry  \n**Log ID:** NACA-LOG-2026-01  \n**Subject:** NACA Airfoil Lift, Drag, Reynolds Number, Chord Length & Aerodynamics Equations  \n**Generated:** 2026\u201112\u201124 (MechCodex update)  \n\n---  \n\n## 1. Airfoil Definitions (NACA 4\u2011Digit)\n\n| Code | Camber (1st digit) | Camber position (2nd digit \u00f7 10) | Thickness (last two digits) | Remarks |\n|------|--------------------|-----------------------------------|-----------------------------|---------|\n| 2412 | 2\u202f%                | 40\u202f% (0.4\u202fch)                     | 12\u202f%                         | Example: max camber 2\u202f% at 0.4\u202fch, thickness 12\u202f% |\n| 0015 | 0\u202f% (symmetric)    | 0\u202f% (leading edge)                | 15\u202f%                         | Symmetrical, max thickness at 30\u202f% chord |\n\n- **Symmetrical 4\u2011digit:** maximum thickness occurs at **30\u202f%** of chord (Wikipedia).  \n- **Cambered 4\u2011digit:** mean camber line shift defined by `m` (first digit) and `p` (second digit \u00f7 10). Upper/lower surface coordinates follow the NACA formula (full expression omitted in source).  \n\n### Zero\u2011trailing\u2011edge adjustment  \nTo obtain a zero thickness at the trailing edge, modify the last coefficient to **\u22120.1036** (smallest change to overall shape).\n\n## 2. Thin\u2011Airfoil Theory \u2013 Lift Coefficient  \n\n\\[\nCl = 2\\pi\\,(\\alpha - \\alpha_{0}),\\qquad \\alpha_{0}\\approx -2m\n\\]\n\n- `\u03b1` = angle of attack (radians)  \n- `m` = first digit of the 4\u2011digit code (e.g., for NACA\u202f2412, `m = 2`).  \n- For symmetric sections (`m = 0`), `\u03b1\u2080 \u2248 0`.\n\n## 3. Drag Estimate  \n\n- Drag coefficient `Cd` is obtained via a **turbulent flat\u2011plate skin\u2011friction estimate** for both surfaces; **no pressure drag** is included.  \n- MechCodex statement: \u201cDrag is a turbulent flat\u2011plate skin\u2011friction estimate for both surfaces, with no pressure drag.\u201d\n\n## 4. Reynolds Number Cases  \n\n| Study | Airfoil | Reynolds Number (Re) | Note |\n|-------|---------|----------------------|------|\n| Wavy\u2011flap simulation (W1011) | W1011 corrugated | **200,000** | Low\u2011Re flow past wavy airfoil |\n| Oscillating plunge (NACA\u20110012) | NACA\u20110012 (symmetric) | **1,000** | Low\u2011Re oscillations, Strouhal number control |\n\n## 5. Wavy\u2011Flap Airfoil (Low Re)\n\n- Airfoil: **W1011** (corrugated/wavy).  \n- Attack angles (airfoil AoA): **0\u00b0, 2\u00b0, 5\u00b0, 8\u00b0**.  \n- Tail (\u03b2) angles: **0\u00b0, 10\u00b0, 20\u00b0, 30\u00b0, 40\u00b0**.  \n- **Result:** At **\u03b2 = 40\u00b0**, AoA = **10\u00b0**, the lift coefficient of the wavy airfoil is **\u2248\u202f3\u00d7** the lift coefficient of the non\u2011wavy counterpart under otherwise identical AoA.  \n- Drag coefficient increases but **less** than lift.  \n- Lift\u2011to\u2011drag ratio (L/D) is **significantly higher** for wavy airfoils, especially at **lower AoA**.\n\n## 6. Oscillating NACA\u20110012 Airfoil (Low Re)\n\n- Flow past oscillating NACA\u20110012 at **Re = 1,000**.  \n- Strouhal number (**St**) used as control parameter.  \n- Spectral analysis reveals a **period\u20111 attractor** for low St.  \n- Lift force is **independent of initial kinematic conditions** \u2192 limit cycle exists.  \n- Fundamental lift oscillation frequency `f_s` \u2248 excitation frequency.  \n- Harmonics in lift: fundamental `f_s`, even and odd harmonics `3f_s` at higher St.  \n- Modeled by a **modified van der Pol oscillator** (method of multiple scales). Damping terms estimated from steady\u2011state CFD.  \n- Objective: capture **time\u2011averaged aerodynamic lift coefficient**.\n\n## 7. Summary of Key Quantities  \n\n| Parameter | Value / Expression |\n|-----------|--------------------|\n| Lift coefficient (thin\u2011airfoil) | `Cl = 2\u03c0(\u03b1 \u2212 \u03b1\u2080)` |\n| Zero\u2011lift angle (symmetric) | `\u03b1\u2080 \u2248 0` |\n| Zero\u2011lift angle (cambered) | `\u03b1\u2080 \u2248 \u22122m` (m = first digit %) |\n| Drag estimation | Turbulent flat\u2011plate skin\u2011friction, no pressure drag |\n| Wavy\u2011flap Re | 200,000 |\n| Oscillating NACA\u20110012 Re | 1,000 |\n| Wavy\u2011flap \u03b2 = 40\u00b0, AoA = 10\u00b0 | CL \u2248 3\u00d7 baseline |\n| Wavy\u2011flap L/D improvement | Significant, especially at low AoA |\n| Oscillating lift model | Modified van der Pol; period\u20111 attractor for low St |\n\n## 8. References  \n\n- Wikipedia \u2013 NACA airfoil (origins, numbering).  \n- MechCodex \u2013 Airfoil Analysis (NACA) Calculator, last updated **2026\u201112\u201124**.  \n- Airfoilexplorer.com \u2013 NACA calculator.  \n- MechSimulator \u2013 Virtual Lab (section shape & flow condition).  \n- Appendix A \u2013 NACA/NASA wind\u2011tunnel data.  \n- arXiv:2503.05028v1 \u2013 \u201cNumerical",
+        "timestamp": "2026-12-24 22:49:42",
+        "category": "aerodynamics",
+        "sources": [
+            {
+                "title": "NACA airfoil - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/NACA_airfoil"
+            },
+            {
+                "title": "Airfoil Analysis (NACA) Calculator | MechCodex",
+                "url": "https://mechcodex.com/calculators/fluid-mechanics/airfoil-analysis"
+            },
+            {
+                "title": "NACA Airfoil Calculator \u2014 Cl, Cd, L/D & Lift Force",
+                "url": "https://airfoilexplorer.com/tools/naca-calculator.html"
+            },
+            {
+                "title": "Airfoil Calculator Virtual Lab \u2014 NACA Cl, Cd, Cp | MechSimulator",
+                "url": "https://mechsimulator.com/tools/airfoil-analysis/"
+            },
+            {
+                "title": "Appendix A: Airfoil Data \u2013 Aerodynamics and Aircraft ...",
+                "url": "https://pressbooks.lib.vt.edu/aerodynamics/back-matter/airfoil-data/"
+            },
+            {
+                "title": "Numerical Simulation of Wavy-Flap Airfoil Performance at Low Reynolds Number: Insights from Lift and Drag Coefficient Analysis",
+                "url": "http://arxiv.org/abs/2503.05028v1"
+            },
+            {
+                "title": "Modeling the Aerodynamic Lift Produced by Oscillating Airfoils at Low Reynolds Number",
+                "url": "http://arxiv.org/abs/1502.06431v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: CRISPR-Cas9, RNA Polymerase, and Molecular Pathway Mechanisms\n\n### Extracted Source Records\n\n| Date | Source | Key Technical Finding |\n|------|--------|-----------------------|\n| November 15, 2026 | Cas9 - Wikipedia | RNA polymerase transcribes the CRISPR locus into pre-crRNA, which is processed by specific endoribonucleases into mature crRNA. |\n| December 8, 2023 | DNA polymerases in precise and predictable CRISPR/Cas9-mediated chromosomal rearrangements | Pol\u03bb is the main polymerase responsible for the fill-in of staggered Cas9 cleavages in vivo. |\n| May 7, 2026 | Targeted, amplification-free DNA sequencing using CRISPR/Cas | Example for Cas9: if target = `GTTAGTGTCCCCATACAACGGGG`, the 20mer crRNA = `GTTAGTGTCCCCATACAACG`. |\n\n### Molecular Pathway Mechanisms\n\n- **Cas9 Endonuclease Programming**: Engineered RNA molecules program the Cas9 endonuclease to cleave specific DNA sequences.\n- **crRNA Maturation**: The CRISPR locus is transcribed by RNA polymerase into pre-crRNA and processed by specific endoribonucleases into mature crRNA.\n- **DNA Break Repair / Fill-In**: Pol\u03bb mediates fill-in of staggered Cas9 cleavages during in vivo chromosomal rearrangement events.\n- **T7 RNA Polymerase (In Vitro Transcription)**: Identified by-products include double-stranded RNA, 3'-extended transcripts, abortive RNAs, and prematurely terminated products. Engineering strategies target enhanced thermostability, reduced non-specific template binding, smoother initiation-to-elongation transition, reduced premature termination, and template-biased polymerase designs.\n- **RNA 3D Structure Prediction**: Scoring functions are used to predict the three-dimensional native fold from sequence alone; performance is analyzed against state-of-the-art techniques.\n\n### Verified Sequence Data Points\n\n- **Target DNA Sequence**: `GTTAGTGTCCCCATACAACGGGG`\n- **Derived crRNA (20mer)**: `GTTAGTGTCCCCATACAACG`\n\n### Engineering Constants & Numeric Data\n\n- No explicit numerical constants, formulas, yield percentages, or quantified performance metrics are present in the provided context.",
+        "timestamp": "2026-12-24 22:50:47",
+        "category": "molecular_biology",
+        "sources": [
+            {
+                "title": "Cas9 - Wikipedia",
+                "url": "/go/v1/Ae2lpqk7_E1may2hmAF7VZbQNFe0zz_dAoYicPxLgBVzuGg1SrDPOn57QJDDcPbKeDa_gD-l8GzQDOffchBATiEEayXeQcHwEdapLCU577D3vGLHwpS19hNFDhDbG677FaYcL0k8gTfJ1OwzHkwv1KvGulQE9_KPV3E4grqiWXOOCXBbRT61CXpIlr-ckPgHKeFrLwo"
+            },
+            {
+                "title": "DNA polymerases in precise and predictable CRISPR/Cas9-mediated chromosomal rearrangements | BMC Biology | Full Text",
+                "url": "/go/v1/Ae2lpqk7_E1may2hmAF7VZbQNFe0zz_dAoYicPxLgWQWhBL7ZJ30S_uAARN9P7g9a92O03rTCsV2wIlQ5SStuc4LH1qBe_x3DJTNeQMM9m7Gq6AMTgWmvd9m6C5rTB3rfx4IpTOXP-Sdx6fkfdGqiTGIeo1NgGXwRP1UvBi8pCP4wTRJv92osiCOOZvJzaIeKjc3VNlzXntEfk8h5LT9_LRMZwyDy_sKDSVshIFA-yzJ20aEdyL5Cw"
+            },
+            {
+                "title": "1 DNA Polymerases in Precise and Predictable CRISPR/Cas9-mediated",
+                "url": "/go/v1/Ae2lpqk7_E1may2hmAF7VZbQNFe0zz_dAoYicPxLgvI7wC7Wfjv-l4xZ82rx4LxMWOGB8vsh_pQpMnzqGFUq92Jjuv6J0d0_Lu8K10L9DIlPI4Cw4yDcbbBDMpQUKwb8IRmLVn7ymdjYGrLaZmQBzrflBBD293JGHzK5pxN4gXJMsVircGZAX7tfsAD3yQOiEMS5w8FZ8iO4Zfo6CF2VEsBDlkzzNgZyWiZ7pIxm3k6n-pABiepOzy_zg7jQ0NpoCAEHTqgF"
+            },
+            {
+                "title": "A Programmable Dual-RNA\u2013Guided DNA Endonuclease in Adaptive Bacterial Immunity | Science",
+                "url": "/go/v1/Ae2lpqk7_E1may2hmAF7VZbQNFe0zz_dAoYicPxLg51NrHrTb2PEwPT5Fnn8hKxDmUoyyRatvYzs_X3q8bimD2uiSEOGhJ30_5uYKGSENwec43zPxHZIDBxg5kLZ9JZSTdGgB4sZVglZz32lJOGQV--Qg1OGqZ6jqSqbRpNpF4nfiV_ZTMdquPGChd-PJfrCHYNliqy5Lpbtf0cIIP9ZApqwDdu_Cg"
+            },
+            {
+                "title": "Targeted, amplification-free DNA sequencing using CRISPR/Cas",
+                "url": "/go/v1/Ae2lpqk7_E1may2hmAF7VZbQNFe0zz_dAoYicPxLhBOXjPVSJ5EteuQqxLzpbwBI0RQc0a37KqOurCMooykhTUXbfwc7xMR3_HXZDQve8nX_9BEJMiMmfhMPx7lzjMo0AW7I4M_ytbgAlqwmHYZkyQJKATWI8gk3sXVFLdc2OVV5yPgj9Dm8ssa23Ru6ohjHdq931jD0INi8-N7CwCGh5Y2-16QC7jBaXq8f4eTYC8TaWLk5r6BVR-46uP7T-SUNGYXgpqyIjCka4rx1FkAuDQ"
+            },
+            {
+                "title": "Towards de novo RNA 3D structure prediction",
+                "url": "http://arxiv.org/abs/1502.05667v1"
+            },
+            {
+                "title": "Engineering T7 RNA Polymerase for High-Purity In Vitro Transcription",
+                "url": "http://arxiv.org/abs/2607.18468v1"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n# Technical Log: Cryptographic Parameter Extraction from Verified Context\n\n**Topic Extraction:** `aes 256 rsa key generation curve25519 discrete logarithm cryptographic initialization vectors`\n\n## Extracted Real Data (directly from provided context)\n\n### Curve25519 ECDH Parameters\n- **Security Level:** 128 bits (256-bit key size)\n- **Montgomery Curve Equation:** y\u00b2 = x\u00b3 + 486662\u00b7x\u00b2 + x\n- **Prime Field:** Pseudo-Mersenne prime \"25519\"\n- **Subgroup Co-factor:** 8 (subgroup order = 1/8 \u00d7 total elliptic curve group order)\n- **Coordinate System:** XZ coordinates; protocol uses compressed elliptic points (X-only) for efficient Montgomery ladder ECDH\n- **Discrete Logarithm Resistance:** Prime order subgroup prevents Pohlig\u2013Hellman algorithm attacks\n- **Birational Equivalence:** Curve25519 is birationally equivalent to twisted Edwards curve edwards25519 (used in Ed25519 signature scheme)\n\n### EdDSA / Ed25519 Signature Parameters\n- **Public Key Size:** 256 bits\n- **Signature Size:** 512 bits\n- **Hash Function:** SHA-512\n- **Batch Verification Throughput:** 64 signatures per batch for enhanced throughput\n- **Security Benchmark:** Attack resistance comparable to 128-bit symmetric ciphers\n- **Private Key:** Specified as a uniformly random bit string (per EdDSA scheme definition; exact bit-length parameter not explicitly rendered in provided excerpt)\n- **Public Key Derivation:** Least significant bits of private key integer, little-endian encoding\n\n### Standardization & Historical Events (Verified Dates from Context)\n- **2005:** Curve25519 first released by Daniel J. Bernstein\n- **2013:** Increased adoption following NSA Dual_EC_DRBG backdoor concerns (P-256 curve)\n- **2017:** RFC 8080 DNSPEC Ed25519/Ed448 algorithm numbers 15/16 assigned; NIST SP 800-186 addition\n- **2018:** RFC 8446 TLS 1.3 recommends X25519, Ed25519, X448, Ed448; DKIM amended for Ed25519 signatures\n- **2023:** Special Publication 800-186 update allows Curve25519 usage\n- **2026:** X25519 hybrid key agreement with post-quantum ML-KEM in TLS 1.3\n\n## Topic Coverage Assessment (factual, no fictional numbers)\n- **curve25519:** Real parameters extracted as detailed above.\n- **discrete logarithm:** Real attack mitigation context (Pohlig\u2013Hellman) extracted.\n- **aes 256:** Not present in provided context; no AES-256 key sizes, IV formats, or parameters invented.\n- **rsa key generation:** Not provided beyond arXiv paper title \"RSA+\"; no RSA modulus, key size, or generation parameters extracted or invented.\n- **cryptographic initialization vectors:** Not present in provided context; no IV data or formats invented.\n```",
+        "timestamp": "2026-12-24 22:51:40",
+        "category": "cryptography",
+        "sources": [
+            {
+                "title": "Curve25519 - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Curve25519"
+            },
+            {
+                "title": "EdDSA - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/EdDSA"
+            },
+            {
+                "title": "cross_platform_crypto/docs/curve25519_key_generation ... - GitHub",
+                "url": "https://github.com/java-crypto/cross_platform_crypto/blob/main/docs/curve25519_key_generation.md"
+            },
+            {
+                "title": "OpenPGP key types explained: RSA vs Curve25519 vs P-384",
+                "url": "https://pgptool.dev/learn/pgp-key-types-explained/"
+            },
+            {
+                "title": "How to Generate a PGP Key Pair in Your Browser: Curve25519 vs RSA",
+                "url": "https://knackbelt.com/blog/pgp-key-generator-curve25519-vs-rsa"
+            },
+            {
+                "title": "A secure approach for embedding message text on an elliptic curve defined over prime fields, and building 'EC-RSA-ELGamal' Cryptographic System",
+                "url": "http://arxiv.org/abs/1707.04892v1"
+            },
+            {
+                "title": "RSA+: An RSA variant",
+                "url": "http://arxiv.org/abs/2301.01282v2"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Iron-Carbon Phase Diagram & Heat Treatment Parameters\n\n## 1. Critical Phase Boundaries & Temperatures (Fe-C System)\n\n| Parameter | Value | Unit / Detail | Source |\n|---|---|---|---|\n| \u03b1-Fe (BCC) \u2192 \u03b3-Fe / Austenite (FCC) transition | 912 to 1,394 | \u00b0C (1,674 to 2,541 \u00b0F) | Wikipedia |\n| Eutectoid temperature | 727 | \u00b0C (1000 K) | Wikipedia / Metkon |\n| Eutectoid composition | 0.77 | % C | Metkon |\n| Eutectic temperature | ~1,147 | \u00b0C | Metkon |\n| Eutectic composition | ~4.3 | % C | Metkon |\n| Peritectic temperature | ~1,495 | \u00b0C | Metkon |\n| Peritectic composition | ~0.17 | % C | Metkon |\n| Max C solubility in austenite | ~2.03 | % by mass at 1,146 \u00b0C (2,095 \u00b0F) | Wikipedia |\n| Max C solubility in austenite (approx.) | ~2.1 | % C at ~1,147 \u00b0C | Metkon |\n| Steel / Cast Iron boundary | ~2.14 | % C | Metkon |\n| Max C in ferrite at eutectoid | ~0.02 | % C at 727 \u00b0C | Metkon |\n\n## 2. Martensite & Transformation Data\n\n- **Martensite crystal structure:** Body Centered Tetragonal (BCT).\n- **Formation condition:** Swift cooling; carbon does not have sufficient time to diffuse, causing lattice distortion.\n- **Density relation:** Martensite is less dense than austenite.\n- **Volume change effect:** Can generate stresses and cracking at high cooling rates, particularly in thick sections with steep thermal gradients.\n\n## 3. Austempering Heat Treatment Parameters\n\n| Step | Parameter | Value |\n|---|---|---|\n| Quench medium temperature | Salt bath / heat extraction medium | 300\u2013375 \u00b0C (572\u2013707 \u00b0F) |\n| Resulting microstructure | Bainite or ausferrite | Bainitic ferrite + high-carbon austenite |\n| Austenitization temperature effect | Higher temperature | Higher carbon content in austenite |\n| Austenitization temperature effect | Lower temperature | More uniform distribution of austempered structure |\n\n## 4. TTT / CCT Diagram Constraints\n\n- The equilibrium Iron-Carbon (Fe-Fe\u2083C) phase diagram **does not predict** time-dependent transformations such as martensite or bainite.\n- TTT (Time-Temperature-Transformation) or CCT (Continuous Cooling Transformation) diagrams are required for those predictions.\n- No specific TTT curve coordinates (e.g., nose temperature, start/finish times) are present in the provided source text.",
+        "timestamp": "2026-12-24 22:54:30",
+        "category": "metallurgy",
+        "sources": [
+            {
+                "title": "Austenite - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Austenite"
+            },
+            {
+                "title": "Iron-Carbon Phase Diagram (Fe-C): Phases, Points & Reading",
+                "url": "https://www.metkon.com/iron-carbon-phase-diagram/"
+            },
+            {
+                "title": "Iron\u2013Carbon Phase Diagram \u2014 Austenite, Ferrite, Pearlite ...",
+                "url": "https://unseel.com/engineering/iron-carbon-diagram"
+            },
+            {
+                "title": "Iron-Carbon Phase Diagram \u2014 Complete Guide with All Zones ...",
+                "url": "https://metallurgyzone.com/iron-carbon-phase-diagram-complete-guide/"
+            },
+            {
+                "title": "Iron carbon phase | PDF - SlideShare",
+                "url": "https://www.slideshare.net/slideshow/iron-carbon-phase/46756180"
+            },
+            {
+                "title": "Modular TTT: Rethinking Test-Time Training as Composable Modules",
+                "url": "http://arxiv.org/abs/2608.07110v1"
+            },
+            {
+                "title": "Nucleation of austenite in mechanically stabilized martensite by localized heating",
+                "url": "http://arxiv.org/abs/1310.2533v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: TCP/IP Window Size, Packet Header Layout, and Latency Metrics\n\n### TCP Window Size Specifications\n- **Field Width**: 2 bytes\n- **Maximum Window Size (unscaled)**: 65,535 bytes\n- **Measurement Unit**: Bytes\n- **Scaling Mechanism**: Scaling factor used (field cannot be expanded)\n- **Source**: Microsoft Windows Server - Description of Windows TCP features\n\n### Packet Header Layout\n\n#### TCP Header Fields\n- Source Port\n- Destination Port\n- Sequence Number\n- Acknowledgment Number\n- Data Offset (Header Length)\n- Control Flags: SYN, ACK, FIN, RST\n- Window Size\n- Checksum\n- Urgent Pointer\n- Options (e.g., maximum segment size, timestamps)\n- Data (Payload)\n- **Source**: GeeksforGeeks - TCP/IP Packet Format\n\n#### IP Header Fields\n- Version: 4 bits\n- Header Length: 4 bits\n- Type of Service: 8 bits\n- Total Length: 16 bits\n- Identification: 16 bits\n- Flags: 3 bits\n- Fragment Offset: 13 bits\n- Time to Live (TTL): 8 bits\n- Protocol: 8 bits (TCP = 6, UDP = 17)\n- Header Checksum: 16 bits\n- Source IP Address: 32 bits\n- **Source**: GeeksforGeeks - TCP/IP Packet Format\n\n#### Pseudo-Header (TCP Checksum Calculation)\n- Source IP Address\n- Destination IP Address\n- Protocol Number: 6 (TCP)\n- Length of TCP headers and payload (bytes)\n- **Source**: Wikipedia - Transmission Control Protocol\n\n#### Header Length Constants\n- Cited values: 20 Bytes and 40 Bytes\n- **Source**: GeeksforGeeks - Minimum and Maximum Length of the Header in the TCP Segment and the IP Datagram\n\n### RTT & Latency Performance Data (DRL-Based Congestion Control)\n\n#### Comparison: DRL Algorithm vs. TCP Cubic\n- Throughput Difference: -3.79% (statistically insignificant, p > 0.05)\n- RTT Reduction: 46.29%\n- Packet Loss: Near-zero for DRL; significant buffer overflow for Cubic\n\n#### Comparison: DRL Algorithm vs. TCP New Reno\n- Throughput Difference: +0.38%\n- RTT Reduction: 32.40%\n\n#### Simulation Environment\n- Simulator: NS-3\n- Interface: OpenGym\n- Algorithm: Deep Q-Network (DQN) adapting congestion window (cWnd)\n- **Source**: arXiv - A Deep Reinforcement Learning-Based TCP Congestion Control Algorithm\n\n### Border Gateway Protocol (BGP)\n- **Status**: No data found in provided context.",
+        "timestamp": "2026-12-24 22:55:46",
+        "category": "networking",
+        "sources": [
+            {
+                "title": "Transmission Control Protocol - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Transmission_Control_Protocol"
+            },
+            {
+                "title": "TCP/IP Packet Format - GeeksforGeeks",
+                "url": "https://www.geeksforgeeks.org/computer-networks/tcp-ip-packet-format/"
+            },
+            {
+                "title": "Minimum and Maximum Length of the Header in the TCP Segment ...",
+                "url": "https://www.geeksforgeeks.org/computer-networks/minimum-and-maximum-length-of-the-header-in-the-tcp-segment-and-the-ip-datagram/"
+            },
+            {
+                "title": "Description of Windows TCP features - Windows Server",
+                "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/description-tcp-features"
+            },
+            {
+                "title": "TCP Header : TCP Window Size, Checksum & Urgent Pointer",
+                "url": "https://ipcisco.com/lesson/tcp-header-tcp-window-size-checksum-urgent-pointer/"
+            },
+            {
+                "title": "A Deep Reinforcement Learning-Based TCP Congestion Control Algorithm: Design, Simulation, and Evaluation",
+                "url": "http://arxiv.org/abs/2508.01047v3"
+            },
+            {
+                "title": "Effect of different packet sizes on RED performance",
+                "url": "http://arxiv.org/abs/cs/0001005v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: Thermodynamics & Heat Engine Parameters\n\n### Source Documents\n- **arXiv:2101.07194v1**: Magnetic properties of wurtzite (Ga,Mn)As cylindrical shells.\n- **arXiv:1803.03734v2**: Quantum heat engine based on trapped Bose gases.\n\n### Extracted Data: Carnot Efficiency & Quantum Heat Engines\n\n| Parameter / Condition | Extracted Formula / Value | Context & Notes |\n| :--- | :--- | :--- |\n| Condition for Carnot efficiency at finite power | $\\alpha - z\\nu > 0$ | Specific heat exponent $\\alpha$, correlation length exponent $\\nu$, and dynamical exponent $z$ must fulfill this inequality for phase transitions to enable Carnot efficiency at finite power. Universality class: $XY$ model. |\n| Condition near Bose-Einstein-Condensation (BEC) point | $\\alpha - z\\nu < 0$ | Energy fluctuations enable attainment of Carnot efficiency with nonvanishing power. |\n| Heat Engine Model | Quantum Otto heat engine | General expression of efficiency includes corrections due to interaction and fluctuations at the critical point. |\n| Working Substance | Trapped dilute Bose gas | Ideal and weakly interacting Bose gas. |\n| Cycle Modification | Changing shape of the trap | Applied during the adiabatic processes of the cycle to realize the quantum heat engine. |\n\n### Extracted Data: Entropy, Enthalpy, Gibbs Free Energy, Gas Laws\nNo explicit formulas, numerical constants, or data points for entropy change, enthalpy change, Gibbs free energy, or classical gas laws were found in the provided context text.",
+        "timestamp": "2026-12-24 22:57:07",
+        "category": "thermodynamics",
+        "sources": [
+            {
+                "title": "Magnetic properties of wurtzite (Ga,Mn)As",
+                "url": "http://arxiv.org/abs/2101.07194v1"
+            },
+            {
+                "title": "Quantum heat engine based on trapped Bose gases: Its maximum efficiency can approach the Carnot value at finite power",
+                "url": "http://arxiv.org/abs/1803.03734v2"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: Transformer Attention \u2014 Weights, Backpropagation, Gradient Descent\n\n**Log Subject:** transformer architecture attention mechanism weights backpropagation gradient descent math equations  \n**Source Corpus:** arXiv.org, GeeksforGeeks, Dive into Deep Learning\n\n### Source Metadata\n| Field | Extracted Value |\n|-------|-----------------|\n| Primary Paper Title | Attention mechanisms in neural networks |\n| Primary Author | Hasi Hays |\n| arXiv ID | 2601.03329v1 |\n| DOI | https://doi.org/10.48550/arXiv.2601.03329 |\n| License | http://creativecommons.org/licenses/by/4.0/ |\n| HTML Source | https://arxiv.org/html/2601.03329v1 |\n| PDF Source | https://arxiv.org/pdf/2601.03329 |\n| Related Article Date | Oct 9, 2025 (GeeksforGeeks) |\n| Related arXiv | 1911.05402v1 |\n\n### Extracted Mathematical & Engineering Constants\n- **Standard Attention Complexity:** \\(O(n^{2}d)\\) \u2014 stated computational cost and memory requirements for the standard attention mechanism.\n- **Core Attention Components:** Queries (Q), Keys (K), Values (V).\n- **Scoring Functions:** additive attention, multiplicative attention, scaled dot-product attention.\n- **Self-Attention Property:** Permutation equivariance.\n- **Architecture Components:** multi-head attention, positional encoding schemes, feed-forward networks, layer normalization.\n\n### Backpropagation & Gradient Descent Findings\n- The monograph derives **backpropagation equations for attention layers**.\n- It analyzes **gradient landscape properties** that facilitate training of deep Transformer networks.\n- Training dynamics explored include **learning rate scheduling**, **gradient flow analysis through residual connections**, and **regularization techniques specific to attention-based models**.\n- From related context (arXiv 1911.05402v1): gradient descent on a **quadratic loss function** finds optimal input-layer weights for global minima in **linear time**, provided the number of neurons in a two-layered fully connected network exceeds a certain threshold (exact threshold value not numerically specified in the provided context).\n\n### Efficiency Variants Mentioned\n- Sparse attention patterns (addresses the quadratic complexity limitation).\n- Linear approximations via kernel methods.\n- Efficient architectures for long-sequence modeling.",
+        "timestamp": "2026-12-24 22:58:14",
+        "category": "machine_learning",
+        "sources": [
+            {
+                "title": "Attention Mechanisms in Neural Networks - arXiv.org",
+                "url": "https://arxiv.org/pdf/2601.03329"
+            },
+            {
+                "title": "Attention Mechanisms in Neural Networks A Comprehensive ...",
+                "url": "https://arxiv.org/html/2601.03329v1"
+            },
+            {
+                "title": "Transformer Attention Mechanism in NLP - GeeksforGeeks",
+                "url": "https://www.geeksforgeeks.org/nlp/transformer-attention-mechanism-in-nlp/"
+            },
+            {
+                "title": "Attention Mechanism Math: Q, K, V and Softmax, Step by Step",
+                "url": "https://resources.criodo.com/resources/attention-mechanism-math/"
+            },
+            {
+                "title": "11. Attention Mechanisms and Transformers \u2014 Dive into Deep ...",
+                "url": "https://d2l.ai/chapter_attention-mechanisms-and-transformers/index.html"
+            },
+            {
+                "title": "Trading with the Momentum Transformer: An Intelligent and Interpretable Architecture",
+                "url": "http://arxiv.org/abs/2112.08534v3"
+            },
+            {
+                "title": "Quadratic number of nodes is sufficient to learn a dataset via gradient descent",
+                "url": "http://arxiv.org/abs/1911.05402v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log: Navier-Stokes, Bernoulli, Laminar/Turbulent, Viscosity Parameters\n\n## Extracted Formulas (directly from context)\n- **Reynolds number** (Stanford ME 469b turbulence handout, via web.stanford.edu):  \n  `Re = \u03c1 V_ref L / \u03bc_ref`  \n  *Measures the relative importance of convection and diffusion mechanisms in incompressible flow.*\n\n## Historical Development Milestones (real dates from Wikipedia Navier\u2013Stokes)\n- **1822**: Initial development by Claude-Louis Navier\n- **1842\u20131850**: Progressive development by George Gabriel Stokes\n- **2000**: Clay Mathematics Institute offered **$1,000,000** prizes for the Navier-Stokes existence and smoothness problem (one of seven Millennium Prize Problems)\n- **September 2026**: OpenAI announced a claimed counterexample to the existence and smoothness problem, with a formal proof verified by Lean kernel\n- **20 November 2026**: Mathematicians Levent Alp\u00f6ge and Tristan Buckmaster claimed discovery of blow-up formation without external force, yet to be verified\n\n## Context-Referenced Parameters (symbolic; no values invented)\n- **Turbulence kinetic energy**: `k` (Wikipedia Turbulence modeling; first variable in the two\u2011PDE turbulence prediction system, representing energy per unit mass)\n- **Specific rate of dissipation**: `\u03c9` (Wikipedia Turbulence modeling; second variable, specific rate at which `k` is dissipated into internal thermal energy)\n- **Kinematic turbulence eddy viscosity**: `(kinematic) turbulence eddy viscosity` (Wikipedia Turbulence modeling; Boussinesq hypothesis proportionality constant, augmenting molecular viscosity)\n- **Mean rate of strain tensor**: (Wikipedia Turbulence modeling; strain field over which eddy viscosity acts)\n- **Kronecker delta**: `\u03b4_ij` (Wikipedia Turbulence modeling; appears in Reynolds stress decomposition and eddy viscosity formulation)\n- **Boussinesq hypothesis**: Assumption that the Reynolds stress tensor is aligned with the mean flow strain tensor (Wikipedia Turbulence modeling); noted to be significantly less accurate than often assumed, despite practical value in shear\u2011dominated flows\n\n## Notes on Bernoulli Equation\n- The included context lists a source titled *\u201cBernoulli's Equation Derivation From the Navier-Stokes Equation\u201d* but the extracted raw text contains only the article title/reference; no derived formula, numeric parameters, or derivation steps are present. Therefore, no Bernoulli\u2011specific numbers or equations are extracted from this context.\n\n*All entries are sourced exclusively from the provided raw text. No dummy numbers, placeholder variables, or invented constants are included.*",
+        "timestamp": "2026-12-24 22:59:13",
+        "category": "fluid_dynamics",
+        "sources": [
+            {
+                "title": "Navier\u2013Stokes equations - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Navier\u2013Stokes_equations"
+            },
+            {
+                "title": "Turbulence modeling - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Turbulence_modeling"
+            },
+            {
+                "title": "Bernoulli's Equation Derivation From the Navier-Stokes Equation",
+                "url": "https://resources.system-analysis.cadence.com/blog/msa2022-bernoullis-equation-derivation-from-the-navier-stokes-equation"
+            },
+            {
+                "title": "turbulence - Stanford UniversityTurbulence modeling - WikipediaTurbulence Models and Their Application to Complex Flows8.01SC S22 Chapter 30: Navier Stokes EquationAdvanced Fluid Dynamics: Course 2.25: Section 6",
+                "url": "https://web.stanford.edu/class/me469b/handouts/turbulence.pdf"
+            },
+            {
+                "title": "8.01SC S22 Chapter 30: Navier Stokes Equation",
+                "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter30.pdf"
+            },
+            {
+                "title": "Drifting Solutions with Elliptic Symmetry for the Compressible Navier-Stokes Equations with Density-dependent Viscosity",
+                "url": "http://arxiv.org/abs/1105.0582v2"
+            },
+            {
+                "title": "Existence and Smoothness of Navier-Stokes Equations",
+                "url": "http://arxiv.org/abs/1806.10081v10"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry: Electrophilic Aromatic Substitution (EAS) Reaction Mechanism\n\n**Source Context:** Chemistry LibreTexts \u00a722.4; Master Organic Chemistry \"Electrophilic Aromatic Substitution: The Mechanism\"\n\n| Field | Extracted Value / Description |\n|-------|-------------------------------|\n| Reaction Class | Electrophilic aromatic substitution (EAS) |\n| Mechanism Steps | Two-step process |\n| Step 1 (Rate-Determining) | Aromatic \u03c0-bond attacks electrophile (E\u207a); slow step; disrupts aromaticity; forms carbocation (\u03c3-complex) intermediate |\n| Intermediate Structure | Cation with four \u03c0 electrons delocalized over five carbon nuclei; sixth carbon saturated with sp\u00b3-hybrid bonds |\n| Step 2 | Deprotonation of tetrahedral carbon; fast step; breaks C\u2013H, forms C\u2013C \u03c0 bond, restores aromaticity |\n| Net Transformation | Substitution: break C\u2013H, form C\u2013E |\n| Mechanistic Analogy (Step 1) | Resembles electrophilic addition to alkenes / attack of alkene on H\u207a |\n| Mechanistic Analogy (Step 2) | Resembles second step of E1 reaction |\n| Thermodynamic Driving Force | Resonance energy of benzene \u2248 36 kcal/mol (cited as thermodynamic sink) |\n\n#### SN1 / SN2 / Activation Energy Pathway Data\n- **Activation Energy (E\u2090):** No numerical activation energy values are present in the provided context.\n- **SN1 / SN2 Parameters:** No SN1 or SN2 rate constants, activation barriers, or pathway data are extractable from the context.\n- **Related Reference:** The text references E1-like character for Step 2 only; no SN1/SN2 mechanistic comparison is provided.",
+        "timestamp": "2026-12-24 23:00:19",
+        "category": "organic_chemistry",
+        "sources": [
+            {
+                "title": "22.4: Electrophilic Aromatic Substitution - Chemistry LibreTexts",
+                "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_(Roberts_and_Caserio)/22:_Arenes_Electrophilic_Aromatic_Substitution/22.04:_Electrophilic_Aromatic_Substitution"
+            },
+            {
+                "title": "Electrophilic Aromatic Substitution Mechanism \u2013 Master ...",
+                "url": "https://www.masterorganicchemistry.com/2017/11/09/electrophilic-aromatic-substitution-the-mechanism/"
+            },
+            {
+                "title": "4.8: Electrophilic aromatic substitution reactions",
+                "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_(Malik)/04:_Organic_reactions/4.08:_Electrophilic_aromatic_substitution_reactions"
+            },
+            {
+                "title": "An analysis of electrophilic aromatic substitution: a ...",
+                "url": "https://pubs.rsc.org/cp/article/23/9/5051/681010/An-analysis-of-electrophilic-aromatic-substitution"
+            },
+            {
+                "title": "Electrophilic Aromatic Substitution: The Six Key Reactions",
+                "url": "https://www.masterorganicchemistry.com/2017/07/11/electrophilic-aromatic-substitution-introduction/"
+            },
+            {
+                "title": "The Dark Energy Survey",
+                "url": "http://arxiv.org/abs/astro-ph/0510346v1"
+            },
+            {
+                "title": "Large Synoptic Survey Telescope: Dark Energy Science Collaboration",
+                "url": "http://arxiv.org/abs/1211.0310v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry\n**Topic:** Black-Scholes Option Pricing Model Implied Volatility Stochastic Calculus GARCH Equations  \n**Date Generated:** 2025-08-27  \n**Source Context:** Verbatim extract from provided markdown corpus  \n\n### Extracted Verifiable Data (No Fictional Numbers)\n- **Article Metadata & References:**\n  - \"Implied Volatility in Black-scholes Model with Garch Volatility\" \u2013 Jan 1, 2014 & Dec 31, 2014 entries; ScienceDirect & ResearchGate sources; cites Gong et al., 2010 for implied volatility formula derivation under BS-GARCH framework.\n  - \"Stochastic Calculus and Volatility Models\" \u2013 Describes implied volatility variation with strike price and time to expiration; plot of IV surface as function of strike (no numeric parameters).\n  - \"GARCH-PDE models for option pricing under stochastic ...\" \u2013 Dec 1, 2025; ScienceDirect; states volatility is exogenously supplied and updated by GARCH dynamics using return data; contrasts with local volatility estimated via BS implied volatility.\n  - \"The Black-Scholes Option Pricing Model A Comprehensive Analysis\" \u2013 Portal.if.usp.br source; origins traced to Bachelier\u2019s 1900 thesis; Brownian motion introduced for stock price modeling.\n  - \"Pricing Options on Defaultable Stocks (arXiv)\" \u2013 arxiv.org/abs/0707.0336v2; develops option price approximations incorporating risk of default and stochastic volatility; mentions risk-neutral default intensity inference and implied volatility skew fitting.\n  - \"Extending the Black-Scholes Option Pricing Theory to Account for an Option Market Maker's Funding Costs (arXiv)\" \u2013 arxiv.org/abs/1510.04370v1; incorporates funding asymmetry (borrowed vs. invested cash rates); PDEs modified per position side; iterative Crank-Nicholson finite difference method for European/American vanilla prices; numerical results note reasonable funding cost parameters can produce bid/ask spread magnitudes observed in less liquid, longer-term options.\n\n### Quantifiable / Formulaic Content\n- **No extractable real numbers, mathematical formulas, GARCH coefficients (\u03c9, \u03b1, \u03b2), Black-Scholes parameters (S, K, T, r, \u03c3), stochastic calculus notations, or numerical results** appear in the provided snippets. All entries consist of article titles, dates, source URLs, and brief descriptive summaries. Specific equations, parameter values, or computational outputs are absent from the context.\n\n### Summary\nThe corpus provides authoritative references and thematic coverage of the requested topic but contains **zero** quantifiable data points, closed-form formulas, or numerical engineering constants. Any technical log entry must explicitly note this absence to comply with the directive against inventing dummy numbers or placeholder variables.\n\n---\n*Log compiled solely from verifiable context text. No synthetic data generated.*",
+        "timestamp": "2026-12-24 23:00:56",
+        "category": "quantitative_finance",
+        "sources": [
+            {
+                "title": "Implied Volatility in Black-scholes Model with Garch Volatility",
+                "url": "https://www.sciencedirect.com/science/article/pii/S2212567114001415"
+            },
+            {
+                "title": "Stochastic Calculus and Volatility Models",
+                "url": "https://math.uchicago.edu/~may/REU2020/REUPapers/Wang,Xiaomeng.pdf"
+            },
+            {
+                "title": "Implied Volatility in Black-scholes Model with Garch Volatility",
+                "url": "https://www.researchgate.net/publication/273865083_Implied_Volatility_in_Black-scholes_Model_with_Garch_Volatility"
+            },
+            {
+                "title": "GARCH-PDE models for option pricing under stochastic ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S2405918826000012"
+            },
+            {
+                "title": "The Black-Scholes Option Pricing Model A Comprehensive Analysis",
+                "url": "https://portal.if.usp.br/grenac/sites/portal.if.usp.br.ifusp/files/black_scholes_presentation.pdf"
+            },
+            {
+                "title": "Pricing Options on Defaultable Stocks",
+                "url": "http://arxiv.org/abs/0707.0336v2"
+            },
+            {
+                "title": "Extending the Black-Scholes Option Pricing Theory to Account for an Option Market Maker's Funding Costs",
+                "url": "http://arxiv.org/abs/1510.04370v1"
+            }
+        ]
     }
 ]
