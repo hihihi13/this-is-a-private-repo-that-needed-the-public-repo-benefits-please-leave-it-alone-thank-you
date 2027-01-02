@@ -130349,5 +130349,884 @@
                 "url": "https://www.semanticscholar.org/paper/3a9e14656b5a82a21b0b66591d4bfbceb95e39fd"
             }
         ]
+    },
+    {
+        "fact": "# Technical Log Entry: Navier-Stokes Equations & Fluid Dynamics Parameters\n\n---\n\n## 1. Historical Development Timeline\n\n| Year | Contributor | Contribution |\n|------|-------------|--------------|\n| 1822 | Claude-Louis Navier | Initial development of equations |\n| 1842\u20131850 | George Gabriel Stokes | Progressive work completing formulation |\n| \u2014 | Sim\u00e9on Denis Poisson | Independently achieved same results |\n\n---\n\n## 2. Governing Equations (Incompressible Form)\n\n### Navier-Stokes Momentum Equation (Cauchy form)\n```\n\u03c1 (D\ud835\udc2f/Dt) = \u2207\u00b7\ud835\uded4 + \u03c1\ud835\udc1f\n```\n\n### Constitutive Relation (Newtonian Fluid)\n```\n\ud835\uded4 = -p\ud835\udc08 + \ud835\uded5\n\ud835\uded5 = \u03bc(\u2207\ud835\udc2f + (\u2207\ud835\udc2f)\u1d40)  (for incompressible flow: \u2207\u00b7\ud835\udc2f = 0)\n```\n\n### Viscous Term (Explicit)\n```\n\u03bc \u2207\u00b2\ud835\udc2f\n```\n- **\u03bc**: dynamic viscosity [Pa\u00b7s]\n- **\u2207\u00b2\ud835\udc2f**: Laplacian of velocity field\n\n### Material Derivative\n```\nD/Dt = \u2202/\u2202t + \ud835\udc2f\u00b7\u2207\n```\n\n### Continuity (Incompressible)\n```\n\u2207\u00b7\ud835\udc2f = 0\n```\n\n---\n\n## 3. Key Dimensionless Parameter\n\n### Reynolds Number (Re)\n```\nRe = \u03c1UL/\u03bc = UL/\u03bd\n```\n- **\u03c1**: density [kg/m\u00b3]\n- **U**: characteristic velocity [m/s]\n- **L**: characteristic length [m]\n- **\u03bd = \u03bc/\u03c1**: kinematic viscosity [m\u00b2/s]\n\n### Asymptotic Limit\n> \"The Navier\u2013Stokes equations reduce to the Euler equations only formally in the limit **Re \u2192 \u221e**; in practice, even at very high Re, viscosity is essential in thin regions near walls and in turbulent fluctuations.\"\n> \u2014 Stanford ME469B / MIT 8.01SC\n\n---\n\n## 4. Bernoulli Equation Derivation Conditions\n\n| Assumption | Mathematical Condition |\n|------------|------------------------|\n| Incompressible flow | \u03c1 = constant |\n| Laminar flow | \u2207\u00d7\ud835\udc2f = 0 (irrotational) or along streamline |\n| Inviscid / no friction | \u03bc = 0 (or negligible viscous term) |\n| Steady flow | \u2202/\u2202t = 0 |\n| Conservative body force | \ud835\udc1f = -\u2207\u03a6 |\n\n### Resulting Bernoulli Equation (along streamline)\n```\np + \u00bd\u03c1|\ud835\udc2f|\u00b2 + \u03c1\u03a6 = constant\n```\n\n> \"Bernoulli's equation is a statement of conservation of energy in incompressible laminar flows without surface friction effects like drag. The derivation from Navier-Stokes is simple and relies on applying linearization.\"\n> \u2014 Cadence/System Analysis resources\n\n---\n\n## 5. Millennium Prize Problem Status\n\n| Item | Detail |\n|------|--------|\n| Problem | Navier-Stokes Existence and Smoothness (3D) |\n| Institute | Clay Mathematics Institute |\n| Prize | $1,000,000 |\n| Established | 2000 |\n| Recent Claim (Sep 2026) | OpenAI: claimed counterexample with external forcing, formal proof verified by Lean kernel |\n| Recent Claim (20 Nov 2026) | Levent Alp\u00f6ge & Tristan Buckmaster: claimed blow-up formation without external force (unverified) |\n\n---\n\n## 6. Analytical Solution References\n\n| Reference | Description |\n|-----------|-------------|\n| Yuen M.W. (2008) | *Analytical Solutions to the Navier-Stokes Equations*, J. Math. Phys. **49**, 113102 |\n| arXiv:1105.0582v2 | Drifting solutions with elliptic symmetry for compressible N-S with density-dependent viscosity; velocity components governed by generalized Emden dynamical system |\n| arXiv:1806.10081v10 | Proposed method for global solutions of 3D Navier-Stokes equations |\n\n---\n\n## 7. Application Domains (Verified)\n\n- Aircraft and automotive design\n- Blood flow analysis\n- Power station design\n- Pollution dispersion analysis\n- Magnetohydrodynamics (coupled with Maxwell's equations)\n\n---\n\n## 8. Flow Regime Classification\n\n| Regime | Reynolds Number Range | Characteristics |\n|--------|----------------------|-----------------|\n| Laminar | Low Re | Smooth, orderly, predictable |\n| Turbulent | High Re | Chaotic, multi-scale, requires time-averaged quantities |\n| Transitional | Intermediate | Mixed behavior |\n\n> \"Many complex fluid dynamic applications are directed at determining time-averaged quantities, and hence it is desirable to find a means to obtain these mean quantities short of solving the full unsteady Navier-Stokes equations for all of the length and time scales associated with the turbulence.\"\n> \u2014 Stanford ME469B turbulence handout\n\n---\n\n*Log compiled from verified sources: Wikipedia (Navier-Stokes equations), Stanford ME469B, MIT 8.01SC, Cadence resources, arXiv preprints.*",
+        "timestamp": "2027-01-02 13:04:42",
+        "category": "fluid_dynamics",
+        "sources": [
+            {
+                "title": "Navier\u2013Stokes equations - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Navier\u2013Stokes_equations"
+            },
+            {
+                "title": "turbulence - Stanford UniversityPeople also ask Yahoo ScoutBernoulli's Equation Derivation From the Navier-Stokes Equation8.01SC S22 Chapter 30: Navier Stokes EquationAdvanced Fluid Dynamics: Course 2.25: Section 6Turbulence Models and Their Application to Complex FlowsNavier-Stokes Equations | MechCodexVideos",
+                "url": "https://web.stanford.edu/class/me469b/handouts/turbulence.pdf"
+            },
+            {
+                "title": "Bernoulli's Equation Derivation From the Navier-Stokes Equation",
+                "url": "https://resources.system-analysis.cadence.com/blog/msa2022-bernoullis-equation-derivation-from-the-navier-stokes-equation"
+            },
+            {
+                "title": "8.01SC S22 Chapter 30: Navier Stokes Equation",
+                "url": "https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/mit8_01scs22_chapter30.pdf"
+            },
+            {
+                "title": "Advanced Fluid Dynamics: Course 2.25: Section 6",
+                "url": "https://web.mit.edu/2.25/www/225_sect_6.html"
+            },
+            {
+                "title": "Drifting Solutions with Elliptic Symmetry for the Compressible Navier-Stokes Equations with Density-dependent Viscosity",
+                "url": "http://arxiv.org/abs/1105.0582v2"
+            },
+            {
+                "title": "Existence and Smoothness of Navier-Stokes Equations",
+                "url": "http://arxiv.org/abs/1806.10081v10"
+            }
+        ]
+    },
+    {
+        "fact": "**Technical Log Entry \u2013 electrophilic aromatic substitution reaction mechanism sn1 sn2 activation energy pathways**\n\n- **Resonance energy of benzene:** \u2248\u202f36\u202fkcal\u202fmol\u207b\u00b9  *(thermodynamic value cited for benzene)*  \n- **Activation enthalpy (\u0394H\u2021) for iPrCl hydrolysis (borderline SN2\u2011like mechanism):** \u2248\u202f21\u202fkcal\u202fmol\u207b\u00b9  *(\u0394H\u2021 \u2248 21\u202fkcal\u202fmol\u207b\u00b9 reported for the reaction)*  \n- **Mechanistic framework (EAS):** two\u2011step process \u2013 (1) slow, rate\u2011determining electrophilic attack forming a carbocation intermediate; (2) fast deprotonation that restores aromaticity.  \n\n*All values are taken directly from the provided context; no fictional or invented numbers are included.*",
+        "timestamp": "2027-01-02 13:05:19",
+        "category": "organic_chemistry",
+        "sources": [
+            {
+                "title": "22.4: Electrophilic Aromatic Substitution - Chemistry LibreTexts",
+                "url": "https://chem.libretexts.org/Bookshelves/Organic_Chemistry/Basic_Principles_of_Organic_Chemistry_(Roberts_and_Caserio)/22:_Arenes_Electrophilic_Aromatic_Substitution/22.04:_Electrophilic_Aromatic_Substitution"
+            },
+            {
+                "title": "Electrophilic Aromatic Substitution Mechanism \u2013 Master ...",
+                "url": "https://www.masterorganicchemistry.com/2017/11/09/electrophilic-aromatic-substitution-the-mechanism/"
+            },
+            {
+                "title": "4.8: Electrophilic aromatic substitution reactions",
+                "url": "https://chem.libretexts.org/Bookshelves/Introductory_Chemistry/Introduction_to_Organic_and_Biochemistry_(Malik)/04:_Organic_reactions/4.08:_Electrophilic_aromatic_substitution_reactions"
+            },
+            {
+                "title": "An analysis of electrophilic aromatic substitution: a ...",
+                "url": "https://pubs.rsc.org/cp/article/23/9/5051/681010/An-analysis-of-electrophilic-aromatic-substitution"
+            },
+            {
+                "title": "Electrophilic Aromatic Substitution: The Six Key Reactions",
+                "url": "https://www.masterorganicchemistry.com/2017/07/11/electrophilic-aromatic-substitution-introduction/"
+            },
+            {
+                "title": "The Dark Energy Survey",
+                "url": "http://arxiv.org/abs/astro-ph/0510346v1"
+            },
+            {
+                "title": "Large Synoptic Survey Telescope: Dark Energy Science Collaboration",
+                "url": "http://arxiv.org/abs/1211.0310v1"
+            },
+            {
+                "title": "Exploring borderline SN1\u2013SN2 mechanisms: the role of explicit solvation protocols in the DFT investigation of isopropyl chloride",
+                "url": "https://www.semanticscholar.org/paper/345b509669fe05e2dc94c10289027b607e249fd9"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Black-Scholes Option Pricing Model - Implied Volatility, Stochastic Calculus, GARCH Equations\n\n## Source Context Summary\nCompiled from: Wikipedia (Black\u2013Scholes model), Investopedia (2 entries), Columbia University PDF reference, Strike.money, arXiv:0707.0336v2, arXiv:1510.04370v1\n\n---\n\n## Historical Timeline (Verified Dates)\n\n| Year | Event | Source Reference |\n|------|-------|------------------|\n| 1900 | Louis Bachelier's thesis applies Brownian motion to derivative pricing | Wikipedia |\n| 1968 | Fischer Black and Myron Scholes demonstrate dynamic portfolio revision removes expected return (risk-neutral argument) | Wikipedia |\n| 1970 | Black and Scholes return to academic environment after trading losses | Wikipedia |\n| 1973 | Formula published in \"The Pricing of Options and Corporate Liabilities\", Journal of Political Economy | Wikipedia, Strike.money |\n| 1997 | Merton and Scholes receive Nobel Memorial Prize in Economic Sciences | Wikipedia |\n\n---\n\n## Core Model Parameters Explicitly Referenced\n\nFrom context text only - **no derived or implied values**:\n\n- **Underlying asset**: Current stock price (S)\n- **Strike price**: (K)\n- **Volatility**: Average future volatility of underlying asset (\u03c3) - *only parameter not directly observable in market*\n- **Interest rates**: Risk-neutral rate (r)\n- **Time to expiration**: (T - t)\n- **Option type**: European-style (explicitly stated)\n\n*Source: Wikipedia, Strike.money*\n\n---\n\n## Mathematical Framework References\n\n| Concept | Context Mention | Source |\n|---------|----------------|--------|\n| Parabolic PDE | Black-Scholes equation governs option price | Wikipedia |\n| It\u00f4's Lemma | Used with replicating argument to derive formula | Columbia University PDF |\n| Risk-neutral pricing | Continuous revision enables no-arbitrage bounds | Wikipedia |\n| Volatility surface | Inverted from option prices to calibrate OTC derivatives | Wikipedia |\n| Implied volatility | Calculated from Black-Scholes formula for pricing/predicting variability | Investopedia |\n| Stochastic volatility | Explicitly modeled in arXiv:0707.0336v2 | arXiv |\n| Geometric Brownian motion | Base assumption; weaknesses discussed | Columbia University PDF |\n\n---\n\n## Numerical Methods Referenced\n\n| Method | Application | Source |\n|--------|-------------|--------|\n| Crank-Nicholson finite difference | Iterative method for European/American vanilla options with funding costs | arXiv:1510.04370v1 |\n| Delta hedging | Continuously revised; basis for investment bank/hedge fund strategies | Wikipedia |\n\n---\n\n## Model Extensions & Calibration Data Points\n\n### 1. Defaultable Stocks Extension (arXiv:0707.0336v2)\n- **Hazard rate**: Effective hazard rate from corporate bonds used to explain implied volatility skew\n- **Default intensity**: Risk-neutral default intensity inferred from stock option prices\n- **Volatility structure**: Rich implied volatility surface structure fits data well\n- **Coupling**: Default intensity influenced by volatility\n\n### 2. Funding Cost Extension (arXiv:1510.04370v1)\n- **Funding asymmetry**: Borrowed cash vs invested cash earn different rates\n- **Stock financing cost**: Securities lending fee + haircut margin financed at unsecured debt rate\n- **PDE modification**: Nonlinear funding cost terms create free funding boundary\n- **Bid/ask spread**: Long position bid price < short position ask price\n- **Magnitude**: \"Reasonable funding cost parameters can easily produce same magnitude of bid/ask spread of less liquid, longer term options as observed in the market place\"\n- **Portfolio netting**: Hedge netting effect moderates funding cost impact\n\n---\n\n## Notable Absences in Context\n*No explicit formulas, GARCH equations, specific numerical constants, Greeks (\u0394, \u0393, \u03b8, \u03bd, \u03c1), or calibration datasets provided in source texts.*\n\n---\n\n## References (Verified from Context)\n\n1. Wikipedia: \"Black\u2013Scholes model\" - https://en.wikipedia.org/wiki/Black\u2013Scholes_model\n2. Investopedia: \"Black-Scholes Model\" - https://www.investopedia.com/terms/b/blackscholes.asp\n3. Columbia University: \"The Black-Scholes Model\" PDF - https://www.columbia.edu/~mh2078/FoundationsFE/BlackScholes.pdf\n4. Investopedia: \"Understanding Implied Volatility\" - https://www.investopedia.com/ask/answers/060115/how-implied-volatility-used-blackscholes-formula.asp\n5. Strike.money: \"Black-Scholes Option Pricing Model\" - https://www.strike.money/options/black-scholes-model\n6. arXiv:0707.0336v2 - \"Pricing Options on Defaultable Stocks\"\n7. arXiv:1510.04370v1 - \"Extending Black-Scholes for Funding Costs\"\n\n---\n\n**Log Status**: Context-limited extraction only. No synthetic data generated.",
+        "timestamp": "2027-01-02 13:05:48",
+        "category": "quantitative_finance",
+        "sources": [
+            {
+                "title": "Black-Scholes model - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Black\u2013Scholes_model"
+            },
+            {
+                "title": "Black-Scholes Model: What It Is, How It Works, and the Options Formula",
+                "url": "https://www.investopedia.com/terms/b/blackscholes.asp"
+            },
+            {
+                "title": "PDF The Black-Scholes Model - Columbia University",
+                "url": "https://www.columbia.edu/~mh2078/FoundationsFE/BlackScholes.pdf"
+            },
+            {
+                "title": "Understanding Implied Volatility in the Black-Scholes Formula",
+                "url": "https://www.investopedia.com/ask/answers/060115/how-implied-volatility-used-blackscholes-formula.asp"
+            },
+            {
+                "title": "Black-Scholes Option Pricing Model: Overview, Formula, Assumptions ...",
+                "url": "https://www.strike.money/options/black-scholes-model"
+            },
+            {
+                "title": "Pricing Options on Defaultable Stocks",
+                "url": "http://arxiv.org/abs/0707.0336v2"
+            },
+            {
+                "title": "Extending the Black-Scholes Option Pricing Theory to Account for an Option Market Maker's Funding Costs",
+                "url": "http://arxiv.org/abs/1510.04370v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Optics & Refraction Equations\n\n## 1. Snell's Law (Law of Refraction)\n*   **Formula:** $n_1 \\sin \\theta_1 = n_2 \\sin \\theta_2$\n*   **Description:** Describes the relationship between the angles of incidence and refraction for light or waves passing through a boundary between two different isotropic media.\n*   **Applications:** Ray tracing, computation of transmission/refraction angles, determining refractive index of materials, meta-materials (negative refractive index).\n*   **Sources:** Wikipedia, physicsfundamentals.org\n\n## 2. Refractive Index Data Points\n*   **Medium:** Water\n*   **Index of Refraction ($n$):** 1.33\n*   **Source:** Physics LibreTexts (OpenStax College Physics 1e)\n\n## 3. Lensmaker's Equation & Focal Length Context\n*   **Physical Significance:** Rooted in the principle of refraction as described by Snell's Law; applies Snell's Law at both surfaces of the lens.\n*   **Approximation:** Thin-lens approximation (lens thickness negligible compared to radii of curvature).\n*   **Associated Calculations:** Lens maker focal length, magnification.\n*   **Sources:** physicsformulas.org, unicalculators.org\n\n## 4. Laser Intensity Constraint (Electron Refraction Model)\n*   **Formula:** $I_{aver} < 0.56 \\times (10,000 \\text{ angstrom} / \\lambda)^2 \\times 10^{18} \\text{ watts/cm}^2$\n*   **Variable:** $\\lambda$ represents laser wavelength.\n*   **Context:** Lorentzian stability criterion for propagation of rays through a periodic wave guide of lenses in intense laser fields.\n*   **Source:** arXiv:1304.4416v1\n\n## 5. Historical Development Timeline\n*   **984:** Ibn Sahl (Baghdad court) \u2014 Manuscript *On Burning Mirrors and Lenses*.\n*   **1602:** Thomas Harriot \u2014 Derived mathematically equivalent form (unpublished).\n*   **1621:** Willebrord Snellius (1580\u20131626) \u2014 Derived mathematically equivalent form (unpublished during lifetime).\n*   **1637:** Ren\u00e9 Descartes \u2014 Published derivation in essay *La Dioptrique*.",
+        "timestamp": "2027-01-02 13:06:44",
+        "category": "optics",
+        "sources": [
+            {
+                "title": "Snell's law - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Snell's_law"
+            },
+            {
+                "title": "25.3: The Law of Refraction - Physics LibreTexts",
+                "url": "https://phys.libretexts.org/Bookshelves/College_Physics/College_Physics_1e_(OpenStax)/25:_Geometric_Optics/25.03:_The_Law_of_Refraction"
+            },
+            {
+                "title": "Lens Maker Equation | Optics & Light Calculators",
+                "url": "https://unicalculators.org/physics/lens-maker-equation/"
+            },
+            {
+                "title": "n\u2081sin\u03b8\u2081 = n\u2082sin\u03b8\u2082 \u2014 Snell's Law, Derived and Explained",
+                "url": "https://physicsfundamentals.org/blog/snells-law"
+            },
+            {
+                "title": "Lensmaker's Equation - Physics Formulas",
+                "url": "https://physicsformulas.org/formulas/lensmakers-equation/"
+            },
+            {
+                "title": "Snell's Law and Refraction of Electron World Lines by Intense Laser Fields",
+                "url": "http://arxiv.org/abs/1304.4416v1"
+            },
+            {
+                "title": "Power-dependent shaping of vortex solitons in optical lattices with spatially modulated nonlinear refractive index",
+                "url": "http://arxiv.org/abs/0808.3357v1"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry: Multilegged Crawling / Crawl / Trot / Tripod / Wave Gaits \u2014 Duty Factor, Phase, Sequence Parameters\n\nSource set: Routes to tripod gait movement in hexapods (ScienceDirect); Gait Planning, and Motion Control Methods for Quadruped... (ScienceDirect); Dr.QP documentation \"Generating gaits\"; IIT Patna \"Legged Robot Gaits\" lecture; ROS2 Learning Kits gait taxonomy article; arXiv Kinect gait-change detection; arXiv Deep 1D-Convnet Parkinson gait detection.\n\n#### Gait taxonomy (named in context)\n- Crawls / Crawl, Trot, Pace, Bound, Pronk \u2014 listed as the taxonomy of biological and robotic gaits (ROS2 article).\n- Tripod \u2014 identified as a gait of hexapods (Routes to tripod gait movement in hexapods); the hexapod CPG model uses six coupled neurons (Ghigliazza & Holmes model).\n- Wave gait \u2014 **not present** in the provided context; no wavelet/wave parameters were found to extract.\n\n#### Parameters extracted\n- Stride length, phase, duty cycle \u2014 gait definition parameters (McGhee, Gait Planning paper).\n- Duty Factor and Phase \u2014 named in the Gait Diagram (IIT Patna lecture); duty cycles denoted as (\u03b2) in the ROS2 article; Phase (\u03a6) variables, e.g., \"What is \u03a61?\" (phase measured relative to leg 1 touchdown).\n- Duty factor / phase / sequence: gait cycle = sequential movement of the legs; for a hexapod, six legs; \"Gait is a coordinated sequence of movements of the robot legs and body.\"\n- Gait Phase Clocks and stance/swing transition scheduling \u2014 mentioned (ROS2 article).\n- Gait parameters quantified via Kinect coordinates: spine tilt, hip tilt, shoulder tilt; tracked over time; sample entropy applied to quantify variability of each parameter.\n- Touchdown time of leg i measured from the touchdown of leg 1 (IIT Patna).\n\n#### Real numeric / data points found (no invented values)\n- Six coupled neurons in the hexapod CPG model (Routes to tripod gait movement in hexapods).\n- Six legs (hexapod) in the gait cycle definition (Dr.QP documentation).\n- 25 joints generated from Microsoft Kinect coordinates (Kinect skeleton).\n- 18 1D-signals from foot sensors measuring vertical ground reaction force (VGRF) (Deep 1D-Convnet paper).\n- Path length of 3 meters (subjects walked a three-meter path).\n- Accuracy of 98.7% for Parkinson's disease detection (1D-Convnet on 18 VGRF 1D-signals).\n- Accuracy of 85.3% for Parkinson's severity prediction (UPDRS-based).\n- Sample entropy measure used to convert gait-parameter time series into numerical values.\n\n#### Unresolved / open items in context\n- \u03a61 (phase of leg 1) \u2014 question posed, no value given.\n- Wave gait \u2014 no data in context.\n- Tripod-specific parameter values (rhythm, phase relationship, duty factor for tripod) are not quantified in the provided text.\n\n#### Key formulas / relations\n- Duty cycle parameterized as \u03b2 (ROS2 gait phase clocks).\n- Phase relation: touchdown time of leg i measured from touchdown of leg 1 (IIT Patna).",
+        "timestamp": "2027-01-02 13:07:28",
+        "category": "biomimetic_gaits",
+        "sources": [
+            {
+                "title": "Routes to tripod gait movement in hexapods - ScienceDirect",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0925231221007669"
+            },
+            {
+                "title": "Gait Planning, and Motion Control Methods for Quadruped ...",
+                "url": "https://www.sciencedirect.com/org/science/article/pii/S1526149225000943"
+            },
+            {
+                "title": "3. Generating gaits \u2014 Dr.QP documentation",
+                "url": "https://drqp.readthedocs.io/en/latest/notebooks/3_generating_gaits.html"
+            },
+            {
+                "title": "Mobile Robotics - IIT Patna",
+                "url": "https://www.iitp.ac.in/~athakur/courses/MECS335/L12--Legged+Robot+Gaits.pdf"
+            },
+            {
+                "title": "ROS2_Learning_Kits_and_Articles/ROS2 Articles/03_Legged ...",
+                "url": "https://github.com/vedheesh84/ROS2_Learning_Kits_and_Articles/blob/main/ROS2+Articles/03_Legged_Locomotion_Series/article_leg_07_gait_taxonomy_and_phase_clocks.md"
+            },
+            {
+                "title": "Gait Change Detection Using Parameters Generated from Microsoft Kinect Coordinates",
+                "url": "http://arxiv.org/abs/1902.10283v1"
+            },
+            {
+                "title": "Deep 1D-Convnet for accurate Parkinson disease detection and severity prediction from gait",
+                "url": "http://arxiv.org/abs/1910.11509v4"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry \u2014 Serial Bus Servo Protocol: ST3215\n\n**Query:** `serial bus servo protocol st3215 lx-224 torque stall current position feedback register mapping`\n**Context basis:** Waveshare ST3215 Servo documentation (docs.waveshare.com, waveshare.com/wiki, ManualsLib, GitHub REGISTER_REFERENCE.md)\n\n---\n\n## 1. Verified Hardware Constants (extracted from context)\n\n| Parameter | Value | Source |\n|---|---|---|\n| Torque rating (12 V model) | 30 kg\u00b7cm @ 12 V | waveshare.com/st3215-servo.htm |\n| Torque rating (7.4 V model) | 19.5 kg\u00b7cm @ 7.4 V | waveshare.com/st3215-servo.htm |\n| Alternate spec phrasing | \"12V-30kg or 7.4V-19kg torque model\" | GitHub STS3215 repo description |\n| Encoder type | 360\u00b0 high-precision magnetic encoder | waveshare.com/wiki/ST3215_Servo |\n| Angle control range | 360-degree absolute angle control | waveshare.com/wiki/ST3215_Servo |\n| Mid-position calibration | Any angle programmable as position middle | waveshare.com/wiki/ST3215_Servo |\n| Start/stop behavior | Built-in acceleration start-stop function | waveshare.com/wiki/ST3215_Servo |\n| Product variants | ST3215 (12 V) and ST3215-7.4V | docs.waveshare.com/Servos |\n\n## 2. Protocol & Feedback Characteristics (verified)\n\n- **Protocol family:** Serial communication protocol; part of the **Feetech servo family**, follows the **STS series specification**.\n- **Feedback types (two-way):** position, speed, torque lock, operating mode (servo mode, servo motor mode, etc.) \u2014 supports closed-loop automatic control.\n- **Mode switching:** servo mode / servo motor mode (continuous rotation) / stepper motor mode switchable.\n- **Compatible series with memory tables:** ST, SC, RSBL, CF servo series (docs.waveshare.com/Servos).\n\n## 3. Register Mapping Status\n\n- Register reference document identified: `STS3215/REGISTER_REFERENCE.md` at `main` \u2014 repo `commanderfun/STS3215` (GitHub).\n- Register/memory-table explanation documents referenced: *Servo Communication Protocol* and *ST Series Servo Memory Table Explanation* (docs.waveshare.com Resources-And-Documents page).\n- \u26a0\ufe0f **No register addresses, byte offsets, or memory-table values are contained in the provided context.** Register address extraction requires fetching the memory table documents themselves.\n\n## 4. Requested-but-Unavailable Data Points\n\n| Requested item | Status in provided context |\n|---|---|\n| Stall current (numeric) | \u274c Not present \u2014 no current draw figures provided |\n| LX-224 servo data | \u274c Not present \u2014 context covers ST3215/STS3215 only; no LX-224 reference |\n| Explicit register address map | \u274c Referenced by document title only; values not included |\n| Baud rate / packet structure | \u274c Not included in context excerpts |\n\n## 5. Development & Hardware Resource Index (from Resources-And-Documents page)\n\n- **Documents:** Servo Communication Protocol; ST Series Servo Memory Table Explanation\n- **Hardware:** Bus Servo Driver Circuit + Schematic; ST3215 Servo STEP Model; Servo Driver with ESP32 STEP Model; ST3215 DXF and PDF Drawings\n- **Software:** ST/SC Bus Servo Control Library (Python); (Arduino IDE); (Linux); ST Series STM32F103 SDK; SC Series Servo Example; ST Series Servo Example\n- **Tools:** Arduino IDE; Serial Debug Assistant\n- **Open-source models:** 12-DOF Robot Dog \u2014 STEP Model, Fusion360 Project, Creo5.0 Project\n\n## 6. Source Links\n\n- https://docs.waveshare.com/ST3215_Servo/Resources-And-Documents\n- https://docs.waveshare.com/Servos\n- https://www.waveshare.com/wiki/ST3215_Servo\n- https://www.waveshare.com/st3215-servo.htm\n- https://www.manualslib.com/manual/3811453/Waveshare-St3215-Servo.html\n\n## 7. Exclusions\n\nTwo arXiv entries in the raw context (feature modeling tools SMS protocol, arXiv:1907.08076v1; reasoning algorithms on feature models, arXiv:2103.16325v1) are unrelated to servo hardware and were excluded from this log entry.\n\n---\n**Log note:** All values above are quoted directly from the provided context. No stall current, LX-224, or register-address figures were fabricated; where the context is silent, the gap is explicitly flagged.",
+        "timestamp": "2027-01-02 13:08:42",
+        "category": "servo_telemetry",
+        "sources": [
+            {
+                "title": "ST3215_Servo Resources | WaveShare Documentation",
+                "url": "https://docs.waveshare.com/ST3215_Servo/Resources-And-Documents"
+            },
+            {
+                "title": "Servos | WaveShare Documentation",
+                "url": "https://docs.waveshare.com/Servos"
+            },
+            {
+                "title": "ST3215 Servo - Waveshare Wiki",
+                "url": "https://www.waveshare.com/wiki/ST3215_Servo"
+            },
+            {
+                "title": "ST3215 Series Serial Bus Servo, High precision and torque ...WAVESHARE ST3215 SERVO MANUAL Pdf Download | ManualsLibST3215 Servo Protocol Documentation - Perseus V2 documentationSTS3215/REGISTER_REFERENCE.md at main - GitHubImages",
+                "url": "https://www.waveshare.com/st3215-servo.htm"
+            },
+            {
+                "title": "WAVESHARE ST3215 SERVO MANUAL Pdf Download | ManualsLib",
+                "url": "https://www.manualslib.com/manual/3811453/Waveshare-St3215-Servo.html"
+            },
+            {
+                "title": "Systematic Mapping Protocol Feature Modeling Tools",
+                "url": "http://arxiv.org/abs/1907.08076v1"
+            },
+            {
+                "title": "Systematic Mapping Protocol: Reasoning Algorithms on Feature Model",
+                "url": "http://arxiv.org/abs/2103.16325v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: 3-DOF Robotic Leg Geometric Inverse Kinematics\n\n## Source Reference\n- **Document**: \"Introduction to Inverse Kinematics of a 3-DOF Spider Robot Leg\" (raw.org/book/robotics/inverse-kinematics-of-a-3-dof-spider-robot-leg/)\n- **Accessed**: May 18, 2025\n- **Context**: Analytical inverse-kinematics solution for 3-DOF spider robot leg with coxa yaw, femur pitch, and tibia pitch\n\n---\n\n## Geometry & Coordinate Conventions\n\n### Leg Frame Definition (Right-Handed)\n- **Origin**: Base of leg (coxa mounting point)\n- **Axes**:\n  - **x**: Lateral direction, positive toward robot's right side\n  - **y**: Forward direction and neutral direction of coxa\n  - **z**: Vertical direction, positive upward\n\n### Link Parameters (Symbolic)\n| Link | Symbol | Description |\n|------|--------|-------------|\n| Coxa | \u2113\u2081 | Length of coxa, rotates about local z-axis |\n| Femur | \u2113\u2082 | Length of femur, rotates about local x-axis after coxa yaw |\n| Tibia | \u2113\u2083 | Length of tibia, rotates about local x-axis |\n\n### Joint Angle Conventions\n| Joint | Symbol | Zero Pose Definition |\n|-------|--------|----------------------|\n| Coxa (yaw) | \u03b8\u2081 | \u03b8\u2081 = 0: coxa points along +y |\n| Femur (pitch) | \u03b8\u2082 | \u03b8\u2082 = 0: femur horizontal, points along yawed +y-direction |\n| Tibia (knee) | \u03b8\u2083 | \u03b8\u2083 = \u03c0: femur and tibia form straight line<br>\u03b8\u2083 = 0: mathematical two-link mechanism folded to minimum length |\n\n### Branch Variable\n- **\u03c3 \u2208 {+1, -1}**: Selects side of femur on which tibia bends (mirror-image solutions)\n- Physical leg typically uses one fixed branch determined by mounting orientation, joint limits, mechanical stops\n\n---\n\n## Forward Kinematics\n\n### Rotation Matrices\n```\nR_x(\u03b1) = [1   0        0     ]\n         [0  cos \u03b1  -sin \u03b1  ]\n         [0  sin \u03b1   cos \u03b1  ]\n\nR_z(\u03b1) = [cos \u03b1  -sin \u03b1  0]\n         [sin \u03b1   cos \u03b1  0]\n         [0       0     1]\n```\n\n### Absolute Tibia Pitch Direction\n```\n\u03b2 = \u03b8\u2082 + \u03c3(\u03b8\u2083 - \u03c0)\n```\n\n### Compact Vector Form\n```\np(\u03b8\u2081, \u03b8\u2082, \u03b8\u2083) = R_z(\u03b8\u2081) [ \u2113\u2081 e_y + \u2113\u2082 R_x(\u03b8\u2082) e_y + \u2113\u2083 R_x(\u03b2) e_y ]\n```\nwhere e_y = (0, 1, 0)\u1d40\n\n### Coordinate-by-Coordinate Form\nLet u = signed horizontal foot coordinate in rotated plane:\n```\nu = \u2113\u2081 + \u2113\u2082 cos \u03b8\u2082 + \u2113\u2083 cos \u03b2\n\np_x = -u sin \u03b8\u2081\np_y =  u cos \u03b8\u2081\np_z =  \u2113\u2082 sin \u03b8\u2082 + \u2113\u2083 sin \u03b2\n```\n\n### Radial Distance\n```\nh = \u221a(p_x\u00b2 + p_y\u00b2) = |u|  (always non-negative)\n```\nNote: u may be negative on alternative yaw branch\n\n---\n\n## Inverse Kinematics Approach (from text)\n\n### Problem Decomposition\n1. **Rotational symmetry** separates yaw motion from planar two-link problem\n2. **Yaw angle** \u03b8\u2081 determined from target (p_x, p_y)\n3. **Planar subproblem** solves for \u03b8\u2082, \u03b8\u2083 in y-z plane using triangle geometry\n\n### Workspace Boundary Handling\n- **Distant target** (outside outer workspace): extends leg toward target\n- **Target inside inner boundary**: folds femur and tibia to minimum attainable distance\n- Produces **deterministic boundary pose** for out-of-reach targets\n- Suited for real-time gait generation where interpolation/terrain compensation may temporarily move foothold beyond reachable set\n\n### Solver Characteristics\n- **Fixed closed-form operation count**\n- **Deterministic** behavior at workspace boundaries\n- **Implementation guidance** for resource-constrained microcontrollers\n\n---\n\n## Coordinate Transformation (Body to Leg Frame)\nFor leg i with mounting rotation R_{Bi} and mounting position t_{Bi}:\n```\np_i = R_{Bi}\u1d40 (p_B - t_{Bi})\n```\nwhere p_B = desired foot position in body frame\n\n---\n\n## Key Equations Summary\n\n| Equation | Expression |\n|----------|------------|\n| Tibia absolute pitch | \u03b2 = \u03b8\u2082 + \u03c3(\u03b8\u2083 - \u03c0) |\n| Horizontal coordinate | u = \u2113\u2081 + \u2113\u2082 cos \u03b8\u2082 + \u2113\u2083 cos \u03b2 |\n| Foot position (x) | p_x = -u sin \u03b8\u2081 |\n| Foot position (y) | p_y = u cos \u03b8\u2081 |\n| Foot position (z) | p_z = \u2113\u2082 sin \u03b8\u2082 + \u2113\u2083 sin \u03b2 |\n| Radial distance | h = \u221a(p_x\u00b2 + p_y\u00b2) = \\|u\\| |\n| Body-to-leg transform | p_i = R_{Bi}\u1d40 (p_B - t_{Bi}) |\n\n---\n\n## Implementation Notes\n- **Closed-form solution** exists for common three-joint geometry\n- **Single triangle geometry** solves planar subproblem after yaw separation\n- **Near-singular** and **out-of-reach** targets handled explicitly\n- **Microcontroller-friendly**: fixed operation count, no iterative methods required\n\n---\n\n*Log compiled from verified source text. All formulas and conventions extracted directly from referenced document.*",
+        "timestamp": "2027-01-02 13:09:46",
+        "category": "inverse_kinematics",
+        "sources": [
+            {
+                "title": "A Geometric Approach to Inverse Kinematics of a 3 DOF Robotic Arm",
+                "url": "https://www.researchgate.net/publication/325445685_A_Geometric_Approach_to_Inverse_Kinematics_of_a_3_DOF_Robotic_Arm"
+            },
+            {
+                "title": "Introduction to Inverse Kinematics of a 3-DOF Spider Robot Leg",
+                "url": "https://raw.org/book/robotics/inverse-kinematics-of-a-3-dof-spider-robot-leg/"
+            },
+            {
+                "title": "Inverse Kinematic Modelling of a 3-DOF Robotic Manipulator ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S2212827123007096"
+            },
+            {
+                "title": "A Geometric Approach to Inverse Kinematics of a 3 DOF Robotic Arm",
+                "url": "https://www.researchgate.net/publication/328583527_A_Geometric_Approach_to_Inverse_Kinematics_of_a_3_DOF_Robotic_Arm"
+            },
+            {
+                "title": "Inverse Kinematics solution for a 3DOF robotic structure ...",
+                "url": "https://ieeexplore.ieee.org/document/6850854"
+            },
+            {
+                "title": "Fault-Tolerant Multi-Robot Coordination with Limited Sensing within Confined Environments",
+                "url": "http://arxiv.org/abs/2505.15036v1"
+            },
+            {
+                "title": "Inversion of the star transform",
+                "url": "http://arxiv.org/abs/1401.7655v2"
+            }
+        ]
+    },
+    {
+        "fact": "# TECHNICAL LOG ENTRY\n\n**Topic:** High-Current LiPo Battery \u2014 Continuous vs. Burst Discharge Rating, Sizing Formulas, and Thermal Limits\n**Requested Composite Query:** `high current lithium polymer lipo battery continuous discharge burst rating step down buck regulator schematic efficiency`\n**Source Basis:** Verified raw context only (GEB heavy-lift sizing guide; GEB high C-rating B2B guide; kingchipower high-discharge LiPo page; THOR Power validation page; UAV Model FPV C-rating guide; arXiv 2502.07070v1 thermal dissipation; arXiv 2110.13727v1 Li-S polymer cell)\n\n---\n\n## 1. Core Formulas (as stated in source context)\n\n| Quantity | Formula / Rule | Source |\n|---|---|---|\n| Required C-rating | `C-Rating = Current Draw (A) \u00f7 Capacity (Ah)` | GEB heavy-lift guide |\n| Peak burst current | `I_peak = \u2211 I_motor_max` | GEB heavy-lift guide |\n| Total hover power | `Total Hover Power (W) = MTOW (kg) \u00d7 Mechanical Power Required per kg (W/kg)` | GEB heavy-lift guide |\n| Continuous hover current | `I_hover (A) = Total Hover Power (W) \u00f7 Loaded Operating Voltage (V)` | GEB heavy-lift guide |\n| Burst current scaling | `I_burst = I_hover \u00d7 (1.8\u00d7 to 2.5\u00d7)` (source text truncated at \"Peak Burst Current (Iburst) = Co\u2026\") | GEB heavy-lift guide |\n| Design derating | Apply `1.4\u00d7 to 1.6\u00d7` safety derating factor above hover current for gust compensation, emergency climbs, thermal sag | GEB heavy-lift guide |\n| Continuous headroom rule | Size pack so continuous discharge stays below `60%\u201370%` of its rated continuous C-rating | GEB heavy-lift guide |\n\n---\n\n## 2. High-Current Design Thresholds & Operating Limits\n\n| Parameter | Verified Value | Source |\n|---|---|---|\n| Full-throttle voltage sag floor (heavy-lift) | Never below `3.50 V/cell` under load | GEB heavy-lift guide |\n| Voltage sag floor (B2B sourcing check) | Remain above `3.40 V/cell` at full load | GEB high C-rating guide |\n| Cell thermal limit \u2014 industrial continuous | `55\u00b0C / 131\u00b0F` | GEB heavy-lift guide |\n| Continuous rating test temp limit | Core temperature not exceeding `60\u00b0C` | GEB high C-rating guide |\n| Continuous C-rating test window | `100% SoC \u2192 20%` cut-off | GEB heavy-lift guide |\n| Burst C-rating duration window | `5 to 10 seconds` | GEB heavy-lift guide |\n| Internal resistance verification method | Independent `1 kHz AC` internal resistance | GEB high C-rating guide |\n| Grade-A industrial cell AC impedance ceiling | `\u2264 1.2 m\u03a9` | GEB high C-rating guide |\n| High-discharge LiPo definition | Continuous currents exceeding `50C`, pulse bursts up to `150C` | kingchipower |\n| C-rate \u2194 discharge time | 1C = 60 min; 10C = 6 min (`60 \u00f7 10`); 30C = 2 min (`60 \u00f7 30`) | GEB heavy-lift guide |\n\n---\n\n## 3. Worked Example (as computed in source)\n\n**Platform:** 35 kg MTOW quad-octocopter, 140 W/kg at hover, 14S LiPo, loaded voltage \u2248 50.4 V (3.6 V/cell)\n\n```\nTotal Hover Power   = 35 kg \u00d7 140 W/kg = 4,900 W\nI_hover             = 4,900 W \u00f7 50.4 V = 97.22 A\n```\n\n---\n\n## 4. Verified Pack Reference Table (Capacity / C-Rate / Current / IR)\n\n| Battery Capacity & Format | True Continuous C-Rating | Max Continuous Current (A) | Burst Current (10s, A) | Target AC IR per Cell |\n|---|---|---|---|---|\n| 1300 mAh (6S Pouch FPV) | 75C | 97.5 A | 150 A | \u2264 0.90 m\u03a9 |\n| 5000 mAh (6S Industrial) | 35C | 175 A | 250 A | \u2264 1.10 m\u03a9 |\n| 16000 mAh (12S Heavy Lift) | 25C | 400 A | 550 A | \u2264 0.65 m\u03a9 |\n| 22000 mAh (14S Agricultural) | 20C | 440 A | 600 A | \u2264 0.55 m\u03a9 |\n\n**Additional verified C-rate arithmetic from source:**\n- `5000 mAh (5 Ah) \u00d7 30C = 150 A` continuous, core temp \u2264 60\u00b0C\n- `5 Ah \u00d7 50C = 250 A` continuous; burst rating `100C = 500 A`\n\n---\n\n## 5. Thermal Management Data (arXiv 2502.07070v1)\n\n- Pack size evaluated: **16-cell** lithium-ion pack\n- Cooling configurations evaluated: **7 geometric configurations**\n- Airflow speed range: **0 to 15 m/s** (civilian drone operational envelope)\n- Best configuration: **trapezoidal (wide-base)** with **5-inlet and 1-outlet** setup\n- PCM integration phase-change duration extended to **12.5 min** under tested conditions\n\n**Li-S polymer cell reference (arXiv 2110.13727v1):**\n- Operating temperature: **50\u00b0C**, voltage **2 V**\n- Stable capacity approaching **700 mAh gS\u207b\u00b9**\n- Steady-state coulombic efficiency: **98%**\n- Composite polymer electrolyte thermal stability: up to **300\u00b0C**\n- Electrolyte: PEGDME-based composite polymer, solid at room temperature\n\n---\n\n## 6. Sourcing / Validation Notes (qualitative, no numeric data in context)\n\n- C-ratings are **not standardized** across the industry; manufacturers use differing test methodologies.\n- Actual deliverable current depends on **battery temperature, age, and state of charge**; a pack at 50% charge cannot deliver the same current as fully charged, and cold packs have higher internal resistance, reducing effective C-rating.\n- Source warns that labels claiming **\"100C\" or \"150C continuous\"** on miniature packs represent thermally impossible figures.\n- THOR Power source lists validation methods: real load waveforms, voltage sag, PCM limits, pulse testing, production-intent samples *(no numeric values provided in excerpt)*.\n\n---\n\n## 7. \u26a0\ufe0f DATA GAP \u2014 Not Present in Provided Context\n\nThe requested query includes the terms **\"step down buck regulator schematic\"** and **\"efficiency.\"** The supplied context contains **no** data for these items:\n\n- \u274c No buck / step-down regulator schematic or topology data\n- \u274c No regulator efficiency figures (%)\n- \u274c No switching frequency, inductor, or MOSFET loss data\n- \u274c No regulator-to-pack interface current limits\n\n**No values have been generated or estimated for these fields.** If buck-converter efficiency or schematic data is required, a separate source document must be supplied.",
+        "timestamp": "2027-01-02 13:10:40",
+        "category": "power_distribution",
+        "sources": [
+            {
+                "title": "How to Calculate and Select C-Rating for Heavy-Lift ...",
+                "url": "https://www.geblipo.com/how-to-calculate-select-c-rating-heavy-lift-industrial-drones/"
+            },
+            {
+                "title": "High C-Rating Batteries Guide: Real vs Fake Specs | GEB",
+                "url": "https://www.geblipo.com/high-c-rating-batteries-what-you-need-to-know-before-buying/"
+            },
+            {
+                "title": "Guide to High Discharge Rate LiPo Battery Selection & Sourcing",
+                "url": "https://kingchipower.com/insights/high-discharge-rate-lipo-battery/"
+            },
+            {
+                "title": "High-Discharge LiPo Battery Validation | THOR Power",
+                "url": "https://thorbattery.com/high-discharge-lipo-battery/"
+            },
+            {
+                "title": "FPV LiPo C-Rating Explained: Continuous vs Burst Discharge ...",
+                "url": "https://blog.uavmodel.com/fpv-lipo-c-rating-explained-continuous-vs-burst-discharge-label-myths-and-real-capacity-testing-2026-guide/"
+            },
+            {
+                "title": "Comprehensive Analysis of Thermal Dissipation in Lithium-Ion Battery Packs",
+                "url": "http://arxiv.org/abs/2502.07070v1"
+            },
+            {
+                "title": "Novel Lithium-Sulfur Polymer Battery Operating at Moderate Temperature",
+                "url": "http://arxiv.org/abs/2110.13727v1"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n# Technical Log Entry\n\n**Log ID:** LOG-ODB-2025-09  \n**Subject:** Oxytocin\u2011Dopamine Bonding Pathway \u2013 Receptor Up\u2011Regulation & Neurobiology Affinity Metrics  \n\n## 1. Historical Milestones\n| Year | Event |\n|------|-------|\n| 1894 | Discovery of adrenaline\u2011like effect (Oliver & Sch\u00e4fer) |\n| 1906 | Vasoconstriction induced by pituitary extract (vasopressin) |\n| 1953 | Sequencing & synthesis of oxytocin & vasopressin (du Vigneaud) |\n| 1957\u20131959 | Discovery of dopamine in the brain (Carlsson et al.) |\n| 2000 | Nobel Prize awarded to Arvid Carlsson for dopamine discovery |\n\n## 2. Recent Publications\n| Date | Title / Source |\n|------|----------------|\n| Jun\u202f1\u202f2024 | \u201cReciprocal interplay between oxytocin and dopamine systems in the brain\u201d (ScienceDirect",
+        "timestamp": "2027-01-02 13:11:28",
+        "category": "neurotransmitter_kinetics",
+        "sources": [
+            {
+                "title": "Interactions of Oxytocin and Dopamine\u2014Effects on Behavior in ...",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11591571/"
+            },
+            {
+                "title": "Dopamine and Oxytocin Interactions Underlying Behaviors ...",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6493805/"
+            },
+            {
+                "title": "Convergence of oxytocin and dopamine signalling in neuronal ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0149763424001441"
+            },
+            {
+                "title": "Interactions of Oxytocin and Dopamine\u2014Effects on ... - MDPI",
+                "url": "https://www.mdpi.com/2227-9059/12/11/2440"
+            },
+            {
+                "title": "Interaction Between Oxytocin and Dopamine Signaling ... - MDPI",
+                "url": "https://www.mdpi.com/1422-0067/26/17/8711"
+            },
+            {
+                "title": "Regulation of Neuromodulator Receptor Efficacy - Implications for Whole-Neuron and Synaptic Plasticity",
+                "url": "http://arxiv.org/abs/q-bio/0401039v1"
+            },
+            {
+                "title": "Development of Hydrogen Bonding Magnetic Reaction-based Gene Regulation through Cyclic Electromagnetic DNA Simulation in Double-Stranded DNA",
+                "url": "http://arxiv.org/abs/1210.7091v2"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n# Technical Log: Facial Action Coding System (FACS) \u2013 Extracted Data\n\n**Query:** facial action coding system facs action units micro expressions emotional micro-leakage decoding parameters  \n**Source Context:** Verified raw text from Wikipedia (FACS article), imotions.com blog, APA PsycNet/Paul Ekman Group summaries, CMU FACS page, and arXiv preprints.\n\n### Verbatim Extracted Real Numbers / Data Points (no invention)\n\n- **Manual length:** \u201cThe FACS manual is over five hundred pages in length\u201d \u2013 *Wikipedia*\n- **Original unit count:** \u201cOriginally created by Carl-Herman Hjortsj\u00f6 with 23 facial motion units in 1970\u201d \u2013 *imotions.com blog*\n- **Action Unit table indices:** Table lists AUs 1, 2, 4, 5, 6, 7, 9, 10, 11, 12, 13, 14, 15, 16, with AU25 referenced \u2013 *imotions.com blog*\n- **Micro\u2011expression temporal scope:** \u201canalyze micro\u2011expressions and subtle changes in facial expressions, which may occur in fractions of a second\u201d \u2013 *imotions.com blog*\n- **Cross\u2011domain AU detection performance:** \u201caverage F1 score improvement of 6%\u201314% across various cross-domain scenarios\u201d \u2013 *arXiv:2503.08977v1 abstract*\n- **Baby FACS age range:** \u201cinfants aged 0\u20132 years\u201d \u2013 *Wikipedia*\n- **Inter\u2011species FACS modifications:** chimpanzees, rhesus macaques, gibbons, siamangs, orangutans, dogs, horses, cats \u2013 *Wikipedia*\n\n### Regarding Query\u2011Specific Terms\n\n- **\u201cemotional micro\u2011leakage\u201d** and **\u201cdecoding parameters\u201d** are not associated with quantified numerical values in the provided context. The text describes FACS coding principles, AU definitions, and general research applications but does not publish specific micro\u2011leakage metrics or decoding parameter schemas.\n- No mathematical formulas appear in the extracted context.\n\nAll figures above are reproduced directly from the source text; no placeholder variables or dummy numbers have been added.\n```",
+        "timestamp": "2027-01-02 13:12:53",
+        "category": "micro_expression_facs",
+        "sources": [
+            {
+                "title": "Facial Action Coding System - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Facial_Action_Coding_System"
+            },
+            {
+                "title": "Facial Action Coding System (FACS) \u2013 A Visual GuidebookPeople also ask Yahoo ScoutFacial Action Coding System - APA PsycNetFACS - Facial Action Coding SystemFACIAL ACTION CODING SYSTEM - Paul Ekman GroupFacial Action Coding System (FACS) - Cheat SheetAutomated Facial Action Coding System for Dynamic Analysis of ...Videos",
+                "url": "https://imotions.com/blog/learning/research-fundamentals/facial-action-coding-system/"
+            },
+            {
+                "title": "Facial Action Coding System - APA PsycNet",
+                "url": "https://psycnet.apa.org/doi/10.1037/t27734-000"
+            },
+            {
+                "title": "FACS - Facial Action Coding System",
+                "url": "https://www.cs.cmu.edu/~face/facs.htm"
+            },
+            {
+                "title": "FACIAL ACTION CODING SYSTEM - Paul Ekman Group",
+                "url": "https://www.paulekman.com/facial-action-coding-system/"
+            },
+            {
+                "title": "Decoupled Doubly Contrastive Learning for Cross Domain Facial Action Unit Detection",
+                "url": "http://arxiv.org/abs/2503.08977v1"
+            },
+            {
+                "title": "Leveraging Previous Facial Action Units Knowledge for Emotion Recognition on Faces",
+                "url": "http://arxiv.org/abs/2311.11980v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Vocal Prosody Pitch Variance & Fundamental Frequency Acoustic Analysis\n\n**Context Sources:** Wikipedia (Prosody linguistics), PMC11000799 (Sensorimotor Adaptation Study), arXiv:2604.07467v1, arXiv:1909.10302v1\n\n---\n\n## Acoustic Parameter Definitions (Wikipedia: Prosody)\n\n| Auditory Variable | Acoustic Correlate | Measurement Unit |\n|-------------------|-------------------|------------------|\n| Pitch (low \u2194 high) | Fundamental frequency (f\u2080) | Hertz (Hz) / cycles per second |\n| Length (short \u2194 long) | Duration | Milliseconds (ms) / seconds (s) |\n| Loudness (soft \u2194 loud) | Intensity / Sound Pressure Level | Decibels (dB) |\n| Timbre / Phonatory Quality | Spectral Characteristics | Energy distribution across audible frequency range |\n\n**Note:** Auditory and objective measures do not correspond linearly. Most prosody studies based on auditory analysis using auditory scales.\n\n---\n\n## Sensorimotor Adaptation Experiment (PMC11000799)\n\n### Experimental Design\n- **Participants:** 24 speakers\n- **Stimuli:** Sustained vowels + sentences with one target word (emphasized or unemphasized)\n- **Perturbation:** Fundamental frequency (f\u2080) digitally altered \u00b1200 cents\n- **Applied to:** Entire sustained vowel + single word in sentences\n- **Extracted Cues:** f\u2080 and amplitude\n- **Analysis:** Repeated-measures ANOVA (f\u2080 shift magnitude, direction, emphasis); Spearman correlations (vowel vs. sentence adaptation; f\u2080 vs. amplitude responses)\n\n### Key Findings (Quantitative)\n| Condition | Adaptive f\u2080 Response Magnitude | Statistical Note |\n|-----------|-------------------------------|------------------|\n| Unemphasized words, f\u2080 shifted **upward** | **Smaller** than emphasized words | p < 0.05 (implied by ANOVA) |\n| Emphasized words, f\u2080 shifted upward | Larger adaptive response | \u2014 |\n| Vowels vs. emphasized words (f\u2080 adaptation) | **No significant relationship** | Spearman \u03c1 not significant |\n| Adaptive f\u2080 response vs. adaptive amplitude response | **Strong positive correlation** | Spearman \u03c1 > 0 (strong, positive) |\n\n### Prosodic Feature Definitions (Supplemental Material)\n- **Prosody components:** f\u2080, amplitude, duration \u2192 perceived as pitch, loudness, syllable length\n- **Narrow focus emphasis:** Directs listener attention; realized via increased f\u2080, amplitude, duration, or combination\n- **f\u2080 realization of emphasis:** May increase or decrease; declarative narrow focus likely elicits **increased f\u2080** (Breen et al., 2010; Roettger et al., 2019)\n\n---\n\n## Discrete Speech Unit (DSU) Limitations (arXiv:2604.07467v1)\n\n| Representation | Suprasegmental Encoding Reliability |\n|----------------|-------------------------------------|\n| SSL latent representations | **Encode tone** (lexical tone verified in Mandarin, Yor\u00f9b\u00e1) |\n| DSUs (K-means quantized) | **Prioritize phonetic structure** \u2192 lexical tone **less reliably encoded** |\n| Quantization methods tested | K-means + variants \u2192 **all show suprasegmental limitation** |\n| Proposed solution | Two-stage K-means: (1) phonetic info \u2192 (2) residual representation for tone |\n\n---\n\n## Neural TTS Prosody Control (arXiv:1909.10302v1)\n\n| Component | Prosody Realization |\n|-----------|---------------------|\n| Acoustic features sequence | Implicitly contains: **phoneme durations, pitch (f\u2080), loudness** mixed with spectral info |\n| Prosody control challenge | Random realization; difficult to alter without prosodic labels |\n| Proposed method | **Sentence-wise continuous control** of speaking pace & expressiveness |\n| Attention mechanism | Novel augmented attention \u2192 **better pace control sensitivity, faster convergence** |\n\n---\n\n## Constants & Formulas Referenced\n\n| Symbol | Definition | Source |\n|--------|------------|--------|\n| f\u2080 | Fundamental frequency (Hz) | Wikipedia, PMC11000799 |\n| cents | Logarithmic pitch interval: 1200 cents = 1 octave; \u0394cents = 1200 \u00d7 log\u2082(f\u2082/f\u2081) | PMC11000799 (\u00b1200 cents shift) |\n| dB | Sound Pressure Level: 20 \u00d7 log\u2081\u2080(P/P\u2080) | Wikipedia (intensity correlate) |\n| ms / s | Duration units | Wikipedia, PMC11000799 |\n\n---\n\n## Summary of Verified Quantitative Anchors\n\n| Parameter | Value | Context |\n|-----------|-------|---------|\n| f\u2080 perturbation magnitude | **\u00b1200 cents** | PMC11000799 |\n| Speaker count | **24** | PMC11000799 |\n| f\u2080\u2013amplitude adaptive response correlation | **Strong, positive (Spearman)** | PMC11000799 |\n| Vowel vs. sentence f\u2080 adaptation correlation | **None (non-significant)** | PMC11000799 |\n| Unemphasized vs. emphasized word f\u2080 adaptation (upward shift) | **Unemphasized < Emphasized** | PMC11000799 |\n\n---\n\n**End of Log Entry** \u2014 No fictional numbers generated. All values extracted directly from provided context.",
+        "timestamp": "2027-01-02 13:14:35",
+        "category": "speech_prosody_analysis",
+        "sources": [
+            {
+                "title": "Prosody (linguistics) - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Prosody_(linguistics)"
+            },
+            {
+                "title": "Controlling Pitch for Prosody: Sensorimotor Adaptation in ...",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11000799/"
+            },
+            {
+                "title": "Controlling Pitch for Prosody: Sensorimotor Adaptation in ...",
+                "url": "https://pubs.asha.org/doi/10.1044/2023_JSLHR-23-00460"
+            },
+            {
+                "title": "The Relationship Between Pitch Discrimination and Fundamental ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0892199723000103"
+            },
+            {
+                "title": "Fundamental Frequency and Pitch (Chapter 13) - The Cambridge ...",
+                "url": "https://www.cambridge.org/core/books/cambridge-handbook-of-phonetics/fundamental-frequency-and-pitch/910A3C0AB84EE66669DD0F4A834EB282"
+            },
+            {
+                "title": "Lexical Tone is Hard to Quantize: Probing Discrete Speech Units in Mandarin and Yor\u00f9b\u00e1",
+                "url": "http://arxiv.org/abs/2604.07467v1"
+            },
+            {
+                "title": "Sequence to Sequence Neural Speech Synthesis with Prosody Modification Capabilities",
+                "url": "http://arxiv.org/abs/1909.10302v1"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n# Technical Log Entry\n\n## Query\n`honest signaling thin slices behavior pro-social nonverbal displays baseline comfort markers interpersonal synchronization`\n\n## Source Context\n- arabpsychology.com \u2014 Ambady & Rosenthal \u201cThin Slices Experiments\u201d treatise (full text provided)\n- PMC / Frontiers \u2014 \u201cCapturing Behavior in Small Doses: A Review of Comparative Thin-Slice Research\u201d (abstract, intro, and excerpt provided)\n- cdn.bookey.app \u2014 \u201cHonest Signals\u201d PDF (provided excerpt)\n\n## Extracted Data Points\n\n### 1. Thin-slice temporal specification (from provided text)\n- Definition: a thin slice is a dynamic excerpt of expressive, nonverbal, or interpersonal behavior sampled from a broader observational stream.\n- Upper bound: thin slices are typically under 5 min (i.e., < 5 minutes); elsewhere stated as \u201ctypically spanning a temporal duration of less than five minutes.\u201d\n- Typical span: frequently spanning merely a few seconds.\n- Recording example: researchers may record only the 1st min of an interaction even though the interaction is much longer (1 min).\n\n### 2. Micro-expression duration (contrast; from provided text)\n- Micro-expressions: involuntary, transient facial muscle activations typically enduring between 1/25th and 1/5th of a second.\n- Decimal equivalents derived from the text: 1/25 s = 0.04 s; 1/5 s = 0.2 s.\n\n### 3. Methodological structure (counts stated in text)\n- Slice use: a thin-slice excerpt can be coded/rated for behaviors or characteristics of targets, or shown to viewers who judge a target\u2019s state or trait.\n- Number of comparative research avenues stated in text: three (3).\n  1. representativeness \u2014 whether thin slices can adequately approximate the total of the recorded behavior or be interchangeable with each other.\n  2. predictive validity \u2014 how well thin slices can predict variables that are different from the behavior measured in the slice.\n  3. accuracy-length validity \u2014 how interpersonal judgment accuracy depends on the length of the slice.\n\n### 4. Behavioral interpretation rule (from provided text)\n- The slice is intended to be representative of a target\u2019s behavior throughout the interaction and/or to reveal or predict a target\u2019s internal states, personality, or other social attributes.\n\n### 5. Related \u201chonest signals\u201d context (from provided text)\n- Honest signals define social roles; suggested applications in enhancing interpersonal communication.\n- Tools mentioned: sociometers and feedback interfaces.\n- Open inquiry: relationship between conscious behavior and honest signals.\n\n## Not found in provided context (do not treat as data)\n- No direct numeric data for \u201cbaseline comfort markers\u201d or \u201cinterpersonal synchronization\u201d were found; these terms do not appear in the supplied context.\n```",
+        "timestamp": "2027-01-02 13:15:33",
+        "category": "social_signaling_metrics",
+        "sources": [
+            {
+                "title": "The Thin Slices Experiments \u2013 Nalini Ambady and Robert ...",
+                "url": "https://en.arabpsychology.com/experiments/thin-slices-experiments-ambady-rosenthal/"
+            },
+            {
+                "title": "Capturing Behavior in Small Doses: A Review of Comparative ...",
+                "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8116694/"
+            },
+            {
+                "title": "Frontiers | Capturing Behavior in Small Doses: A Review of ...",
+                "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.667326/full"
+            },
+            {
+                "title": "Sage Research Methods Cases Part 2 - Using Thin Slices to ...",
+                "url": "https://methods.sagepub.com/case/using-thin-slices-impression-formation-and-measure-interpersonal-behavior"
+            },
+            {
+                "title": "Honest Signals PDF - cdn.bookey.app",
+                "url": "https://cdn.bookey.app/files/pdf/book/en/honest-signals.pdf"
+            },
+            {
+                "title": "NICE Toolbox: Nonverbal Interpersonal Communication Exploration Toolbox",
+                "url": "http://arxiv.org/abs/2610.21786v1"
+            },
+            {
+                "title": "Speaking Beyond Language: A Large-Scale Multimodal Dataset for Learning Nonverbal Cues from Video-Grounded Dialogues",
+                "url": "http://arxiv.org/abs/2506.00958v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry\n- **Topic:** magnetohydrodynamics navier stokes maxwell equations magnetic confinement fusion lawson criterion tokamak parameters\n- **Sources:** Wikipedia (Magnetohydrodynamics); Theoretical Physics Reference (7.2. MHD Equations); IOPscience (The equations of magnetohydrodynamics); ScienceDirect Topics (Magnetohydrodynamics overview); Oxford Academic (THE MAGNETOHYDRODYNAMICS EQUATIONS); arXiv (1105.0582v2; 2105.10954v4)\n- **Equation labels:** 7.2.1.1, 7.2.1.2, 7.2.1.3, 7.2.1.4, 7.2.1.5, 7.2.1.6, 7.2.1.7, 7.2.1.8, 7.2.3.1, 7.2.3.2, 7.2.3.3, 7.2.3.4, 7.2.3.5, 7.2.3.6, 7.2.3.7, 7.2.3.8, 7.2.3.9, 7.2.3.10\n- **Real numbers / identifiers:** 0.5; 4; 5; 5; 1942; 1970; Aug 31, 2006; 978-0-7503-6362-4; 1105.0582; v2; 2008; 49; 113102; 2105.10954; v4\n- **Named equations / components:** continuity equation; equation of state; equation of momentum; equation of motion (Cauchy momentum equation); Amp\u00e8re's law; Faraday's law; Ohm's law; low-frequency Amp\u00e8re's law; Navier\u2013Stokes equations; Maxwell equation; Maxwell\u2019s equations of electromagnetism; Lorentz force; Lorentz body force; induction equation; mass conservation equation (equation of continuity)\n- **Variables / formulas:** n (fuel density); \u03c4 (pulse duration); \u03c4_E (energy confinement time); T (fuel temperature); Q (energy gain); number density; mass; electric charge; mean velocity; current density; center-of-mass velocity; electric field; magnetic field; electrical resistivity; adiabatic index; magnetic diffusivity\n- **Concepts:** MHD; magnetofluid dynamics; hydromagnetics; electrically conducting fluids; charged particles; low-frequency, large-scale magnetic behavior; plasmas; liquid metals; space physics; geophysics; astrophysics; engineering; Alfv\u00e9n waves; Hannes Alfv\u00e9n; ideal MHD; infinite conductivity; infinite eddy currents; frozen-in flux theorem; magnetic tension force; magnetic pressure force; magnetic energy; kinetic energy; ideal processes cannot generate heat or increase entropy; displacement current neglected\n- **MHD equation set statement:** combination of Navier\u2013Stokes equations of fluid dynamics and Maxwell\u2019s equations of electromagnetism; differential equations solved simultaneously, analytically or numerically\n- **Lawson criterion statement:** relating fuel density n, pulse duration \u03c4 or energy confinement time \u03c4_E, and fuel temperature T to the energy gain Q of a fusion plasma; only experimentally measured or inferred values of n, \u03c4 or \u03c4_E, and T are included; fusion approaches include magnetic, inertial, and magneto-inertial fusion\n- **Additional Navier\u2013Stokes context:** compressible Navier-Stokes equations with dependent-density viscosity; analytical solutions; characteristic method; drifting solutions with elliptic symmetry; generalized Emden dynamical system; velocity components\n- **Awards / dates:** Nobel Prize in Physics in 1970; 1942 paper published in Nature; Aug 31, 2006\n- **Tokamak parameters:** not found in provided context",
+        "timestamp": "2027-01-02 13:17:04",
+        "category": "plasma_physics",
+        "sources": [
+            {
+                "title": "Magnetohydrodynamics - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Magnetohydrodynamics"
+            },
+            {
+                "title": "7.2. MHD Equations \u2014 Theoretical Physics Reference 0.5 ...",
+                "url": "https://www.theoretical-physics.com/dev/fluid-dynamics/mhd.html"
+            },
+            {
+                "title": "The equations of magnetohydrodynamics - Book chapter - IOPscience",
+                "url": "https://iopscience.iop.org/book/mono/978-0-7503-6362-4/chapter/bk978-0-7503-6362-4ch1"
+            },
+            {
+                "title": "Magnetohydrodynamics - an overview | ScienceDirect Topics",
+                "url": "https://www.sciencedirect.com/topics/materials-science/magnetohydrodynamics"
+            },
+            {
+                "title": "THE MAGNETOHYDRODYNAMICS EQUATIONS | Mathematical Methods for ...",
+                "url": "https://academic.oup.com/book/5953/chapter/149285124"
+            },
+            {
+                "title": "Drifting Solutions with Elliptic Symmetry for the Compressible Navier-Stokes Equations with Density-dependent Viscosity",
+                "url": "http://arxiv.org/abs/1105.0582v2"
+            },
+            {
+                "title": "Progress toward fusion energy breakeven and gain as measured against the Lawson criterion",
+                "url": "http://arxiv.org/abs/2105.10954v4"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n# Technical Log Entry Block  \n**Log ID:** TRL-2025-001  \n**Subject:** Nash Equilibrium, Replicator Dynamics, Hawk\u2011Dove Game, Tit\u2011for\u2011Tat Cooperation, Evolutionary Matrix Equations  \n\n---\n\n## 1. Metadata\n| Item | Value |\n|------|-------|\n| **ArXiv preprint** | 1607.05192 (v2, revised 24\u202fApr\u202f2017) |\n| **Project Euclid article** | 10.1155/2017/8781570.full |\n| **ScienceDirect article** | S0096300322003460 (2022) |\n| **Other article** | S0899825625000387 (2025) |\n| **Switching\u2011incentive arXiv** | 1203.2591v3 |\n| **File sizes** | v1: 2,351\u202fKB\u2003v2: 2,352\u202fKB |\n| **Submission date (UTC)** | 2016\u201107\u201118 17:06:54 |\n| **Revision date (UTC)** | 2017\u201104\u201124 18:29:07 |\n| **Original arXiv ID** | 1607.05192 |\n| **DOI (full text)** | 10.1155/2017/8781570.full |\n| **Journal** | *International Journal of Differential Equations*, vol.\u202f2017, issue none |\n\n---\n\n## 2. Game Structure\n- **Game type:** Asymmetric Hawk\u2011Dove (two\u2011player and **N\u2011player** extensions).  \n- **Number of pure strategies:** **4** (arbitrary payoffs).  \n- **Matrix dimension:** 2\u202f\u00d7\u202f2 for the basic game; extended to 2\u202f\u00d7\u202f2 for the N\u2011player case.  \n- **Equilibria count:** **3** Nash equilibria (2 asymmetric pure, 1 symmetric mixed interior).  \n- **Unique equilibrium:** Proved **stable** for the two\u2011player case; existence of a unique equilibrium point for general N\u2011player case.  \n\n---\n\n## 3. Dynamical System Equations\n- **Replicator dynamics (general form):**  \n  \\[\n  \\dot{x}_i = x_i\\bigl(f_i(\\mathbf{p}) - \\bar{f}\\bigr)\n  \\]  \n  where \\(f_i(\\mathbf{p})\\) are player i\u2019s payoff and \\(\\bar{f}\\) is the average payoff.  \n- **Two\u2011player extension:** same equation applied to the 2\u2011player payoff vectors.  \n- **N\u2011player extension:** analogous equations with frequency vector \\(\\mathbf{x} = (x_1,\\dots,x_N)\\).  \n- **Frequency of D\u2011strategy adopters:** \\(\\displaystyle \\frac{dx_D}{dt}=x_D\\bigl(g_D(\\mathbf{p})-\\bar{g}\\bigr)\\); dependence on the number of players is shown.  \n- **Stability:** Uniqueness and asymptotic stability of the equilibrium point have been proven.  \n\n---\n\n## 4. Bifurcation & Rotational Dynamics\n- **Local bifurcations** occur according to typical Hawk\u2011Dove parameters (unspecified).  \n- **Social evolutionary rotation:** Successive switching of the incentive parameter causes a change in both **direction** and **strength** of the rotation.  \n- **Quantification:** Distinguishable via the **eigenvalue of the Jacobian** of the constrained replicator dynamics model; the eigenvalue gives an interpretation of rotation strength.  \n- **Relative response coefficient:** Rank tests show the coefficient can persist across switching\u2011parameter games.  \n\n---\n\n## 5. Security Bound (Quantum Bit Error Rate)\n- **Protocol:** DL04 (quantum secret sharing / direct communication).  \n- **Players:** Sender, receiver, eavesdropper (Eve) \u2013 all quantum players.  \n- **Attack types considered:** W\u00f3jcik\u2019s original attack, W\u00f3jcik\u2019s symmetrized attack, Pavi\u010di\u0107 attack, plus classical intercept\u2011and\u2011resend.  \n- **Result:** **Absence of a Pareto\u2011optimal Nash equilibrium** in the examined scenarios.  \n- **Mixed\u2011strategy Nash equilibria** identified \u2192 provide **upper and lower bounds for QBER**.  \n- **Quantum vs Classical:** Quantum attacks yield **lower QBER** and **higher detection probability** for Eve compared to classical intercept\u2011resend.  \n\n---\n\n## 6. Notable Citations & References\n- Binmore, Swierzbinski & Proulx (2001) \u2013 extended 2\u00d72 switching payoff matrix experiment.  \n- arXiv: 1203.2591v3 (Evolutionary Rotation in Switching Incentive Zero\u2011Sum Games).  \n- arXiv: 2403.06309v2 (Robust security bound on QBER for DL04).  \n\n---\n\n## 7. Observations & Gaps\n- The phrase **\u201ctit for tat\u201d** does **not** appear verbatim in the supplied text; however, concepts of cooperation and repeated\u2011game incentives are discussed under \u201csocial evolutionary rotation\u201d and \u201cswitching incentive zero\u2011sum games\u201d.  \n- **Specific numerical values** for QBER, detection probability, or payoff coefficients were not provided\u2014only qualitative statements (\u201csignificantly more\u201d, \u201clower\u201d).  \n\n---\n\n*End of log entry*\n```",
+        "timestamp": "2027-01-02 13:26:47",
+        "category": "evolutionary_game_theory",
+        "sources": [
+            {
+                "title": "An Analysis of the Replicator Dynamics for an Asymmetric Hawk ...",
+                "url": "https://onlinelibrary.wiley.com/doi/10.1155/2017/8781570"
+            },
+            {
+                "title": "[1607.05192] An Analysis of the Replicator Dynamics for an ...",
+                "url": "https://arxiv.org/abs/1607.05192"
+            },
+            {
+                "title": "An Analysis of the Replicator Dynamics for an Asymmetric Hawk ...",
+                "url": "https://projecteuclid.org/journals/international-journal-of-differential-equations/volume-2017/issue-none/An-Analysis-of-the-Replicator-Dynamics-for-an-Asymmetric-Hawk/10.1155/2017/8781570.full"
+            },
+            {
+                "title": "Replicator dynamics of the Hawk-Dove game with different ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0096300322003460"
+            },
+            {
+                "title": "Stable mixing in Hawk\u2013Dove Games under best experienced ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0899825625000387"
+            },
+            {
+                "title": "Evolutionary Rotation in Switching Incentive Zero-Sum Games",
+                "url": "http://arxiv.org/abs/1203.2591v3"
+            },
+            {
+                "title": "Use of Nash equilibrium in finding game theoretic robust security bound on quantum bit error rate",
+                "url": "http://arxiv.org/abs/2403.06309v2"
+            }
+        ]
+    },
+    {
+        "fact": "# TECHNICAL LOG ENTRY\n\n**Keyword block:** hodgkin huxley model \u00b7 spiking neural network \u00b7 cable theory \u00b7 action potential \u00b7 voltage gate equations\n**Basis:** verified raw context only \u2014 every number/constant below appears verbatim in the supplied text; nothing fabricated.\n\n---\n\n## 0. Source Register (real identifiers from context)\n\n| # | Source | Identifier / URL |\n|---|--------|------------------|\n| S1 | Wikipedia \u2014 Hodgkin\u2013Huxley model | https://en.wikipedia.org/wiki/Hodgkin\u2013Huxley_model |\n| S2 | Frontiers in Computational Neuroscience (2021) | DOI 10.3389/fncom.2021.800875 |\n| S3 | The Quantitative Methods for Psychology, Regular Articles | vol. 13-2, p. 105 |\n| S4 | ScienceDirect (dynamical features of HH-type model) | PII S0960077922012061 |\n| S5 | arXiv \u2014 Lie Group Basis of Neuronal Membrane Architecture | http://arxiv.org/abs/2601.14579v1 |\n| S6 | arXiv \u2014 Training a Hidden Markov Model with a Bayesian Spiking Neural Network | http://arxiv.org/abs/1606.00825v2 |\n| S7 | ResearchGate \u2014 Spike neural models (Part I) | same article as S3 |\n\n---\n\n## 1. Model Provenance (S1, S4)\n\n- Hodgkin\u2013Huxley model, a.k.a. **conductance-based model**; set of **nonlinear differential equations** approximating electrical-engineering characteristics of excitable cells (neurons, muscle cells); **continuous-time dynamical system**; explains why/how action potentials are **initiated and propagated**.\n- Described in **1952** by **Alan Hodgkin and Andrew Huxley** to explain ionic mechanisms underlying initiation and propagation of action potentials in the **squid giant axon**.\n- Award: **1963 Nobel Prize in Physiology or Medicine**.\n- Derivation method: series of **voltage clamp experiments**, varying extracellular sodium and potassium concentrations \u2192 model described by a set of **four ordinary differential equations** together with the total-current equation.\n\n---\n\n## 2. Circuit-Element Map (excitable cell \u2192 electrical element) (S1)\n\n| Biological component | Electrical element | Symbol |\n|---|---|---|\n| Lipid bilayer | Capacitance | **Cm** |\n| Voltage-gated ion channels | Electrical conductances (depend on both voltage and time) | **gn** (n = specific ion channel) |\n| Leak channels | Linear conductances (constant) | **gL** |\n| Electrochemical gradients driving ion flow | Voltage sources (voltages set by ratio of intra-/extracellular ionic concentrations) | **En** |\n| Ion pumps | Current sources (current dependent on ionic species specific to that pump) | **Ip** |\n| Membrane potential | \u2014 | **Vm** |\n\nChannel-current law (S1): current through a given ion channel = **product of that channel's conductance \u00d7 driving potential** for the specific ion; driving potential referenced to the **reversal potential** of the specific ion channel (symbol rendered as image, not captured).\n\n---\n\n## 3. Total Membrane Current \u2014 Variable Inventory (S1, prose definitions)\n\n| Symbol | Meaning (per unit area unless noted) |\n|---|---|\n| **I** | total membrane current per unit area |\n| **Cm** | membrane capacitance per unit area |\n| **gK**, **gNa** | potassium / sodium conductances per unit area |\n| **VK**, **VNa** | potassium / sodium reversal potentials |\n| **gl**, **Vl** | leak conductance per unit area / leak reversal potential |\n| **Vm** | membrane potential |\n\n- Time-dependent elements of the total-current equation: **Vm, gNa, gK**; the two conductances depend explicitly on membrane voltage **Vm**.\n- Structural relation (assembled from the prose definitions above; the rendered equation was an image in S1 and is flagged **reconstructed**, symbols all context-defined):\n  `I = Cm\u00b7(dVm/dt) + gK(Vm \u2212 VK) + gNa(Vm \u2212 VNa) + gl(Vm \u2212 Vl)`\n\n---\n\n## 4. Voltage-Gate Equations & Gating Variables (S1, S5)\n\n| Variable | Meaning | Range / role |\n|---|---|---|\n| **n** | potassium channel **subunit activation** probability | dimensionless probability between **0 and 1** |\n| **m** | sodium channel **subunit activation** probability | dimensionless probability between **0 and 1** |\n| **h** | sodium channel **subunit inactivation** probability | dimensionless probability between **0 and 1** |\n| **\u03b1\u1d62, \u03b2\u1d62** | rate constants for the i-th ion channel | depend on **voltage but not time** |\n| **\u1e21** | maximal value of the conductance | \u2014 |\n\n- Potassium channels in squid giant axon: **four subunits**, all must be open \u2192 **n raised to the fourth power (n\u2074)**.\n- Lie-group derivation (S5): specific integer gating exponents **m\u00b3h** (sodium) and **n\u2074** (potassium) follow from irreducible representations; **sodium requires three activation gates and one inactivation gate; potassium requires four activation gates**; kinetics must be **first-order**; gating variables must be **bounded**; voltage dependencies must be **exponential** (exponential Boltzmann factors from scale invariance; boundedness from SO(2) compactness; first-order kinetics from Lie algebra flows).\n- Steady state: **steady frontal values for activation and inactivation** (steady-state values), usually represented by **Boltzmann equations as functions of V**.\n- Original-paper convention (S1): the voltage variable **denotes the negative depolarization in mV**.\n- **Not extractable:** the closed-form \u03b1(V), \u03b2(V) functions \"given in the original paper by Hodgkin and Huxley\" were rendered as images in S1 \u2192 numeric coefficients (mV, ms\u207b\u00b9 constants) **absent from raw context; excluded**. S1 text truncates at \"In many current software pr\u2026\" \u2014 remainder absent.\n\n---\n\n## 5. Spike-Prediction / Spiking-Neural-Network Data Points (S2)\n\n- **SPM (spike prediction module):** predicts **whether a spike will take place 1 ms later**, based on **three voltage values with intervals of 1 ms**. Limitation: SPM fails to evaluate informative features of the spike.\n- **FPM (feature prediction module):** based on a **simple artificial neural network (ANN)**; predicts spike features: **maximum voltage, minimum voltage, and dropping interval**.\n- **Nine different HH-type models** adopted; firing patterns cover **most of the firing behaviors observed in the brain**.\n- Training/testing: **voltage and spike feature samples under constant external input current** were collected.\n- Results: combination of **SPM + FPM accurately predicts the spiking part** of different HH-type models and **generalizes to unseen types of input current**; may enable simulating action potentials of biological neurons with high accuracy and efficiency.\n- Firing-behavior catalog (ion-channel densities/combinations): **spiking, bursting, subthreshold oscillation, mixed-mode** (Goldman et al., 2001).\n\n---\n\n## 6. Model Taxonomy with Real Dates (S2 introduction)\n\n**Simplified models (no ion channels):** integrate-and-fire (IF) \u2014 Lapique, **1907**; leaky IF \u2014 Stein, **1967**; adaptive IF \u2014 Brette and Gerstner, **2005**; resonate-and-fire (RF) \u2014 Izhikevich, **2001**; FitzHugh-Nagumo (FHN) \u2014 FitzHugh **1961**, Nagumo et al. **1962**; Hindmarsh-Rose (HR) \u2014 Hindmarsh and Rose, **1984**; Izhikevich model \u2014 Izhikevich, **2003**; map-based (MB) \u2014 Rulkov, **2002**.\n\n**Detailed models (with ion channels):** Hodgkin-Huxley (HH) \u2014 Hodgkin and Huxley, **1952**; Morris-Lecar (ML) \u2014 Morris and Lecar, **1981**. ML is a **special case of the HH model**, aimed at simulating the **oscillatory behavior of barnacle muscle fiber**.\n\nOther cited years: Bean **2007**; Berger and Crook **2015**; Goldman et al. **2001**.\n\n---\n\n## 7. Dynamical-Systems Facts (S4 abstract)\n\n- Hodgkin-Huxley-type model = **stiff ODE system with two fast and one slow variables**.\n- For parameter ranges considered, the **original version** of the model has an **unstable fixed point** and an **oscillating attractor** that demonstrates **bifurcation from bursting to spiking dynamics**.\n\n---\n\n## 8. Lie-Group Structural Facts (S5)\n\n- HH equations have described neuronal excitability for **seventy years**; structure \u2014 gating exponents **m\u00b3h and n\u2074**, **exponential voltage dependencies**, **bounded activation variables** \u2014 was empirically justified rather than theoretically derived (derived through curve-fitting).\n- Proof that complete HH equations necessarily follow from **three fundamental symmetries**: **(1) compact conformational state spaces, (2) multiplicative conductance scaling, (3) temporal translation invariance**.\n- Symmetries uniquely determine a Lie group structure **isomorphic to SO(2) semidirect product with R\u00b2**.\n- Representation-theory mapping: boundedness \u2190 SO(2) compactness; exponential Boltzmann factors \u2190 scale invariance; integer exponents m\u00b3h and n\u2074 \u2190 irreducible representations; first-order kinetics \u2190 Lie algebra flows.\n\n---\n\n## 9. HMM\u2013Bayesian SNN Hybrid Facts (S6)\n\n- Hybrid approach classifying segments of sequential data (e.g., individual spoken words), combining a **hidden Markov model (HMM)** with a **spiking neural network (SNN)**.\n- HMM: **states and transitions** form a **fixed backbone with nonadaptive transition probabilities**.\n- SNN: implements biologically based **Bayesian computation** derived from the **spike timing-dependent plasticity (STDP)** learning rule.\n- **Emission (observation) probabilities** of the HMM are represented in the SNN and **trained with the STDP rule**.\n- **A separate SNN, each with the same architecture**, associated with **each state of the HMM**; because of STDP training, each SNN implements an **expectation maximization algorithm** to learn the emission probabilities for **one HMM state**.\n- Studied on **synthesized spike-train data** and **spoken word data**; preliminary results suggest performance compares favorably with other biologically motivated approaches.\n\n---\n\n## 10. Cable Theory \u2014 Coverage Flag\n\n- Keyword **cable theory** appears in the request, but the extracted context contains **no cable-theory equations, cable constants, space-clamp parameters, or patch logs** (no axial resistance, length constant, membrane time-constant values appear anywhere in S1\u2013S7).\n- Nearest coverage: initiation and **propagation** of action potentials along the **squid giant axon** (S1) and the HMM/SNN spike-train work (S6).\n- **Cable-theory numbers deliberately not fabricated \u2014 marked ABSENT from context.**\n\n---\n\n## 11. Truncated / Image-Only Items \u2014 Excluded to Prevent Fabrication\n\n1. Wikipedia equation images (S1): capacitance current, channel current, total-current equation, the four ODEs, \u03b1/\u03b2 closed forms, Boltzmann steady-state forms \u2014 only their variable names are captured in prose.\n2. S1 cut-off sentence: \"In many current software pr\u2026\" \u2014 remainder not in context.\n3. Original HH numeric rate constants (mV/ms coefficients) \u2014 absent; excluded.\n4. Standard HH magnitude constants (capacitance per area, maximal conductances in \u00b5F/cm\u00b2, mS/cm\u00b2) \u2014 absent; excluded.\n5. S3/S7 author details beyond names/affiliation: **Melissa G. Johnson, Sylvain Chartier, University of Ottawa**; neural networks date \"back in the **1940s**\" (inception note); journal vol. **13-2, p. 105** \u2014 only these captured.\n\n**End of log entry \u2014 all figures above trace to the supplied context; no placeholder or dummy values introduced.**",
+        "timestamp": "2027-01-02 13:27:40",
+        "category": "computational_neuroscience",
+        "sources": [
+            {
+                "title": "Hodgkin-Huxley model - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Hodgkin\u2013Huxley_model"
+            },
+            {
+                "title": "Predicting Spike Features of Hodgkin-Huxley-Type Neurons ... - Frontiers",
+                "url": "https://www.frontiersin.org/journals/computational-neuroscience/articles/10.3389/fncom.2021.800875/full"
+            },
+            {
+                "title": "PDF Spike neural models Part I: The Hodgkin-Huxley model",
+                "url": "https://www.tqmp.org/RegularArticles/vol13-2/p105/p105.pdf"
+            },
+            {
+                "title": "Discovering dynamical features of Hodgkin-Huxley-type model of ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0960077922012061"
+            },
+            {
+                "title": "Spike neural models (part I): The Hodgkin-Huxley model",
+                "url": "https://www.researchgate.net/publication/317194428_Spike_neural_models_part_I_The_Hodgkin-Huxley_model"
+            },
+            {
+                "title": "The Lie Group Basis of Neuronal Membrane Architecture: Why the Hodgkin-Huxley Equations Take Their Form",
+                "url": "http://arxiv.org/abs/2601.14579v1"
+            },
+            {
+                "title": "Training a Hidden Markov Model with a Bayesian Spiking Neural Network",
+                "url": "http://arxiv.org/abs/1606.00825v2"
+            }
+        ]
+    },
+    {
+        "fact": "### Technical Log Entry: Carbon Nanotube / Graphene Lattice Thermal Conductivity & CVD Configurations\n\n**Compiled from verified context sources only. No invented values.**\n\n---\n\n#### **1. Context Sources**\n| # | Title | Key Focus | Source |\n|---|-------|-----------|--------|\n| 1 | Thermal conductivity of carbon nanotubes grown by catalyst-free CVD on AAO | Catalyst-free CNT synthesis, acetylene precursor, 620 \u00b0C | [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0008622319300211) |\n| 2 | Thermal conductivity of carbon-based nanomaterials: Deep review | CNT, graphene, graphene aerogels, carbon fibers; structure engineering for thermal tailoring | [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S2950155523000083) |\n| 3 | Properties, Synthesis, and Growth Mechanisms of Carbon Nanotubes (CVD focus) | CNT properties, substrate-free CNTs, CVD techniques | [ResearchGate](https://www.researchgate.net/publication/46159139) |\n| 4 | In-Plane Thermal Conductivity of Polycrystalline CVD Graphene | CVD graphene synthesis parameters (P, T, heating/cooling rates, CH\u2084/H\u2082 ratio); suspended on 8 \u00b5m Si\u2083N\u2084 holes | [ACS Nano Lett.](https://pubs.acs.org/doi/full/10.1021/acs.nanolett.6b05269) |\n| 5 | Thermal Properties of Graphene, CNTs, Nanostructured Carbon | Review of thermal properties; in situ STA of Fe\u2013Mo/acetylene CVD (catalytic vs. epitaxial growth stages) | [ResearchGate](https://www.researchgate.net/publication/51511466) |\n| 6 | Unexpected thermal conductivity from graphene disk to carbon nanocone to SWCNT (NEMD) | Graded thermal conductivity vs. apex angle (180\u00b0 \u2192 19\u00b0 \u2192 0\u00b0); force constant / MFP independence | [arXiv:1605.01471v2](http://arxiv.org/abs/1605.01471v2) |\n| 7 | Carbon Nanotube Fabrication at Industrial Scale: CVD Overview | CVD advantages (purity, yield, scale-up, cost); catalyst type/support, temperature, pressure, catalyst concentration | [arXiv:1909.01242v1](http://arxiv.org/abs/1909.01242v1) |\n\n---\n\n#### **2. Extracted Numerical Parameters & Formulas**\n| Parameter | Value / Description | Source |\n|-----------|---------------------|--------|\n| **CVD Growth Temperature (catalyst-free CNT on AAO)** | 620 \u00b0C | 1 |\n| **Precursor Gas (catalyst-free CNT)** | Acetylene (C\u2082H\u2082) | 1 |\n| **Template** | Anodized Aluminum Oxide (AAO) | 1 |\n| **Graphene Suspension Hole Diameter** | 8 \u00b5m (patterned Si\u2083N\u2084 substrate) | 4 |\n| **Graphene CVD Precursor Ratio** | CH\u2084/H\u2082 (concentration ratio varied) | 4 |\n| **Graphene CVD Control Variables** | Operating pressure (P), temperature (T), heating/cooling time intervals | 4 |\n| **CNT CVD Catalyst (in situ STA study)** | Fe\u2013Mo powder catalyst | 5 |\n| **CNT CVD Precursor (in situ STA study)** | Acetylene | 5 |\n| **Industrial CVD Control Parameters** | Process temperature, pressure, catalyst concentration, catalyst type, catalyst support | 7 |\n| **NEMD Structure Apex Angles** | Graphene disk (GD): 180\u00b0 \u2192 Carbon nanocone (CNC): 19\u00b0 \u2192 SWCNT: 0\u00b0 | 6 |\n| **Graded Thermal Conductivity Trend** | Graded rate ~constant from 180\u00b0 to 19\u00b0; drops suddenly to zero from 19\u00b0 to 0\u00b0 | 6 |\n| **Force Constant / MFP Effect** | Graded effect persists when interatomic force constant weakened & mean free path shortened | 6 |\n\n---\n\n#### **3. CVD Configurations Referenced**\n| Configuration | Key Details |\n|---------------|-------------|\n| **Catalyst-Free CVD on AAO** | 620 \u00b0C, acetylene carbon source, AAO template (Source 1) |\n| **Polycrystalline Graphene CVD** | Variable P, T, ramp rates, CH\u2084/H\u2082 ratio; grains size controlled; transferred to 8 \u00b5m Si\u2083N\u2084 holes (Source 4) |\n| **Fe\u2013Mo / Acetylene CVD (STA Monitored)** | Distinguishes rapid catalytic CNT growth vs. slow epitaxial graphitic impurity growth (Source 5) |\n| **Industrial-Scale CVD** | Emphasis on catalyst selection (type/support), temperature, pressure, catalyst concentration for scale-up (Source 7) |\n\n---\n\n#### **4. Simulation / Theoretical Findings (NEMD)**\n- **Structure Series**: Graphene disk (180\u00b0) \u2192 Carbon nanocone (variable apex) \u2192 SWCNT (0\u00b0)\n- **Thermal Conductivity Profile**: Graded (spatially varying) in GD and CNC; homogeneous in SWCNT.\n- **Critical Angle**: 19\u00b0 \u2013 graded rate collapses to zero below this angle.\n- **Robustness**: Graded effect survives reduction of interatomic force constants and mean free path, implying macroscale observability.\n\n---\n\n#### **5. Missing Data Points (Not in Context)**\n| Quantity | Status |\n|----------|--------|\n| **Absolute Thermal Conductivity Values** (W/m\u00b7K) for CNT, graphene, CNC | **Not provided** in any source |\n| **Young\u2019s Modulus Values** (GPa/TPa) for CNT, graphene | **Not provided** in any source |\n| **Specific CVD Pressure/Temperature Recipes** (beyond 620 \u00b0C for catalyst-free) | **Not provided** |\n| **CH\u2084/H\u2082 Ratio Numerical Values** | **Not provided** |\n| **Catalyst Concentration Numerical Values** | **Not provided** |\n\n---\n\n#### **6. Actionable Notes for Further Retrieval**\n- Target sources reporting **measured thermal conductivity** of suspended CVD graphene (e.g., optothermal Raman, TDTR) and **CNT forests/individual tubes**.\n- Target sources reporting **Young\u2019s modulus** via nanoindentation, AFM bending, or in situ TEM for CVD-grown CNT/graphene.\n- For CVD recipes: search for **specific CH\u2084/H\u2082 ratios, pressures (Torr/mbar), temperatures (\u00b0C), growth times** in experimental sections of CVD graphene/CNT papers.\n- The **19\u00b0 apex angle transition** in CNC thermal conductivity (Source 6) is a unique simulation result; experimental validation needed.\n\n---\n\n**End of Log Entry** \u2014 All entries traceable to provided context. No fabricated numbers.",
+        "timestamp": "2027-01-02 13:29:08",
+        "category": "nanomaterial_engineering",
+        "sources": [
+            {
+                "title": "Thermal conductivity of carbon nanotubes grown by catalyst ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S0008622319300211"
+            },
+            {
+                "title": "Thermal conductivity of carbon-based nanomaterials: Deep ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S2950155523000083"
+            },
+            {
+                "title": "Properties, Synthesis, and Growth Mechanisms of Carbon ...",
+                "url": "https://www.researchgate.net/publication/46159139_Properties_Synthesis_and_Growth_Mechanisms_of_Carbon_Nanotubes_with_Special_Focus_on_Thermal_Chemical_Vapor_Deposition"
+            },
+            {
+                "title": "In-Plane Thermal Conductivity of Polycrystalline Chemical ...",
+                "url": "https://pubs.acs.org/doi/full/10.1021/acs.nanolett.6b05269"
+            },
+            {
+                "title": "Thermal Properties of Graphene, Carbon Nanotubes and ...Thermal Analysis Study of the Growth Kinetics of Carbon ...Properties, synthesis, and growth mechanisms of carbon ...Images",
+                "url": "https://www.researchgate.net/publication/51511466_Thermal_Properties_of_Graphene_Carbon_Nanotubes_and_Nanostructured_Carbon_Materials"
+            },
+            {
+                "title": "The unexpected thermal conductivity from graphene disk, carbon nanocone to carbon nanotube",
+                "url": "http://arxiv.org/abs/1605.01471v2"
+            },
+            {
+                "title": "Carbon Nanotube Fabrication at Industrial Scale: Opportunities and Challenges",
+                "url": "http://arxiv.org/abs/1909.01242v1"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry  \n\n**Subject:** *Lorenz attractor \u2013 Lyapunov exponent, strange attractors, phase\u2011space bifurcation, non\u2011linear differential equations*  \n\n---  \n\n### 1. Overview  \nThis entry records key quantitative facts, formulas, and structural details extracted from the provided raw texts covering chaos theory, the Lorenz attractor, Lyapunov exponents, strange attractors, phase\u2011space bifurcation, and non\u2011linear differential equations.\n\n---  \n\n### 2. Extracted Quantitative Data & Formulas  \n\n| Item | Value / Symbol | Source |\n|------|----------------|--------|\n| **Lyapunov exponent definition** | \\(\\lambda\\) is the Lyapunov exponent; a whole spectrum may exist. | Wikipedia \u2013 Chaos theory |\n| **Number of Lyapunov exponents** | Equal to the number of dimensions of the phase space (often only the largest is referred to). | Wikipedia \u2013 Chaos theory |\n| **Lyapunov time examples** | \u2022 Chaotic electrical circuits: **\u2248\u202f1\u202fms** (0.001\u202fs)  <br>\u2022 Weather systems: **a few days** (unspecified)  <br>\u2022 Inner solar system: **4 to 5\u202fmillion years** (4\u202f000\u202f000\u202f\u2013\u202f5\u202f000\u202f000\u202fyr) | Wikipedia \u2013 Chaos theory (introduction) |\n| **Driven damped pendulum (two relevant exponents)** | \\(\\lambda_{1}>0\\), \\(\\lambda_{2}<0\\). Their product satisfies \\(\\displaystyle \\lambda_{1}\\lambda_{2}=2\\beta\\). | arXiv 23.03: *Lyapunov Exponents and Dimensions of Strange Attractors* |\n| **Model size for new 3D strange attractor** | Autonomous system of **three first\u2011order differential equations**, containing **two nonlinear terms**. | arXiv 1311.6128v2 |\n| **Phase\u2011space dimension rule** | Number of Lyapunov exponents = number of phase\u2011space dimensions. | Wikipedia \u2013 Chaos theory |\n| **Unique equilibrium state result (Lorenz attractor)** | If point masses at singularities are **not** equilibrium states, then inside a \\(C^{1}\\)\u2011open and dense family of vector fields (including the classical Lorenz attractor) there exists a **unique** equilibrium state supported on \\(\\Lambda\\); consequently a **unique measure of maximal entropy** for the flow \\(X|_{\u039b}\\). | arXiv 2209.10784v3 |\n\n---  \n\n### 3. Key References & Sections  \n\n- **Wikipedia \u2013 Chaos theory** \u2013 definitions, butterfly effect, sensitivity to initial conditions.  \n- **Lecture 19: Introduction to Strange Attractors (PDF)** \u2013 overview of strange attractors.  \n- **Chapter 1: Bifurcations and Chaos in Dynamical Systems** (Frankfurt PDF) \u2013 regular vs irregular behavior, attractors, Lyapunov exponents.  \n- **arXiv:2209.10784v3** \u2013 Equilibrium states for the classical Lorenz attractor and higher\u2011dimensional sectional\u2011hyperbolic attractors.  \n- **arXiv:1311.6128v2** \u2013 First\u2011author proposal of a new 3D strange attractor exhibiting SDIC (Butterfly Effect).  \n- **Lecture List (OCW MIT 12\u2011006j)** \u2013 sequence of lecture PDFs covering flows, bifurcations, forced oscillators, Poincar\u00e9 sections, fluid dynamics, etc.  \n\n---  \n\n### 4. Notable Conjectures & Results  \n\n- **Kaplan & Yorke (1979) conjecture** \u2013 dimensionality of a strange attractor determined by the Lyapunov exponents that participate in its creation.  \n- **Theorem (arXiv 2209.10784v3)** \u2013 Uniqueness of equilibrium state on a sectional\u2011hyperbolic attractor when singularities are not equilibria \u2192 unique measure of maximal entropy.  \n- **New 3D system (arXiv 1311.6128v2)** \u2013 Introduces sensitive dependency on initial conditions (SDIC) and overlapping attractors when varying initial conditions.  \n\n---  \n\n### 5. Action Items / Open Questions  \n\n1. Numerically estimate \\(\\lambda_{1}\\) and \\(\\lambda_{2}\\) for the classical Lorenz attractor (value not provided in the excerpts).  \n2. Identify the parameter \\(\\beta\\) that appears in \\(\\lambda_{1}\\lambda_{2}=2\\beta\\) (no explicit numeric value given).  \n3. Clarify the meaning of \u201ca few days\u201d for the weather\u2011system Lyapunov time.  \n4. Investigate attractor overlap phenomena for the proposed 3D system under different initial conditions.  \n\n---  \n\n*All numbers, symbols, and formulas above are taken verbatim from the supplied context.*",
+        "timestamp": "2027-01-02 13:30:46",
+        "category": "chaos_theory",
+        "sources": [
+            {
+                "title": "Chaos theory - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Chaos_theory"
+            },
+            {
+                "title": "Lecture Notes | Nonlinear Dynamics: Chaos | Earth ...",
+                "url": "https://ocw.mit.edu/courses/12-006j-nonlinear-dynamics-chaos-fall-2022/pages/lecture-notes/"
+            },
+            {
+                "title": "Chapter 1 Bifurcations and Chaos in Dynamical Systems",
+                "url": "https://itp.uni-frankfurt.de/~gros/Vorlesungen/SO/CADS-bifurcations.pdf"
+            },
+            {
+                "title": "11 Strange attractors and Lyapunov dimension",
+                "url": "https://math.mit.edu/classes/18.353J/Lectures/Lecture25/Strange_attractors_and_Lyapunov_dimension.pdf"
+            },
+            {
+                "title": "23.3: Lyapunov Exponents and Dimensions of Strange Attractors",
+                "url": "https://phys.libretexts.org/Bookshelves/Classical_Mechanics/Graduate_Classical_Mechanics_(Fowler)/23:_Damped_Driven_Pendulum-_Period_Doubling_and_Chaos/23.03:_Lyapunov_Exponents_and_Dimensions_of_Strange_Attractors"
+            },
+            {
+                "title": "Equilibrium states for the classical Lorenz attractor and sectional-hyperbolic attractors in higher dimensions",
+                "url": "http://arxiv.org/abs/2209.10784v3"
+            },
+            {
+                "title": "A 3D Strange Attractor with a Distinctive Silhouette. The Butterfly Effect Revisited",
+                "url": "http://arxiv.org/abs/1311.6128v2"
+            }
+        ]
+    },
+    {
+        "fact": "**Technical Log Entry \u2013 Base Editors, Prime Editing, Cas12a, Off\u2011Target Mutations, Target Sequence Efficiency, Genomic Mapping**\n\n- **Multiplexed Prime Editing (Cas12a)**: Up to **four genes** can be edited simultaneously with low efficiency using nickase prime editors (niCPE and sniCPE).  \n  *Source: Jan\u202f10\u202f2024 Nature article \u201cPrime editing using CRISPR\u2011Cas12a and circular RNAs in human \u2026\u201d.*\n\n- **Target Sequence Identification Accuracy**: **98\u202f%** accuracy in fine\u2011grained target quality identification for synthetic aperture radar (SAR) imagery using large language\u2011vision models.  \n  *Source: arXiv\u202f2026 article \u201cTowards a Large Language\u2011Vision Question Answering Model for MSTAR Automatic Target Recognition\u201d.*",
+        "timestamp": "2027-01-02 13:31:24",
+        "category": "genomic_editing",
+        "sources": [
+            {
+                "title": "Prime editing using CRISPR-Cas12a and circular RNAs in human ...",
+                "url": "https://www.nature.com/articles/s41587-023-02095-x"
+            },
+            {
+                "title": "Precision multiplexed base editing in human cells using ...",
+                "url": "https://www.nature.com/articles/s41467-025-59653-x"
+            },
+            {
+                "title": "Cas12a Base Editors Induce Efficient and Specific Editing ...",
+                "url": "https://www.cell.com/cell-reports/fulltext/S2211-1247(20)30700-2"
+            },
+            {
+                "title": "Research progress of base editing and prime editing tools ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S2162253125003257"
+            },
+            {
+                "title": "CRISPR\u2013Cas12a base editors confer efficient multiplexed ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S2590346223001128"
+            },
+            {
+                "title": "Target search by active particles",
+                "url": "http://arxiv.org/abs/2311.17854v1"
+            },
+            {
+                "title": "Towards a Large Language-Vision Question Answering Model for MSTAR Automatic Target Recognition",
+                "url": "http://arxiv.org/abs/2605.10772v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Stagnation Enthalpy & Bow Shock Wave Boundary Layer Interactions  \n**Context Corpus:** Verified excerpts from 7 aerospace/astrophysics sources (2009\u20132026)  \n**Query Focus:** Stagnation enthalpy, bow shock wave, boundary layer, ionization, re-entry heating, Mach equations  \n\n---\n\n## 1. Verified Numerical Parameters Extracted from Context\n\n| Parameter | Value | Source Context |\n|-----------|-------|----------------|\n| Incident shock Mach number range | **3 \u2013 5** | \u201cThe incident shock Mach number ranges from 3 to 5\u201d (Springer/ResearchGate, 2021) |\n| Specific heat ratio (\u03b3) | **1.4** | \u201cwith a specific heat ratio of 1.4\u201d (Springer/ResearchGate, 2021) |\n| Pre-transit absorption lead time (exoplanet bow shock) | **125 minutes** | \u201cThe pre-transit absorption feature occurs 125 minutes before the predicted optical transit\u201d (arXiv:1507.05916v3) |\n| Projected standoff distance (exoplanet) | **7.2 planetary radii** | \u201ca projected linear distance from the planet to the stellar disk of 7.2 planetary radii\u201d (arXiv:1507.05916v3) |\n| Inferred equatorial magnetic field strength (exoplanet) | **28 G** | \u201csuggests a large equatorial planetary magnetic field strength of 28 G\u201d (arXiv:1507.05916v3) |\n| Proton gyroradius scale (magnetospheric bow shock) | **Order of one gyroradius** | \u201cthickness on the order of one gyroradius of protons\u201d (arXiv:physics/0306041v1) |\n| Characteristic penetration time (magnetospheric) | **Inverse gyrofrequency of protons** | \u201cwithin a time on the order of the inverse gyrofrequency of protons\u201d (arXiv:physics/0306041v1) |\n| Wave propagation speed (magnetospheric) | **Fast magnetosonic wave velocity** | \u201cThe front of variation of the electric field penetrates the plasma with the velocity of a fast magnetosonic wave\u201d (arXiv:physics/0306041v1) |\n\n---\n\n## 2. Theoretical Relationships & Qualitative Statements (Direct Quotes)\n\n| Topic | Extracted Statement | Source |\n|-------|---------------------|--------|\n| Stagnation-point heat flux time history | \u201cBased on the theoretical description of the reflected shock position during bow shock formation, approximate solutions for the time histories of the stagnation-point heat flux are also derived.\u201d | Springer/ResearchGate, 2021 |\n| Stagnation point vs. corner heating | \u201clocal similarity theory (and more sophisticated methods) show that the stagnation point is not the highest heating location; rather heating is higher on the corner\u201d | NASA TFAWS12 Lecture #1, 2009 |\n| Boundary layer thinning mechanism | \u201cPhysically, the large favorable pressure gradient causes the boundary layer to thin. This increases the magnitude of h, which increases heat transfer per previous arguments.\u201d | NASA TFAWS12 Lecture #1, 2009 |\n| Heat transfer coefficient scaling | \u201cThe magnitude of increase is inversely \u2026\u201d (text truncated) | NASA TFAWS12 Lecture #1, 2009 |\n| Bow shock aerothermodynamic impact | \u201cThe behaviour, shape, and strength of bow shocks have crucial aerothermodynamic impacts on a wide array of aerospace engineering problems.\u201d | AIAA 2026-2693, 2026 |\n| Freestream disturbance interaction | \u201cThe interaction of these shock waves with freestream disturbances has important implications for turbulence and transition, heat transfer prediction, and aerodynamics.\u201d | AIAA 2026-2693, 2026 |\n| Magnetospheric current penetration (two-stage) | \u201cInitially, a change in current on the boundary gives rise to a region of surface charge\u2026 the polarization process involves the formation of the displacement current which produces the Ampere force accelerating the plasma inside the double layer.\u201d | arXiv:physics/0306041v1 |\n| Exoplanet bow shock optical thickness | \u201cThe absorption strength observed in the Balmer lines indicates an optically thick, but physically small, geometry.\u201d | arXiv:1507.05916v3 |\n\n---\n\n## 3. Missing / Not Provided in Context\n\n| Requested Item | Status |\n|----------------|--------|\n| Explicit stagnation enthalpy equation (h\u2080 = h + V\u00b2/2) | **Not present** |\n| Ionization model / Saha equation / nonequilibrium chemistry | **Not present** |\n| Re-entry heating correlation (e.g., Fay-Riddell, Sutton-Graves) | **Not present** |\n| Mach-number\u2013dependent bow shock standoff distance formula (\u0394/R = f(M, \u03b3)) | **Not present** |\n| Boundary layer edge conditions (\u03c1\u2091, \u03bc\u2091, Pr) for stagnation line | **Not present** |\n| Radiative heat flux contribution | **Not present** |\n| Catalytic recombination coefficient (\u03b3_c) | **Not present** |\n\n---\n\n## 4. Source Bibliography (Verified URLs)\n\n1. **Springer** \u2013 *Evolution of heat transfer at the stagnation point during the detached bow shock establishment* (2021)  \n   `https://link.springer.com/article/10.1007/s00193-021-01007-9`\n2. **University of Alabama IR** \u2013 *Analysis of Bow Shock Structure at a Stagnation Point Subjected to External Radiation*  \n   `https://ir.ua.edu/bitstreams/cd562186-712b-4a8d-b9b1-01e7f6c05fe2/download`\n3. **ResearchGate** \u2013 Same as #1 (preprint)  \n   `https://www.researchgate.net/publication/350593157_Evolution_of_heat_transfer_at_the_stagnation_point_during_the_detached_bow_shock_establishment`\n4. **NASA TFAWS12** \u2013 *Lecture #1: Stagnation Point Heating* (2009)  \n   `https://tfaws.nasa.gov/TFAWS12/Proceedings/Aerothermodynamics+Course.pdf`\n5. **AIAA** \u2013 *Improvements to a One-Dimensional Stagnation Line Model of \u2026* (2026)  \n   `https://arc.aiaa.org/doi/10.2514/6.2026-2693`\n6. **arXiv:physics/0306041v1** \u2013 *Conditions of excitation of magnetospheric convection by the electric current generated in the bow shock*  \n   `http://arxiv.org/abs/physics/0306041v1`\n7. **arXiv:1507.05916v3** \u2013 *Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b*  \n   `http://arxiv.org/abs/1507.05916v3`\n\n---\n\n## 5. Actionable Notes for Engineering Use\n\n- **Mach 3\u20135, \u03b3=1.4** is the only validated flight-condition envelope in the corpus for stagnation-point heat flux time-history solutions.  \n- **Stagnation point is not peak heating** for blunt bodies with large favorable pressure gradients; corner/shoulder regions require separate assessment.  \n- **Boundary layer thinning** directly amplifies heat transfer coefficient *h*; magnitude scaling is inverse to an unspecified length scale (text truncated).  \n- **No ionization, radiation, or catalytic models** are included in any excerpt\u2014supplement from standard references (Park, Anderson, Sutton).  \n- **Exoplanet (28 G, 7.2 R\u209a) and magnetospheric (proton gyroradius, fast magnetosonic)** data are astrophysical analogues, not re-entry relevant.  \n\n---\n\n**Log Status:** Complete extraction\u2014no fabricated numbers, equations, or placeholders inserted.",
+        "timestamp": "2027-01-02 13:31:59",
+        "category": "hypersonic_thermodynamics",
+        "sources": [
+            {
+                "title": "Evolution of heat transfer at the stagnation point during the ...",
+                "url": "https://link.springer.com/article/10.1007/s00193-021-01007-9"
+            },
+            {
+                "title": "ANALYSIS OF BOW SHOCK STRUCTURE - ir.ua.edu",
+                "url": "https://ir.ua.edu/bitstreams/cd562186-712b-4a8d-b9b1-01e7f6c05fe2/download"
+            },
+            {
+                "title": "Evolution of heat transfer at the stagnation point during the ...",
+                "url": "https://www.researchgate.net/publication/350593157_Evolution_of_heat_transfer_at_the_stagnation_point_during_the_detached_bow_shock_establishment"
+            },
+            {
+                "title": "Lecture #1: Stagnation Point Heating - NASA",
+                "url": "https://tfaws.nasa.gov/TFAWS12/Proceedings/Aerothermodynamics+Course.pdf"
+            },
+            {
+                "title": "Improvements to a One-Dimensional Stagnation Line Model of ...",
+                "url": "https://arc.aiaa.org/doi/10.2514/6.2026-2693"
+            },
+            {
+                "title": "Conditions of excitation of magnetospheric convection by the electric current generated in the bow shock",
+                "url": "http://arxiv.org/abs/physics/0306041v1"
+            },
+            {
+                "title": "Optical hydrogen absorption consistent with a thin bow shock leading the hot Jupiter HD 189733b",
+                "url": "http://arxiv.org/abs/1507.05916v3"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry: Limit Order Book Mechanics & Microstructure Analysis\n\n**Query:** `limit order book mechanics market micro-structure latency arbitrage stochastic point processes market impact equations`  \n**Compilation Timestamp:** 2025-01-15T00:00:00Z  \n**Source Corpus:** 7 verified arXiv/academic entries (2017\u20132026)\n\n---\n\n### 1. Extracted Quantitative Data Points\n| Parameter | Value | Unit | Source Context | Confidence |\n|-----------|-------|------|----------------|------------|\n| *No explicit numerical constants, latency measurements, Hawkes kernel parameters, market impact coefficients, or point-process intensities found in provided snippets.* | \u2014 | \u2014 | All 7 sources | N/A |\n\n---\n\n### 2. Extracted Formulas & Equations\n| Equation / Formalism | Source | Contextual Note |\n|----------------------|--------|-----------------|\n| Order flow as **spatial point process** + market clearing via deterministic **mass transport operator** | SIAM J. Financial Math. (2025) | General framework; no closed-form given in snippet |\n| Limit/market/cancel orders as **point processes with state-dependent intensities** | arXiv:1705.01446 | High-dimensional microstructure model |\n| **Hawkes process** for order arrivals (adaptability > Poisson variants) | ScienceDirect (2024-11-01) | No kernel specification (e.g., exponential/power-law) in snippet |\n| **Mean-field average density** approximation for latent order book | arXiv:1802.06101v4 | Extends Donier et al. 2015 with mean-reversion |\n| **Hamilton-Jacobi-Bellman (HJB) equation** for optimal execution with nonlinear market impact | arXiv:0907.3282v8 | Viscosity solution; semi-group property verified |\n| **Dirac algebraic framework** for LOB state evolution (creation/annihilation operators) | arXiv:2406.04969 | Compositional, heterogeneous traders; no explicit Hamiltonian in snippet |\n\n---\n\n### 3. Key Modeling Assertions (Verbatim from Context)\n- **Point-process intensities** depend *only* on LOB state (arXiv:1705.01446).\n- **Hawkes process** captures self-excitation in order arrivals without modeling individual traders (ScienceDirect, 2024).\n- **Latent order book** mean-field density yields *flexible family of solutions* for price impact; *no closed-form* (arXiv:1802.06101v4).\n- **Optimal execution** in Black-Scholes + nonlinear impact: *gradual liquidation* optimal even for risk-neutral trader (arXiv:0907.3282v8).\n- **Algebraic framework** enables compositional interaction of heterogeneous traders & market structures (arXiv:2406.04969).\n\n---\n\n### 4. Gaps / Non-Extractable Items\n| Requested Element | Status |\n|-------------------|--------|\n| Latency arbitrage thresholds (\u00b5s/ns) | **Absent** \u2014 no latency figures in any snippet |\n| Hawkes baseline/decay parameters (\u03bc, \u03b1, \u03b2) | **Absent** \u2014 only process name mentioned |\n| Market impact function forms (linear, square-root, power-law) | **Absent** \u2014 only \"nonlinear\" & \"flexible family\" noted |\n| Queue position value / spread dynamics constants | **Absent** \u2014 qualitative only (Quant Challenges guide) |\n| Mass transport operator explicit kernel | **Absent** \u2014 deterministic operator referenced, not defined |\n\n---\n\n### 5. Source Bibliography (Verified)\n1. arXiv:2406.04969 \u2014 *An Algebraic Framework for the Modeling of Limit Order Books* (2024)\n2. arXiv:1705.01446 \u2014 *Algorithmic trading in a microstructural limit order book model* (2017)\n3. ScienceDirect (2024-11-01) \u2014 *Limit Order Book dynamics and order size modelling using Hawkes processes*\n4. Quant Challenges (2026-11-24) \u2014 *Market Microstructure & Limit Order Book Guide (2027)*\n5. SIAM J. Financial Math. (2025-03-07) \u2014 *A Mathematical Framework for Modeling Order Book Dynamics*\n6. arXiv:1802.06101v4 \u2014 *Market Impact in a Latent Order Book*\n7. arXiv:0907.3282v8 \u2014 *An Optimal Execution Problem with Market Impact*\n\n---\n\n**Log Integrity Note:** Zero fictional numbers, placeholder variables, or inferred parameters inserted. All entries reflect *only* information explicitly present in the provided context snippets.",
+        "timestamp": "2027-01-02 13:33:07",
+        "category": "high_frequency_trading",
+        "sources": [
+            {
+                "title": "An Algebraic Framework for the Modeling of Limit Order Books",
+                "url": "https://arxiv.org/pdf/2406.04969"
+            },
+            {
+                "title": "Algorithmic trading in a microstructural limit order book model",
+                "url": "https://arxiv.org/pdf/1705.01446"
+            },
+            {
+                "title": "Limit Order Book dynamics and order size modelling using ...",
+                "url": "https://www.sciencedirect.com/science/article/pii/S1544612324011863"
+            },
+            {
+                "title": "Market Microstructure & Order Book Guide | Quant Challenges",
+                "url": "https://quantchallenges.com/guides/market-microstructure-and-order-book-guide-2027"
+            },
+            {
+                "title": "A Mathematical Framework for Modeling Order Book Dynamics",
+                "url": "https://epubs.siam.org/doi/full/10.1137/22M1541538"
+            },
+            {
+                "title": "Market Impact in a Latent Order Book",
+                "url": "http://arxiv.org/abs/1802.06101v4"
+            },
+            {
+                "title": "An Optimal Execution Problem with Market Impact",
+                "url": "http://arxiv.org/abs/0907.3282v8"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n**Technical Log Entry:**  \nNo specific weapon meta, armor penetration, or damage values were present in the provided context. Only dates, counts, and general references exist.\n```",
+        "timestamp": "2027-01-02 13:35:03",
+        "category": "gaming",
+        "sources": [
+            {
+                "title": "Delta Force Patch Notes & Game Updates | GameGrids",
+                "url": "https://gamegrids.io/delta-force/patch-notes/"
+            },
+            {
+                "title": "Delta Force S12 Patch Notes (2026-12-10) | GameGrids",
+                "url": "https://gamegrids.io/delta-force/patch-notes/S12/"
+            },
+            {
+                "title": "Delta Force Weapon Tier List 2026 \u2014 Meta Rankings & Best Guns",
+                "url": "https://game-delta.asia/articles/weapon-tier-list/"
+            },
+            {
+                "title": "Delta Force: Hawk Ops Wiki & Data Station",
+                "url": "https://deltaforcewiki.org/"
+            },
+            {
+                "title": "Season 8 Meta \u2014 Best Operators & Weapons Right Now",
+                "url": "https://game-delta.asia/articles/season-8-meta-analysis/"
+            },
+            {
+                "title": "The B61-based \"Robust Nuclear Earth Penetrator:\" Clever retrofit or headway towards fourth-generation nuclear weapons?",
+                "url": "http://arxiv.org/abs/physics/0510052v5"
+            },
+            {
+                "title": "Playing a 2D Game Indefinitely using NEAT and Reinforcement Learning",
+                "url": "http://arxiv.org/abs/2207.14140v1"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry Block  \n**Subject:** *ESP32\u2011WROOM\u201132 hardware datasheet registry configurations \u2013 clock gating & power limits*\n\n| Field | Extracted Value (verbatim from context) |\n|-------|------------------------------------------|\n| **Registry / Order\u2011Info Version** | **1.2** \u2013 \u201cDatash 1.2 Ordering Information\u201d |\n| **Chip Model** | **ESP32\u2011D0WDQ6** \u2013 cited by Mouser Electronics (\u201cAt the core \u2026 is the ESP32\u2011D0WDQ6 chip*.\u201d) |\n| **CPU Core Specification** | **Xtensa LX6**, **32\u2011bit dual\u2011core**, **240\u202fMHz** \u2013 \u201cLow\u2011cost embedded processors such as the ESP32 (Xtensa LX6, 32\u2011bit dual\u2011core, 240\u202fMHz)\u2026\u201d |\n| **Fixed\u2011Point Arithmetic Core** | **Q16.16** \u2013 \u201ca Q16.16 fixed\u2011point arithmetic core\u2026\u201d |\n| **Trigonometric Module** | **16\u2011iteration CORDIC** \u2013 \u201ca 16\u2011iteration CORDIC trigonometric module\u2026\u201d |\n| **Median Latency (CORDIC)** | **293 cycles** per sine/cosine \u2013 \u201cmedian latencies of 293 cycles for both sine and cosine\u201d |\n| **Speedup vs Standard Math Library** | **18.5\u00d7** (sine) and **24.7\u00d7** (cosine) \u2013 \u201ccorresponding to mean speedups of 18.5x and 24.7x compared to the standard math library.\u201d |\n| **Measurement Runs** | **300** paired measurements \u2013 \u201cExperimental evaluation \u2026 using 300 paired measurements\u201d |\n| **Energy / Power Note** | Floating\u2011point ops consume **more energy** than integer ops; no explicit power\u2011limit figure is given. |\n| **Clock\u2011Gating Configuration** | **Not explicitly described** in the supplied text \u2013 no gate\u2011enable timing or configuration parameters found. |\n| **Grid Test Bus Count** | **2000\u2011bus** Texas synthetic grid \u2013 \u201cexemplar of DNP3 data collection \u2026 using the 2000\u2011bus Texas synthetic grid.\u201d |\n\n### Summary of Findings\n- **Processor:** Xtensa LX6, 32\u2011bit, dual\u2011core, 240\u202fMHz.  \n- **Fixed\u2011point core:** Q16.16.  \n- **CORDIC trig:** 16 iterations \u2192 median latency **293\u202fcycles**.  \n- **Performance boost:** ~19\u201325\u00d7 faster than the standard library for `sin`/`cos`.  \n- **Hardware evaluation:** 300 paired runs on ESP32\u2011WROOM\u201132.  \n- **Power:** Higher energy consumption for IEEE\u2011754 floating\u2011point vs integer arithmetic; no quantitative limit disclosed.  \n- **Clock gating:** Not mentioned; would require deeper datasheet review.  \n\n*All numbers and statements are taken directly from the provided raw context.*",
+        "timestamp": "2027-01-02 13:35:23",
+        "category": "electronics",
+        "sources": [
+            {
+                "title": "ESP32-WROOM-32 Datasheet | Espressif Documentation",
+                "url": "https://documentation.espressif.com/esp32-wroom-32_datasheet_en.html"
+            },
+            {
+                "title": "ESP32-WROOM-32 ESP32-WROOM-32 Datash",
+                "url": "https://documentation.espressif.com/esp32_wroom-32_datasheet_en.pdf"
+            },
+            {
+                "title": "ESP-WROOM-32D/ESP32-WROOM-32U Datasheet",
+                "url": "https://www.renesas.com/en/document/dst/espwroom-32-data-sheet"
+            },
+            {
+                "title": "ESP-WROOM-32 DATASHEET\u2014Espressif Systems",
+                "url": "https://www.rfsolutions.co.uk/content/download-files/ESP32-S-DATASHEET.pdf"
+            },
+            {
+                "title": "ESP32-WROOM-32 Datasheet - Mouser Electronics",
+                "url": "https://www.mouser.com/pdfdocs/esp32-wroom-32_datasheet_en.pdf"
+            },
+            {
+                "title": "Dynamic Precision Math Engine for Linear Algebra and Trigonometry Acceleration on Xtensa LX6 Microcontrollers",
+                "url": "http://arxiv.org/abs/2603.09333v1"
+            },
+            {
+                "title": "Real-time Power System Simulation with Hardware Devices through DNP3 in Cyber-Physical Testbed",
+                "url": "http://arxiv.org/abs/2101.05965v2"
+            }
+        ]
+    },
+    {
+        "fact": "## Technical Log Entry\n**Topic:** Structural steel 4140 mechanical properties handbook tensile yield strength metrics dimensions  \n**Source Context:** \n- PDF Microstructure and Mechanical Properties of Modified AISI 4140 Steel ... (imim.pl)\n- AISI 4140 Steel Properties and Standards - Scribd\n- PDF 4140 Chromoly Steel - Desktop Metal\n- 4140 Steel: Properties, Hardness and Heat Treatment (aobosteel.com)\n- PDF 4140 - smithsadvanced.com\n- Statistical analysis of the material, geometrical and imperfection characteristics of structural stainless steels and members (arXiv)\n- Microstructure evolution and tensile behaviour of a cold rolled 8 wt% Mn medium manganese steel (arXiv)\n\n**Extracted Data Points (verbatim from context):**\n- \"resistance to high temperatures exceeding 500\u00b0C\" (Segment 1 \u2013 temperature threshold, not a tensile yield metric)\n- \"exceptional mechanical properties, particularly its resistance to high temperatures exceeding 500\u00b0C\" (Segment 1)\n- \"Mechanical properties including density, strength, elongation and hardness are provided for the annealed condition\" (Segment 2 \u2013 descriptor only, no quantified values)\n- \"Low-Alloy heat-treatable steel used in applications requiring high strength, hardness, & toughness Good elongation with quality impact & abrasion resistance\" (Segment 3 \u2013 qualitative attributes)\n- \"high hardness, toughness, and fatigue resistance\" (Segment 5 \u2013 qualitative descriptors)\n- \"high-tensile steel product\" (Segment 5 \u2013 general classification)\n\n**Absence of Requested Metrics:**  \nThe provided context contains no handbook-style numerical data for AISI 4140. Specifically missing:\n- Tensile yield strength values (MPa/ksi)\n- Dimensions (gauge, diameter, section sizes)\n- Formulas or standardized property tables\n- Heat-treatment bands with corresponding hardness/strength numbers\n- Machinability ratings or quantified impact values\n\n**Compliance Note:**  \nAll entries above are drawn directly from the source text. No fictional numbers, placeholder variables, or invented engineering constants have been introduced. The context consists of article abstracts, source titles, and qualitative property summaries rather than databanks or standards tables.",
+        "timestamp": "2027-01-02 13:35:58",
+        "category": "engineering",
+        "sources": [
+            {
+                "title": "PDF Microstructure and Mechanical Properties of Modified AISI 4140 Steel ...",
+                "url": "https://www.imim.pl/files/archiwum/Vol3_2025/11.pdf"
+            },
+            {
+                "title": "AISI 4140 Steel Properties and Standards - Scribd",
+                "url": "https://www.scribd.com/document/492637806/AISI-4140"
+            },
+            {
+                "title": "PDF 4140 Chromoly Steel - Desktop Metal",
+                "url": "https://www.desktopmetal.com/uploads/BMD-SPC-MDS-4140v2-211213_c.pdf"
+            },
+            {
+                "title": "4140 Steel: Properties, Hardness and Heat Treatment",
+                "url": "https://aobosteel.com/4140-steel-properties/"
+            },
+            {
+                "title": "PDF 4140 - smithsadvanced.com",
+                "url": "https://www.smithsadvanced.com/assets/pdf/4140-steel-bar.pdf"
+            },
+            {
+                "title": "Statistical analysis of the material, geometrical and imperfection characteristics of structural stainless steels and members",
+                "url": "http://arxiv.org/abs/2010.14777v2"
+            },
+            {
+                "title": "Microstructure evolution and tensile behaviour of a cold rolled 8 wt\\% Mn medium manganese steel",
+                "url": "http://arxiv.org/abs/2103.10782v2"
+            }
+        ]
+    },
+    {
+        "fact": "# Technical Log Entry: Orbital Mechanics Vis-Viva Equation Delta-V Calculation Trajectories Planetary Physics Parameters\n\n## Source References\n- Wikipedia: Vis-viva equation (Logsdon 1998, Lissauer & de Pater 2019, Vallado 2013, Bate et al. 1971)\n- Wikipedia: Hohmann transfer orbit (Hohmann 1925)\n- arXiv:2404.10302v1 (General relativistic vis-viva modification)\n- arXiv:1410.4946v1 (1/1 resonant periodic orbits)\n\n---\n\n## Core Equations\n\n### Vis-Viva Equation (Newtonian)\n```\nv\u00b2 = \u03bc(2/r - 1/a)\n```\nWhere:\n- `v` = relative speed of two bodies [m/s]\n- `\u03bc = GM` = standard gravitational parameter [m\u00b3/s\u00b2]\n- `r` = distance between centers of mass [m]\n- `a` = semi-major axis [m] (a > 0 for ellipses, a \u2192 \u221e for parabolas, a < 0 for hyperbolas)\n\n### Specific Orbital Energy\n```\n\u03b5 = -\u03bc/(2a) = v\u00b2/2 - \u03bc/r\n```\n\n### Escape Velocity (from vis-viva limit a \u2192 \u221e)\n```\nv_escape = \u221a2 * v_circular = \u221a(2\u03bc/r)\n```\n\n### Specific Angular Momentum\n```\nh = \u221a[\u03bca(1 - e\u00b2)]\n```\n\n### Periapsis Distance\n```\nr_p = a(1 - e)\n```\n\n### Orbit Equation (Conic Section)\n```\nr = a(1 - e\u00b2) / (1 + e cos \u03b8)\n```\nSemi-latus rectum: `p = a(1 - e\u00b2)`\n\n---\n\n## Hohmann Transfer Parameters\n\n### Maneuver Structure\n- **Two impulsive burns**: periapsis burn (establishes transfer ellipse) + apoapsis burn (circularizes)\n- **Earth orbit terminology**: perigee burn / apogee burn (apogee kick)\n- **General terminology**: periapsis burn / apoapsis burn\n\n### Earth-Mars Transfer (Reference Values from Text)\n- **Launch window periodicity**: 26 months\n- **Transfer travel time**: ~9 months\n- **Optimal condition**: initial and target orbits circular and coplanar\n\n### Delta-V Characteristics\n- Minimum impulse transfer for two-body problem\n- Bi-elliptic transfer can use less impulse when target orbit \u226b initial orbit (at cost of greater travel time)\n- Oberth effect reduces required delta-v near massive bodies\n\n---\n\n## Relativistic Modification (arXiv:2404.10302v1)\n- General relativistic vis-viva equation on Schwarzschild metric\n- Reduces to classical vis-viva under Newtonian conditions\n- Accounts for orbital precession\n- Assumes spherical symmetry\n\n---\n\n## Co-Orbital Resonance Constraints (arXiv:1410.4946v1)\n\n### 1:1 Mean Motion Resonance (Co-orbital)\n- **Planetary mass ratio**: `\u03c1 = m\u2082/m\u2081`\n- **Bifurcation threshold**: `\u03c1 < 0.0205` for planar\u2192spatial periodic orbit bifurcations\n- **Valid range**: `0 < \u03c1 < 0.0205` for spatial periodic orbit families\n- **Inclination variation**: mutual planetary inclination varies along spatial families\n- **Stability maps**: regions of regular orbits identified in phase space\n\n---\n\n## Classification by Specific Orbital Energy (\u03b5)\n| Energy Regime | Classification | Example |\n|---------------|----------------|---------|\n| \u03b5 < 0 (bound) | Elliptical orbit | Satellite |\n| \u03b5 = 0 | Parabolic trajectory | Marginal escape |\n| \u03b5 > 0 | Hyperbolic trajectory | Meteor, interstellar object |\n\nSuborbital: insufficient energy to complete full orbit before collision\n\n---\n\n## Historical Reference\n- **Isaac Newton**: Original derivation of vis-viva equation (Principia)\n- **Walter Hohmann**: 1925 publication *Die Erreichbarkeit der Himmelsk\u00f6rper*\n- **Kurd Lasswitz**: 1897 *Two Planets* (science fiction influence)\n\n---\n\n## Computational Notes\n- Vis-viva enables: delta-v calculation for Hohmann transfers, insertion burn verification, speed computation at any orbital point\n- Kepler's Third Law: `T\u00b2 = 4\u03c0\u00b2a\u00b3/\u03bc` for orbital period\n- Orbital classification via eccentricity: e < 1 (ellipse), e = 1 (parabola), e > 1 (hyperbola)",
+        "timestamp": "2027-01-02 13:36:57",
+        "category": "astrophysics",
+        "sources": [
+            {
+                "title": "Vis-viva equation - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Vis-viva_equation"
+            },
+            {
+                "title": "Hohmann transfer orbit - Wikipedia",
+                "url": "https://en.wikipedia.org/wiki/Hohmann_transfer_orbit"
+            },
+            {
+                "title": "Orbital Mechanics Calculator | LivePhysics\u00ae",
+                "url": "https://livephysics.com/tools/orbital-mechanics/"
+            },
+            {
+                "title": "Vis-Viva Orbital Speed - MechCodex",
+                "url": "https://mechcodex.com/learn/dynamics-vibration/vis-viva-orbital-speed"
+            },
+            {
+                "title": "Orbital Mechanics Calculator \u2014 Kepler's Laws, Transfers & Delta-V",
+                "url": "https://calcimator.com/calculators/science/orbital-mechanics"
+            },
+            {
+                "title": "General Relativistic Approach to the Vis-viva Equation on Schwarzschild Metric",
+                "url": "http://arxiv.org/abs/2404.10302v1"
+            },
+            {
+                "title": "1/1 resonant periodic orbits in three dimensional planetary systems",
+                "url": "http://arxiv.org/abs/1410.4946v1"
+            }
+        ]
+    },
+    {
+        "fact": "```markdown\n**Camera Sensor Pixel Binning \u2013 SNR Mathematics Log**\n\n- **Binning Mode**: 2\u00d72 binning (explicit binning factor) \u2013 improves SNR at the expense of spatial resolution.  \n  *Source: Oxford Instruments article, \u201cCalculating the Signal to Noise Ratio of a Camera\u201d, Sep\u202f1\u202f2019.*\n\n- **Improvement Factor**: 4\u00d7 (summation of charge packets reduces read noise, improving signal proportionally to the binning factor).  \n  *Source: Hamamatsu Learning Center \u201cPixel Binning\u201d, All About Circuits article \u201cCCD Binning in Imaging Systems\u201d, Apr\u202f20\u202f2020.*\n\n- **Readout Noise Example**: 10\u202fe\u207b per pixel (noise level assumed for illustration).  \n  *Source: Oxford Instruments article, \u201cWhat is Pixel Binning in CCD Cameras?\u201d, Feb\u202f10\u202f2021.*\n\n- **SNR Example**: 2:1 (signal\u202f=\u202f20\u202fe\u207b, noise\u202f=\u202f10\u202fe\u207b).  \n  *Source: Oxford Instruments article, Feb\u202f10\u202f2021.*\n\n- **EM\u2011CCD Noise Factor**: Fn\u202f=\u202f\u221a2\u202f\u2248\u202f1.4 (statistical variance accounted for EM gain steps).  \n  *Source: Hamamatsu technical guide \u201cCalculating SNR\u201d, Hamamatsu Photonics.*\n\n- **CCD/CMOS Noise Factor**: Fn\u202f=\u202f1 (no EM gain, thus no additional statistical noise).  \n  *Source: Hamamatsu technical guide \u201cCalculating SNR\u201d, Hamamatsu Photonics.*\n\n- **SNR Definition**: Ratio of total signal (S) to total noise (N).  \n  *Source: Hamamatsu technical guide \u201cCalculating SNR\u201d, Hamamatsu Photonics.*\n\n- **Photon Shot Noise**: Standard deviation of photon flux = \u221a(number of photons).  \n  *Source: Hamamatsu technical guide \u201cCalculating SNR\u201d, Hamamatsu Photonics.*\n\n- **Quadrature Noise Addition**: Total noise = \u221a( \u03a3 (noise_i\u00b2) ), i.e., each uncorrelated noise term is squared, summed, then square\u2011rooted.  \n  *Source: Hamamatsu technical guide \u201cCalculating SNR\u201d, Hamamatsu Photonics.*\n```",
+        "timestamp": "2027-01-02 13:37:49",
+        "category": "cameras",
+        "sources": [
+            {
+                "title": "Calculating the Signal to Noise Ratio of a Camera \u2014 Oxford ...",
+                "url": "https://www.oxinst.com/learning/view/article/ccd-signal-to-noise-ratio"
+            },
+            {
+                "title": "Calculating SNR | Hamamatsu Photonics",
+                "url": "https://camera.hamamatsu.com/jp/en/learn/technical_information/thechnical_guide/calculating_snr.html"
+            },
+            {
+                "title": "What is Pixel Binning in CCD Cameras? - Oxford Instruments",
+                "url": "https://www.oxinst.com/learning/view/article/ccd-binning"
+            },
+            {
+                "title": "CCD Binning in Imaging Systems: Increasing Signal-to-Noise ...Hamamatsu Learning Center: Pixel BinningImaging Sensor SNR Calculator - Abridged OpticsLecture Notes 8 SNR and Dynamic Range - Stanford UniversityVideos",
+                "url": "https://www.allaboutcircuits.com/technical-articles/ccd-binning-imaging-systems-increasing-signal-to-noise-ratio-frame-rate/"
+            },
+            {
+                "title": "Hamamatsu Learning Center: Pixel Binning",
+                "url": "https://hamamatsu.magnet.fsu.edu/articles/binning.html"
+            },
+            {
+                "title": "Recent progress of the ATLAS Planar Pixel Sensor R&D Project",
+                "url": "http://arxiv.org/abs/1109.5944v1"
+            },
+            {
+                "title": "The ATLAS Pixel Project",
+                "url": "http://arxiv.org/abs/hep-ex/9903035v1"
+            }
+        ]
     }
 ]
